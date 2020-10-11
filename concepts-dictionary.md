@@ -1,5 +1,5 @@
-[todo: under the theory category]
-a simple dictionary of fg concepts.
+[todo: under the theory category]  
+a simple dictionary of fg concepts
 
 can either write from scratch or grab from other similar dictionaries on the web
 
