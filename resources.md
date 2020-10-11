@@ -23,6 +23,9 @@ https://en.m.wikipedia.org/wiki/Fighting_game
 https://en.m.wikipedia.org/wiki/List_of_fighting_games
 https://en.m.wikipedia.org/wiki/Fighting_game_community
 
+http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
+  - a list of game wikis
+
 
 ## making
 ### tools
