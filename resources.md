@@ -20,11 +20,11 @@ these forums brought disparate grassroots communities together, collectivizing b
 - shroyuken
 - ...
 
-#### newer digital places
-  - FGA discord server [todo: get link]
-  - (FGC discord compendium)[https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview] 
+#### newer digital places (not grassroots, but at least community-oriented)
+  - FGA discord server [todo: get link] :)
+  - [**FGC discord compendium**](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview) 
   - https://disboard.org/servers/tag/fighting-games
-  - twitch
+  - twitch?
 
 ### non-grassroots hangouts:
 avoid these places!
