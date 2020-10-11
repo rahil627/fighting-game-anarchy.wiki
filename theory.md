@@ -13,6 +13,32 @@ It looks like some people on the smashboards have made their own little archive 
   - [Sajam talks general fighting game strategy [video series]](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)
   - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series))
 
+### from CF discord’s faqs
+Q: Tournament/improvement mindset???
+A: "Theory of Improving in Fighting Games"
+<https://www.reddit.com/r/Guiltygear/comments/4jjz2a/theory_of_improving_in_fighting_games/>
+
+"Philosophy of Analyzing Losses"
+<https://docs.google.com/document/d/1kt3d_YoUH5i3g8X5putPdm74bqrTu5e1DKNuOTfG6pc/preview>
+
+"Drastic Improvement"
+<https://smashboards.com/threads/drastic-improvement.311129/>
+
+"Improved Drastic Improvement"
+<http://alexspuffstuff.blogspot.ca/p/improved-drastic-improvement.html>
+
+"SleepyK's SSBM Competitive Beginner and Intermediate Guide"
+<https://docs.google.com/document/d/1_6o5NHvI9P8-qHp2M8w1gDzL_-JNonEE81Mh4ulY1PY/edit>
+
+"The Art of Learning" By Josh Waitzkin
+<http://www.nordiccentre.org/downloads/The_art_of_learning_waitzkin__josh.pdf>
+
+"The Inner Game of Tennis" By Timothy Gallaway
+<http://www.tinapse.ro/home/coltul-indrumatorului-coach/resurse-materiale-instrumente/W.%20Timothy%20Gallwey%20-%20The%20Inner%20Game%20Of%20Tennis.pdf>
+
+"Playing to Win" youtube audio book
+<https://www.youtube.com/watch?v=0y6KU7ZGeMs&list=PLZbBoZgd9o1mVN2-CnS4yfbhIEbpJFrWp>
+
 
 
 ## topic-specific fighting theoretical media
