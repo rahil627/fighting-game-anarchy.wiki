@@ -5,16 +5,28 @@ a list of resources beyond this wiki
 ## hangouts:
 A list of physical and digital places where fighters are likely to be found.
 
-general fighting game hangouts:
-* FGA discord server
+### grassroots fighting game hangouts:
+It’s likely a combination of:
+- a group of local physical hangout spots (a friend’s home, an organizer’s home, a local game shop, a local arcade, a university common room...),
+- a chat channel (irc, aim, teamspeak, steam, discord, etc.)
+- a local-based forums (which includes the knowledge-base)
+— - this could be part of a larger forum (as in smashboards)
+
+* FGA discord server [todo: get link]
 * https://disboard.org/servers/tag/fighting-games
-* specific fg hangouts
-* physical hangouts / communities
-* Melee
-* smashboards [forums]
-* twitch?
-* Street Fighter
-* shroyuken [forums]
+
+### international forums
+these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions, making them possibly the best written source for writings on theory.
+- smashboards
+- shroyuken
+- ...
+
+### non-grassroots hangouts:
+avoid these places!
+https://www.reddit.com/r/Fighters/
+twitch
+twitter
+etc. non-grassroots oriented web software
 
 ## wikis
 these were probably written by much later generations
@@ -27,7 +39,7 @@ http://wiki.shoryuken.com/Main_Page
   - a wiki for all FGs!
 
 http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
-  - a list of game wikis
+  - a list of most game wikis (smashwiki, etc.)
 
 
 ## making
