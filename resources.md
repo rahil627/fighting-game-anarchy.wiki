@@ -16,15 +16,23 @@ general fighting game hangouts:
 * Street Fighter
 * shroyuken [forums]
 
+## wiki?
+these were probably written by much later generations
 
-making
+https://en.m.wikipedia.org/wiki/Fighting_game
+https://en.m.wikipedia.org/wiki/List_of_fighting_games
+https://en.m.wikipedia.org/wiki/Fighting_game_community
+
+
+## making
+### tools
 video game engines (ordered by features / size)
 2D
-custom
-Godot (Mono?)
-MonoGame (Mono)
-Heaps (Haxe)
+* custom (i’m guessing all of the great fighting games had engines built along-side the game)
+* Godot (Mono?)
+* MonoGame (Mono)
+* Heaps (Haxe)
 3D
-custom
-Unity (Mono)
-Unreal (propietary)
+* custom
+* Unity (Mono)
+* Unreal (C/C++)
