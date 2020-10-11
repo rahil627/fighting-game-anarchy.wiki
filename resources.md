@@ -1,5 +1,6 @@
 a list of resources beyond this wiki
 [todo: may have to split this and place a resources page in each category]
+[note: try to order resources by putting the most grassrooted on top.]
 
 
 ## hangouts:
@@ -45,19 +46,20 @@ http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
 ## making
 ### tools
 https://itch.io/game-development/engines/most-projects
-- a list of game engines used by itch-io game jammers, sorted by most used / popular
+  - a list of game engines used by itch-io game jammers, sorted by most used / popular
+  - also a very good place to see source code of various simple games, before they become too large or too abstracted; this is probably **the quickest way to understand how to make a game**
 
 a short list of video game engines (ordered by features / size)
 2D
-- custom (i’m guessing all of the great fighting games had engines built along-side the game)
-- Unity (Mono)
-- Godot (Mono?)
-- Heaps (Haxe)
-- Construct (no programming)
-- HaxeFlixel (Haxe)
-- HaxePunk (Haxe) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
-- MonoGame (Mono)
-- MUGEN? lol
+  - custom (i’m guessing all of the great fighting games had engines built along-side the game)
+  - Unity (Mono)
+  - Godot (Mono?)
+  - Heaps (Haxe)
+  - Construct (no programming)
+  - HaxeFlixel (Haxe)
+  - HaxePunk (Haxe) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
+  - MonoGame (Mono)
+  - M.U.G.E.N.? lol
 
 3D
 - custom
