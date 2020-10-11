@@ -39,7 +39,7 @@ http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
   - a list of most game-specific wikis (smashwiki, etc.)
 
 http://wiki.shoryuken.com/Main_Page
-  - a wiki for all FGs!
+  - a wiki for all traditional FGs!(?)
 
 gamepedia/fandom
   - are for fanboys and fangirls, ew!
