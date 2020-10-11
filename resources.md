@@ -13,20 +13,22 @@ It’s likely a combination of:
 - a local-based forums (which includes the knowledge-base)
 — - this could be part of a larger forum (as in smashboards)
 
-* FGA discord server [todo: get link]
-* https://disboard.org/servers/tag/fighting-games
-
-### international forums
+### international hangouts
+#### international forums
 these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions, making them possibly the best written source for writings on theory.
 - smashboards
 - shroyuken
 - ...
 
+#### newer digital places
+  - FGA discord server [todo: get link]
+  - https://disboard.org/servers/tag/fighting-games
+  - twitch
+
 ### non-grassroots hangouts:
 avoid these places!
-  - https://www.reddit.com/r/Fighters/
-  - twitch
   - twitter
+  - reddit
   - etc. non-grassroots oriented web software
 
 ## wikis
