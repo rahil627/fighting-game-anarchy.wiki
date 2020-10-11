@@ -47,15 +47,20 @@ http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
 https://itch.io/game-development/engines/most-projects
 - a list of game engines used by itch-io game jammers, sorted by most used / popular
 
-video game engines (ordered by features / size)
-
+a short list of video game engines (ordered by features / size)
 2D
 - custom (i’m guessing all of the great fighting games had engines built along-side the game)
+- Unity (Mono)
 - Godot (Mono?)
-- MonoGame (Mono)
 - Heaps (Haxe)
+- Construct (no programming)
+- HaxeFlixel (Haxe)
+- HaxePunk (Haxe) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
+- MonoGame (Mono)
+- MUGEN? lol
 
 3D
 - custom
 - Unity (Mono)
 - Unreal (C/C++)
+- Godot (Mono?)
