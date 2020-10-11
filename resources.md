@@ -29,7 +29,7 @@ twitter
 etc. non-grassroots oriented web software
 
 ## wikis
-these were probably written by much later generations
+these were probably written by much later generations and needs the love of wise old people
 
 https://en.m.wikipedia.org/wiki/Fighting_game
 https://en.m.wikipedia.org/wiki/List_of_fighting_games
@@ -44,6 +44,9 @@ http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
 
 ## making
 ### tools
+https://itch.io/game-development/engines/most-projects
+- a list of game engines used by itch-io game jammers, sorted by most used / popular
+
 video game engines (ordered by features / size)
 
 2D
