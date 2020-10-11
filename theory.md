@@ -10,8 +10,8 @@ It looks like some people on the smashboards have made their own little archive 
 
 ## more general fighting theoretical media
   - [definition of mindgames by Wobbles ‘n others](https://smashboards.com/threads/definition-of-mindgames.111990/)...maybe stuff like this?
-  - [Sajam talks general fighting game strategy](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)
-  - [Domination 101 by Seth Killian](https://risingthunder.fandom.com/wiki/Domination_101_(article_series))
+  - [Sajam talks general fighting game strategy [video series]](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)
+  - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series))
 
 
 
