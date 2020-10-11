@@ -1,6 +1,6 @@
 I think I wrote this for a KickStarter, but then just kept working on it, figuring out what I really want.
 
-—-
+- - -
 
 Fighting Game Anarchy & Arts
 An online hang-out space specialized in the arts and crafts of battle (video) games ...and other related personal works.
