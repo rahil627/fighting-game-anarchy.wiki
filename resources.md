@@ -47,7 +47,8 @@ https://en.m.wikipedia.org/wiki/Fighting_game_community
   - lol. these were probably written by much later generations and need the love of wiser, older people
 
 ## tourneys
-https://www.ssbwiki.com/List_of_national_tournaments
+local  
+national / international / major
 
 ## making
 ### tools
