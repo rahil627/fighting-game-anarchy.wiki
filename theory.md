@@ -10,7 +10,10 @@ It looks like some people on the smashboards have made their own little archive 
 
 ## more general fighting theoretical media
 https://smashboards.com/threads/definition-of-mindgames.111990/  
-maybe something like this?
+maybe stuff like this?  
+[sajam talks general fighting game strategy](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)   
+
+
 
 ## topic-specific fighting theoretical media
 ### reading
