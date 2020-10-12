@@ -14,7 +14,7 @@ It looks like some people on the smashboards have made their own little archive 
 ## more general fighting theoretical media
   - [definition of mindgames by the melee back room](https://smashboards.com/threads/definition-of-mindgames.111990/), 2006, **stuff like this would be nice: archiving the good stuff**
   - [Sajam talks general fighting game strategy [video series]](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)
-  - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series)), recommended by Hoop Squad members
+  - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series)), recommended by members of Hoop Squad (Sajam’s server)
 
 ### from CF discord’s (Setchi & crew & community) faqs
 Q: Tournament/improvement mindset???
