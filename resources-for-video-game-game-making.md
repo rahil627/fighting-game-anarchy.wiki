@@ -31,20 +31,21 @@ these provide access to the platform’s input (controllers) and output (graphic
   - SFML, C++
   - HashLink, Haxe, uses SDL, used by Heaps.io, **probably my personal choice to start**
   - Kha, Haxe, high and low level apis
-  - Lime, Haxe, low-level
+  - Lime, Haxe, uses SDL?, low-level
   - OpenFL, Haxe, uses Lime, high-level flash-like api
-  - NME, Haxe, high-level flash-like api
-  - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this was a popular choice for C# users
-  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity
+  - NME, Haxe, uses SDL?, high-level flash-like api
+  - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this seemed like a popular choice for C# people, but it was mostly used because Microsoft forced you to use it to to publish games on xbox live arcade
+  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that.
  
 
 ### graphics back-ends
 these provide access to the graphics api
   - GLFW, C?, very low-level(?) OpenGL api
   - BGFX, C?, high and low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
+  - ...
 
 ### game engine front-end
-this is the part you make
+this is the part you make!
 
 though you make this yourself, it can help to look at other open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: scene, layers, ids, entities, camera, composition (minimal inheritance, no components)
