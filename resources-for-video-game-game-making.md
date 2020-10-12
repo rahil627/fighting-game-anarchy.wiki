@@ -29,9 +29,10 @@ these can be used or combined to help you make your own game engine
 these provide access to the platform’s input (controllers) and output (graphics)
   - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
-  - HashLink, Haxe, uses SDL, used by Heaps.io, **probably my personal choice to start**
-  - Kha, Haxe, high and low level apis
-  - Lime, Haxe, uses SDL?, low-level
+  - **OpenFrameworks**, C++, uses SDL, made for new media artists, **this has everything but the engine!**
+  - HashLink, Haxe, uses SDL, used by Heaps.io, easy to understand for such a large engine, **probably my personal choice to start**
+  - Kha, Haxe, high and low level apis, good performance but for some reason it didn’t catch on
+  - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, uses SDL?, high-level flash-like api
   - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this seemed like a popular choice for C# people, but it was mostly used because Microsoft forced you to use it to to publish games on xbox live arcade
