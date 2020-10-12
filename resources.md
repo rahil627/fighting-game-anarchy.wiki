@@ -18,8 +18,8 @@ It’s likely a combination of:
 ### international hangouts
 #### international forums
 these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions in the 90s and 2000s, making them possibly the best written source for [writings on theory](theory).
-- smashboards
-- shroyuken
+- [smashboards](https://smashboards.com/forums/), the main site has a more commercial appearance, stick to the forums content
+- [shoryuken](https://forums.shoryuken.com/), the main site has become commercialized, full of click-bait articles, stick to the forums content
 - ...
 
 #### newer digital places (a mix of grassroots and uprooted, often suburban or remote, even international individuals, but at least still community-oriented)
@@ -28,7 +28,7 @@ these forums brought disparate grassroots communities together, collectivizing b
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), community made and maintained list
   - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash; fgc, fighting-games; etc.)
   - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite the conceptual minded commentator, therefore attracting like-minds
-  - [Hoop Squad)(https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; Sajam is a more analytical game commentator, also therefore attracting like-minds
+  - [Hoop Squad](https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; Sajam is a more analytical game commentator, also therefore attracting like-minds
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
   - [Melee Training Room](https://disboard.org/server/589214248660631564), seems to have good morals and a friendly environment
