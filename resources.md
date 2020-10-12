@@ -75,7 +75,9 @@ national / international / major
 
 #### video game-making
 ##### game engines
-[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how to make a game**. 
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how a game is made**.
+
+**the quickest way to make a game is to make it. Making a top-down 2D game such as a schmup is the best way that I know how to learn.**
 
 a short list of video game engines, ordered by features / size, 
 2D
@@ -103,8 +105,8 @@ these can be used or combined to help you make your own game engine
 these provide access to the platform’s input (controllers) and output (graphics)
   - SDL(2), C
   - SFML, C++
-  - Lime, Haxe
-  - HashLink, Haxe
+  - Lime, Haxe, uses SDL?
+  - HashLink, Haxe, uses SDL
 
 ###### graphics back-ends
 these provide access to the graphics api
