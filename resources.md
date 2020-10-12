@@ -52,20 +52,15 @@ avoid these places! unless you only follow your real mostly local friends, these
   - etc. non-grassroots oriented web software
 
 ## wikis
-http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
-  - a list of most game-specific wikis (smashwiki, etc.)
-
-http://wiki.shoryuken.com/Main_Page
-  - a wiki for all traditional FGs
-
-gamepedia.com/fandom.com
-  - these just give data about the game. These are mostly for hardcore fanboys and fangirls, ew! Though, some of these wikis may contain frame data, referenced from elsewhere
+[a list of most game-specific wikis](http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory), smashwiki ‘n so on...
+[a wiki for all traditional FGs](http://wiki.shoryuken.com/Main_Page)
+gamepedia.com/fandom.com wikis, these just give data about the game. These are mostly for hardcore fanboys and fangirls, ew! Though, some of these wikis may contain frame data, referenced from elsewhere. 
 
 https://en.m.wikipedia.org/wiki/Fighting_game
 https://en.m.wikipedia.org/wiki/List_of_fighting_games
 https://en.m.wikipedia.org/wiki/Fighting_game_community
   - lol. these were probably written by much later generations and probably need some love
 
-## tourneys
+## tourneys?
 local  
 national / international / major
