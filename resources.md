@@ -26,7 +26,7 @@ these forums brought disparate grassroots communities together, collectivizing b
   - FGA discord server [todo: get link] :)
   - [smashcords](https://smashcords.com/)
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview) 
-  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash etc.)
+  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash; fgc, fighting-games; etc.)
   - [The People’s Server by Scar](https://discord.com/invite/RF99Chq), Scar can be quite conceptual minded, therefore attracting like-minds
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
