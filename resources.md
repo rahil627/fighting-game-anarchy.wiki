@@ -63,19 +63,19 @@ national / international / major
 ## making
 ### tools
 https://itch.io/game-development/engines/most-projects
-  - a list of game engines used by itch-io game jammers, sorted by most used / popular
-  - also a very good place to see source code of various simple games, before they become too large or too abstracted; this is probably **the quickest way to understand how to make a game**
+a list of game engines used by itch-io game jammers, sorted by most used / popular. 
+also a very good place to see source code of various simple games, before they become too large or too abstracted; this is probably **the quickest way to understand how to make a game**. 
 
 a short list of video game engines, ordered by features / size, 
 2D
-  - custom (i’m guessing all of the great fighting games had engines built along-side the game, unfortunately there aren’t any good fg specific engines [todo: make one!])
+  - custom (i’m guessing all of the great fighting games had engines built along-side the game, unfortunately there aren’t any good public fg specific engines [todo: make one!])
   - Unity (Mono)
   - Godot (Mono)
   - Heaps (Haxe/HashLink)
   - GameMaker (with and without programing)
   - Construct (no programming)
-  - HaxeFlixel (Haxe)
-  - HaxePunk (Haxe) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
+  - HaxeFlixel (Haxe/native)
+  - HaxePunk (Haxe/native) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
   - MonoGame (Mono)
   - M.U.G.E.N.? (lol)
 
