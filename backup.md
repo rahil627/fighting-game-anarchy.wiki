@@ -1,3 +1,5 @@
+a place to gather any data made and used beyond this wiki or the discord.
+
 discord data:
 
 
