@@ -17,9 +17,9 @@ It’s likely a combination of:
 
 ### international hangouts
 #### international forums
-these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions in the 90s and 2000s, making them possibly the best written source for [writings on theory](theory).
-- [smashboards](https://smashboards.com/forums/), avoid the main site: it has a more commercial appearance, stick to the forums content; still hasn’t changed from old forums software to discourse
-- [shoryuken](https://forums.shoryuken.com/), avoid the main site: it has become commercialized, full of click-bait articles, stick to the forums content; updated to discourse; try searching for ‘theory #fighting-games:fighting-game-discussion’
+these forums brought disparate grassroots communities together, usually collectivizing beneath a single game. They were also the OG place for heated discussions in the 90s and 2000s, making them possibly the best written source for [writings and discussions on theory](theory).
+- [smashboards](https://smashboards.com/forums/), *the* smash forums; avoid the main site: it has a more commercial appearance, stick to the forums content; still hasn’t changed from old forums software to discourse
+- [shoryuken](https://forums.shoryuken.com/), *the* forums for Street Fighter and possibly most traditional 2D fighting games; avoid the main site: it has become commercialized, full of click-bait articles, stick to the forums content; updated to discourse; try searching for ‘theory #fighting-games:fighting-game-discussion’
 - ...
 
 #### newer digital places (a mix of grassroots and uprooted, often suburban or remote, even international individuals, but at least still community-oriented)
