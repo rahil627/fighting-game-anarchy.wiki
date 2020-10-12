@@ -1,6 +1,7 @@
 a list of resources beyond this wiki  
 [todo: may have to split this and place a resources page in each category]  
 [note: try to order resources by putting the most grassrooted on top]
+just have to ask friends what their most common and favorite resources are...
 
 
 ## hangouts:
@@ -27,12 +28,13 @@ these forums brought disparate grassroots communities together, collectivizing b
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview) 
   - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash etc.)
   - [The People’s Server by Scar](https://discord.com/invite/RF99Chq), Scar can be quite conceptual minded, therefore attracting like-minds
-  - twitch?
+  - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
 
 ### non-grassroots hangouts:
-avoid these places!
+avoid these places! these are more for fanboys/girls
   - twitter
   - reddit
+  - twitch
   - etc. non-grassroots oriented web software
 
 ## wikis
