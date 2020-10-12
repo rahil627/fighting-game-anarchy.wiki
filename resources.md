@@ -73,7 +73,7 @@ national / international / major
 
 a short list of video game engines, ordered by features / size, 
 2D
-  - custom (i’m guessing all of the great fighting games had engines built along-side the game, unfortunately there aren’t any good public fg specific engines [todo: make one!])
+  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**
   - Unity, Mono, C# or custom scripting language UnityScript preferred
   - Godot, Mono, custom scripting language GDScript preferred
   - Heaps, Haxe/HashLink
@@ -85,7 +85,7 @@ a short list of video game engines, ordered by features / size,
   - M.U.G.E.N.?, lol
 
 3D
-- custom
-- Unity
-- Unreal, C/C++?
-- Godot
+  - custom
+  - Unreal, C/C++?
+  - Unity
+  - Godot
