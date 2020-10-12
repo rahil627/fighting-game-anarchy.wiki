@@ -14,6 +14,8 @@ It’s likely a combination of:
 - a local-based forums (which includes the knowledge-base)
 — this could be part of a larger forum (as in smashboards); a sub-forum
 
+Nowadays, most of the communities moved from forums to chat channels (discord), though still keeping their forums, using them less frequently, more for things that should be written.
+
 
 ### international hangouts
 #### international forums
@@ -23,19 +25,24 @@ these forums brought disparate grassroots communities together, usually collecti
 - ...
 
 #### newer digital places (a mix of grassroots and uprooted, often suburban or remote, even international individuals, but at least still community-oriented)
-  - FGA discord server [todo: get link] :)
-  - [smashcords](https://smashcords.com/), made by Lewdcario
-  - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), community made and maintained list
-  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash; fgc, fighting-games; etc.)
-  - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite the conceptual minded commentator, therefore attracting like-minds
-  - [Hoop Squad](https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; Sajam is a more analytical game commentator, also therefore attracting like-minds
-  - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
+
+  - [smashcords](https://smashcords.com/), by Lewdcario, attempts to gather public discord servers, especially grassroots / regional ones
+  - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
+  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have to try various tags (melee, ssbm, smash; fgc, fighting-games; etc.) because the search function sucks and servers are limited to using 5 tags
+  - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite the conceptual minded commentator, therefore likely attracting like-minds
+  - [Hoop Squad](https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; Sajam is a more analytical game commentator, therefore also likely attracting like-minds
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
-  - [Melee Training Room](https://disboard.org/server/589214248660631564), seems to have good morals and a friendly environment
-  - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, surely can just find people to make stuff with here
+  - [Melee Training Room](https://disboard.org/server/589214248660631564), solely by the description, seems to have good morals and a friendly environment
+
+#### research-oriented
+  - [fighting game anarchy / dao of fighting](todo: get link) :)
+  - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
+
+#### making-oriented
+  - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, a general game-making server, surely can find people to make stuff with here and share game-making knowledge and tools with
 
 ### non-grassroots hangouts:
-avoid these places! these are more for fanboys/girls
+avoid these places! unless you only follow your real mostly local friends, these are more for fanboys/girls and/or people with egos
   - twitter
   - reddit
   - twitch
@@ -46,15 +53,15 @@ http://wiki.shoryuken.com/Shoryuken_Wiki!:Game_Directory
   - a list of most game-specific wikis (smashwiki, etc.)
 
 http://wiki.shoryuken.com/Main_Page
-  - a wiki for all traditional FGs!(?)
+  - a wiki for all traditional FGs
 
-gamepedia/fandom
-  - are for fanboys and fangirls, ew!
+gamepedia.com/fandom.com
+  - these just give data about the game. These are mostly for hardcore fanboys and fangirls, ew! Though, some of these wikis may contain frame data, referenced from elsewhere
 
 https://en.m.wikipedia.org/wiki/Fighting_game
 https://en.m.wikipedia.org/wiki/List_of_fighting_games
 https://en.m.wikipedia.org/wiki/Fighting_game_community
-  - lol. these were probably written by much later generations and need the love of wiser, older people
+  - lol. these were probably written by much later generations and probably need some love
 
 ## tourneys
 local  
@@ -62,25 +69,23 @@ national / international / major
 
 ## making
 ### tools
-https://itch.io/game-development/engines/most-projects
-a list of game engines used by itch-io game jammers, sorted by most used / popular. 
-also a very good place to see source code of various simple games, before they become too large or too abstracted; this is probably **the quickest way to understand how to make a game**. 
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how to make a game**. 
 
 a short list of video game engines, ordered by features / size, 
 2D
   - custom (i’m guessing all of the great fighting games had engines built along-side the game, unfortunately there aren’t any good public fg specific engines [todo: make one!])
-  - Unity (Mono)
-  - Godot (Mono)
-  - Heaps (Haxe/HashLink)
-  - GameMaker (with and without programing)
-  - Construct (no programming)
-  - HaxeFlixel (Haxe/native)
-  - HaxePunk (Haxe/native) (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
-  - MonoGame (Mono)
-  - M.U.G.E.N.? (lol)
+  - Unity, Mono, C# or custom scripting language UnityScript preferred
+  - Godot, Mono, custom scripting language GDScript preferred
+  - Heaps, Haxe/HashLink
+  - GameMaker, with and without programing, custom scripting language
+  - Construct, no programming
+  - HaxeFlixel, Haxe/native,
+  - HaxePunk, Haxe/native, (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
+  - MonoGame, Mono
+  - M.U.G.E.N.?, lol
 
 3D
 - custom
-- Unity (Mono)
-- Unreal (C/C++)
-- Godot (Mono)
+- Unity
+- Unreal, C/C++?
+- Godot
