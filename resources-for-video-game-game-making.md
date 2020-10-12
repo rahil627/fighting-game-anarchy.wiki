@@ -1,0 +1,51 @@
+# game engines
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how a game is made**.
+
+**the quickest way to make a game is to make it. Making a top-down 2D game such as a schmup is the best way that I know how to learn.**
+
+a short list of video game engines, ordered by features / size, 
+2D
+  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**
+  - Unity, Mono, C# or custom scripting language UnityScript preferred
+  - Godot, Mono, custom scripting language GDScript preferred
+  - Heaps, Haxe/HashLink
+  - GameMaker, with and without programing, custom scripting language
+  - Construct, no programming
+  - HaxeFlixel, Haxe/native,
+  - HaxePunk, Haxe/native, (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
+  - MonoGame, Mono
+  - M.U.G.E.N.?, lol
+
+3D
+  - custom
+  - Unreal, C/C++?
+  - Unity
+  - Godot
+
+# software frameworks
+these can be used or combined to help you make your own game engine
+
+## media frameworks, media layers, foundational frameworks, etc.:
+these provide access to the platform’s input (controllers) and output (graphics)
+  - SDL(2), C, the de facto library
+  - SFML, C++
+  - Lime, Haxe, uses SDL?, used by OpenFL
+  - HashLink, Haxe, uses SDL, used by Heaps.io
+
+## graphics back-ends
+these provide access to the graphics api
+  - GLFW, C?, very low-level(?) OpenGL api
+  - BGFX, C?, high and low level?
+  - Kha, Haxe, high and low level
+  - OpenFL, Haxe, high-level flash-like api only?
+  - NME, Haxe, high-level flash-like(?) api only?
+
+## game engine front-end
+this is the part you make
+
+though you make this from scratch, it can help to look at other open-source engines to get an idea. I’d suggest look at the following:
+FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: scene, layers, ids, entities, camera, composition (neither inheritance nor components)
+Flixel/HaxeFlixel, like FlashPunk/HaxePunk but with more helper singletons, this was way more popular too
+Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Unity, also it being written in Haxe makes it much easier than the other C/C++ engines to read
+Godot, 2d/3d, entity-component, with a game editor, much smaller than Unity so it’s possible to read it...
+Unity, 2d/3d, entity-component, with a game editor, although not open-source it’s worth trying the most complete free-to-use engine
