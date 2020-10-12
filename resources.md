@@ -27,7 +27,8 @@ these forums brought disparate grassroots communities together, collectivizing b
   - [smashcords](https://smashcords.com/)
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview) 
   - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash; fgc, fighting-games; etc.)
-  - [The People’s Server by Scar](https://discord.com/invite/RF99Chq), Scar can be quite conceptual minded, therefore attracting like-minds
+  - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite conceptual minded, therefore attracting like-minds
+  - [Hoop Squad)(https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; a more analytical game commentator, also therefore attracting like-minds
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
   - [Melee Training Room](https://disboard.org/server/589214248660631564), seems to have good morals and a friendly environment
