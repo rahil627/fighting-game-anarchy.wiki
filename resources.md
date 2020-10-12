@@ -17,7 +17,7 @@ It’s likely a combination of:
 - a local-based forums (which includes the knowledge-base)
 — this could be part of a larger forum (as in smashboards); a sub-forum
 
-Nowadays, most of the communities moved from forums to chat channels (discord), though still keeping their forums, using them less frequently, more for things that should be written.
+Nowadays, most of the communities moved from forums to chat channels (discord), though still keeping their forums, using them less frequently, more for things that should be written.., or for re-living old memories.
 
 
 ### international hangouts
@@ -27,21 +27,25 @@ these forums brought disparate grassroots communities together, usually collecti
 - [shoryuken](https://forums.shoryuken.com/), *the* forums for Street Fighter and possibly most traditional 2D fighting games; avoid the main site: it has become commercialized, full of click-bait articles, stick to the forums content; updated to discourse; try searching for ‘theory #fighting-games:fighting-game-discussion’
 - ...
 
-#### newer digital places (a mix of grassroots and uprooted, often suburban or remote, even international individuals, but at least still community-oriented)
+#### newer digital places
+these are can be grassrooted, a mix of grassroots and uprooted (often suburban or remote, even international individuals), or absolutely uprooted. No matter their roots, most still attempt to be communities.
 
-  - [smashcords](https://smashcords.com/), by Lewdcario, attempts to gather public discord servers, especially grassroots / regional ones
-  - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
-  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have to try various tags (melee, ssbm, smash; fgc, fighting-games; etc.) because the search function sucks and servers are limited to using 5 tags
+##### lists of discord servers
+  - [smashcords](https://smashcords.com/) by Lewdcario, attempts to gather public discord servers, especially grassroots / regional ones
+  - [FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
+  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: my discord discovery doesn’t work on iOS ), you have to try various tags (melee, ssbm, smash; fgc, fighting-games; etc.) because the search function sucks and servers are limited to using 5 tags
+
+##### a short-list of discord servers that may be helpful / in the interests of FGA
   - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite the conceptual minded commentator, therefore likely attracting like-minds
   - [Hoop Squad](https://discordapp.com/invite/hoopsquad); Sajam (‘n Tasty Steve?) ‘n squad’s server; Sajam is a more analytical game commentator, therefore also likely attracting like-minds
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
   - [Melee Training Room](https://disboard.org/server/589214248660631564), solely by the description, seems to have good morals and a friendly environment
 
-#### research-oriented
+##### research-oriented
   - [fighting game anarchy / dao of fighting](todo: get link) :)
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
 
-#### making-oriented
+##### making-oriented
   - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, a general game-making server, surely can find people to make stuff with here and share game-making knowledge and tools with
 
 ### non-grassroots hangouts:
