@@ -24,7 +24,7 @@ these forums brought disparate grassroots communities together, collectivizing b
 
 #### newer digital places (a mix of grassroots and uprooted, often suburban or remote, even international individuals, but at least still community-oriented)
   - FGA discord server [todo: get link] :)
-  - [smashcords](https://smashcords.com/), community member made
+  - [smashcords](https://smashcords.com/), made by Lewdcario
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), community made and maintained list
   - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash; fgc, fighting-games; etc.)
   - [The People’s Server](https://discord.com/invite/RF99Chq), Scar’s server; Scar can be quite the conceptual minded commentator, therefore attracting like-minds
