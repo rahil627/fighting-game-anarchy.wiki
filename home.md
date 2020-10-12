@@ -1,4 +1,4 @@
-title: hearth
+[title: hearth]
 
 Welcome to the anarchy, fighter
 
