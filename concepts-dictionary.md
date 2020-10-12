@@ -8,3 +8,7 @@ can either write from scratch or grab from other similar dictionaries on the web
 * read - guessing the opponent’s next move and placing an attack in that area
 * trash-talking - :P 
 * sandbagging - :)
+
+abbreviations:
+  - fg - fighting games, using fgs for plural is confusing, FGs is ok
+  - fgc - something closely associated to the terrible popularity surge of e-sports
