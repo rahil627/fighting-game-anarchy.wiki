@@ -1,3 +1,5 @@
+title: art of fighting
+
 maybe separated by theoretical topic  
 links to specific classic forum threads, of discussions and analysis essays  
 links to specific video commentary with timestamps  
