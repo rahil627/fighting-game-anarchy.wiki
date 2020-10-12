@@ -1,3 +1,5 @@
+title art of making
+
 ## overview
 a simple overview about making fgs
 
