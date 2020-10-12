@@ -10,7 +10,7 @@ notes on tags:
 game-development > game-dev > game-making  
 philosophy > game-philosophy  
 melee or ssbm?  
-game-art?
+game-art? if you search ‘game art’, the server will show, it just won’t show if the person searched by the separate tags (art, game)
 
 description:  
 Fighting Games Anarchy is a community-driven knowledge-base for the documentation, research, and development of fighting games. Use and participate in the wiki to share great theoretical / philosophical writings, or to find fighting game game-making resources. Or just come ‘n hang out!
