@@ -20,7 +20,7 @@ a short list of video game engines, ordered by features / size,
 ### 3D
   - custom
   - Unreal, C/C++?
-  - Unity
+  - **Unity**
   - Godot
 
 ## software frameworks
@@ -28,18 +28,21 @@ these can be used or combined to help you make your own game engine
 
 ### media frameworks, media layers, foundational frameworks, etc.:
 these provide access to the platform’s input (controllers) and output (graphics)
-  - SDL(2), C, the de facto library
+  - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
-  - Lime, Haxe, uses SDL?, used by OpenFL
-  - HashLink, Haxe, uses SDL, used by Heaps.io
+  - MonoGame, Mono, copies XNA’s api, this was a popular choice for C# users
+  - FNA, Mono, copies XNA 4.0’s api, and just maintains that to retain longevity
+  - HashLink, Haxe, uses SDL, used by Heaps.io, **probably my personal choice to start**
+  - Kha, Haxe, high and low level apis
+  - Lime, Haxe, low-level
+  - OpenFL, Haxe, uses Lime, high-level flash-like api
+  - NME, Haxe, high-level flash-like api
+ 
 
 ### graphics back-ends
 these provide access to the graphics api
   - GLFW, C?, very low-level(?) OpenGL api
   - BGFX, C?, high and low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
-  - Kha, Haxe, high and low level
-  - OpenFL, Haxe, high-level flash-like api only?
-  - NME, Haxe, high-level flash-like(?) api only?
 
 ### game engine front-end
 this is the part you make
@@ -47,6 +50,7 @@ this is the part you make
 though you make this yourself, it can help to look at other open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: scene, layers, ids, entities, camera, composition (minimal inheritance, no components)
   - Flixel/HaxeFlixel, like FlashPunk/HaxePunk but with more helper singletons, this made it much easier to use though made it felt more limited, bloated, and less creative
+  - Monocle Engine, 2d with 3d possibilities, FlashPunk for MonoGame
   - Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Godot, also it simply being written in Haxe makes it much easier than the other C/C++ engines to read
   - Godot, 2d/3d, entity-component, with a game editor, much smaller than Unity yet already quite complex so you can just imagine what Unity or Unreal is like...
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source it’s worth trying the most complete free-to-use engine
