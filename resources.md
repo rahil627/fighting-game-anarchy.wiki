@@ -1,7 +1,10 @@
 a list of resources beyond this wiki  
+
 [todo: may have to split this and place a resources page in each category]  
-[note: try to order resources by putting the most grassrooted on top]
-just have to ask friends what their most common and favorite resources are...
+
+note: try to order resources by putting the most grassrooted on top
+
+**the best method may be to simply just ask friends or theory-oriented people what their most commonly shared and favorite resources are...**
 
 
 ## hangouts:
@@ -69,6 +72,9 @@ national / international / major
 
 ## making
 ### tools
+
+#### video game-making
+##### game engines
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how to make a game**. 
 
 a short list of video game engines, ordered by features / size, 
@@ -89,3 +95,21 @@ a short list of video game engines, ordered by features / size,
   - Unreal, C/C++?
   - Unity
   - Godot
+
+##### software frameworks
+these can be used or combined to help you make your own game engine
+
+###### media frameworks, media layers, foundational frameworks, etc.:
+these provide access to the platform’s input (controllers) and output (graphics)
+  - SDL(2), C
+  - SFML, C++
+  - Lime, Haxe
+  - HashLink, Haxe
+
+###### graphics back-ends
+these provide access to the graphics api
+  - GLFW, C?, very low-level?
+  - BGFX, C?, high and low level?
+  - Kha, Haxe, high and low level
+  - OpenFL, Haxe, high-level flash-like api only?
+  - NME, Haxe, high-level flash-like api only?
