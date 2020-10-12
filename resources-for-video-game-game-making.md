@@ -8,13 +8,12 @@ a short list of video game engines, ordered by features / size,
 ### 2D
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**
   - Unity, Mono, C# or custom scripting language UnityScript preferred
-  - Godot, Mono, custom scripting language GDScript preferred
-  - Heaps, Haxe/HashLink
+  - **Godot**, Mono, custom scripting language GDScript preferred, 2d emphasis along with 3d potential
+  - Heaps, Haxe/HashLink, **though not Godot I believe you would learn the most about game programming and game engines using this**
   - GameMaker, with and without programing, custom scripting language
-  - Construct, no programming
+  - **Construct, no programming, my personal choice for non-programmers** over GameMaker
   - HaxeFlixel, Haxe/native,
-  - HaxePunk, Haxe/native, (also: Monocle Engine, Foster, blah, etc: by Matt Thronson, Noell Berry, ‘n crew)
-  - MonoGame, Mono
+  - **HaxePunk, Haxe/native, (also: Monocle Engine, Foster, Strawberry blah, etc: by Matt Thronson, Noell Berry, ‘n crew), all of these are possible starting points of making a simple game engine**
   - M.U.G.E.N.?, lol
 
 ### 3D
@@ -30,13 +29,13 @@ these can be used or combined to help you make your own game engine
 these provide access to the platform’s input (controllers) and output (graphics)
   - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
-  - MonoGame, Mono, copies XNA’s api, this was a popular choice for C# users
-  - FNA, Mono, copies XNA 4.0’s api, and just maintains that to retain longevity
   - HashLink, Haxe, uses SDL, used by Heaps.io, **probably my personal choice to start**
   - Kha, Haxe, high and low level apis
   - Lime, Haxe, low-level
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, high-level flash-like api
+  - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this was a popular choice for C# users
+  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity
  
 
 ### graphics back-ends
