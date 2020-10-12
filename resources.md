@@ -11,21 +11,22 @@ It’s likely a combination of:
 - a group of local physical hangout spots (a friend’s home, an organizer’s home, a local game shop, a local arcade, a university common room...),
 - a chat channel (irc, aim, teamspeak, steam, discord, etc.)
 - a local-based forums (which includes the knowledge-base)
-— this could be part of a larger forum (as in smashboards)
+— this could be part of a larger forum (as in smashboards); a sub-forum
 
 
 ### international hangouts
 #### international forums
-these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions, making them possibly the best written source for writings on theory.
+these forums brought disparate grassroots communities together, collectivizing beneath a single game. They were also the OG place for heated discussions in the 90s and 2000s, making them possibly the best written source for [writings on theory](theory).
 - smashboards
 - shroyuken
 - ...
 
-#### newer digital places (not grassroots, but at least community-oriented)
+#### newer digital places (a mix of grassroots and uprooted, often suburban or remote individuals, but at least still community-oriented)
   - FGA discord server [todo: get link] :)
   - [smashcords](https://smashcords.com/)
   - [(traditional-)FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview) 
-  - https://disboard.org/servers/tag/fighting-games
+  - [public discord server search](https://disboard.org/servers/tag/fighting-games) (todo: find the official discord search link), you have yo try various tags (melee, ssbm, smash etc.)
+  - [The People’s Server by Scar](https://discord.com/invite/RF99Chq), Scar can be quite conceptual minded, therefore attracting like-minds
   - twitch?
 
 ### non-grassroots hangouts:
