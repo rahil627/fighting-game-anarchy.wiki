@@ -32,6 +32,7 @@ these forums brought disparate grassroots communities together, collectivizing b
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
   - [Melee Newbie Netplay](https://disboard.org/server/722657815667146814), 1000+ online!
   - [Melee Training Room](https://disboard.org/server/589214248660631564), seems to have good morals and a friendly environment
+  - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, surely can just find people to make stuff with here
 
 ### non-grassroots hangouts:
 avoid these places! these are more for fanboys/girls
