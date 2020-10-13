@@ -1,4 +1,4 @@
-I think I wrote this for a KickStarter, but then just kept working on it, figuring out what I really want.
+I think I wrote this for a KickStarter during a very very bad time, but then just kept working on it, figuring out what I really want. I never went through with it.
 
 - - -
 
