@@ -42,7 +42,7 @@ these provide access to the platform’s input (controllers) and output (graphic
 ### graphics back-ends
 these provide access to the graphics api
   - GLFW, C?, very low-level(?) OpenGL api
-  - BGFX, C?, high and low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
+  - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
   - ...
 
 ### game engine front-end
