@@ -1,8 +1,10 @@
 # tools
 ## game engines
-[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how a game is made**.
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to understand how a game is made**.
 
 **the quickest way to make a game is to make it. Making a top-down 2D game such as a schmup is the best way that I know how to learn.**
+
+a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C or can compile down to C (Haxe) are chosen because they enable the engine to be cross-platform (most devices use C and perform the fastest.
 
 a short list of video game engines, ordered by features / size, 
 ### 2D
