@@ -8,7 +8,7 @@ just gather shit for now, can organize later!
 ...
 
 tips:  
-The good stuff is likely deep deep within the forums, somewhere in the local / area-based discussions (3.5 million posts for smashboard’s area-based sub-forums). **The best way may be to simply ask friends, especially more literate ones, for their favorite theoretical writings. It’s also very likely there already are archived lists of great posts somewhere. If not, try asking a more nerdy members within each game-community.**
+The good stuff is likely deep deep within the forums, somewhere in the local / area-based discussions (3.5 million posts for smashboard’s area-based sub-forums). **The best way may be to simply ask friends, especially more literate ones, for their favorite theoretical writings ‘n discussions, for what they’ve most frequently shared with others, for their favorite writers. It’s also very likely that there already are archived lists of great posts somewhere. If not, try asking a more nerdy members within each game-community.**
 
 It looks like some people on the smashboards have made their own little archive of historical writings ‘n discussions: [melee back room](https://smashboards.com/forums/archive-melee-back-room.204/)
 
