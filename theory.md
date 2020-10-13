@@ -1,4 +1,4 @@
-title: art of fighting
+[title: art of fighting]
 
 maybe separated by theoretical topic  
 links to specific classic forum threads, of discussions and analysis essays  
