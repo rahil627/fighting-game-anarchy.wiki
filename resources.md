@@ -49,9 +49,9 @@ these are can be grassrooted, a mix of grassroots and uprooted (often suburban o
   - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, a general game-making server, surely can find people to make stuff with here and share game-making knowledge and tools with
 
 ### non-grassroots hangouts:
-avoid these places! unless you only follow your real mostly local friends, these are more for fanboys/girls and/or people with egos
+avoid these places! unless you only follow your real mostly local friends, these are more for fanboys/girls and/or people with egos or the institutionalized
   - institutions (universities...)
-  - twitter
+  - twitter, can be good for messaging people
   - reddit
   - twitch
   - etc. non-grassroots oriented web software
