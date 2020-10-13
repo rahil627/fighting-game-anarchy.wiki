@@ -19,7 +19,7 @@ It looks like some people on the smashboards have made their own little archive 
 
 ### newer stuff, newer media
   - [Sajam talks general fighting game strategy [video series]](https://m.youtube.com/playlist?list=PL6Zpep0TMBYT91-iSLnHZQi_K6KHJQr-o)
-  - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series)), recommended by members of Hoop Squad
+  - [Domination 101 by Seth Killian [writing series]](https://risingthunder.fandom.com/wiki/Domination_101_(article_series))
 
 ### from CF discord’s (Setchi & crew & community) faqs
 Q: Tournament/improvement mindset???
