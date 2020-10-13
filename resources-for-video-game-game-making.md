@@ -4,7 +4,7 @@
 
 **the quickest way to make a game is to make it. Making a top-down 2D game such as a schmup is the best way that I know how to learn.**
 
-a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C or can compile down to C (Haxe) are chosen because they enable the engine to be cross-platform (most devices use C and perform the fastest.
+a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C, or can talk to C (Lua), or can compile down to C (Haxe, Dart?) are chosen because they enable the engine to be natively cross-platform since most devices use C, and perform at near-C speeds.
 
 a short list of video game engines, ordered by features / size, 
 ### 2D
@@ -32,13 +32,13 @@ these provide access to the platform’s input (controllers) and output (graphic
   - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
   - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists, **this has everything but the engine!**
-  - HashLink, Haxe, uses SDL, used by Heaps.io, easy to understand for such a large engine, **probably my personal choice to start**
+  - HashLink, Haxe, uses SDL, used by Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
   - Kha, Haxe, high and low level apis, good performance but for some reason it doesn’t seem to ever have caught on...
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, uses SDL?, high-level flash-like api
   - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this seemed like a popular choice for C# people, but it was mostly used because Microsoft forced you to use it to to publish games on xbox live arcade
-  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that.
+  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that...
  
 
 ### graphics back-ends
