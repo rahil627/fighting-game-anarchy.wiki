@@ -13,7 +13,7 @@ a short list of video game engines, ordered by features / size,
   - **Godot**, Mono, custom scripting language GDScript preferred, 2d emphasis along with 3d potential
   - Heaps, Haxe/HashLink, **though not Godot I believe you would learn the most about game programming and game engines using this**, examples: Dead Cells
   - GameMaker, with and without programing, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
-  - Construct, no programming, back in 2013 i’d absolutely choose Construct over GameMaker but now I have no clue
+  - Construct, no programming, back in 2013 **this thing worked like a dream**, I have no clue how it is now though
   - HaxeFlixel, Haxe/native,
   - **HaxePunk, Haxe/native, (also: Monocle Engine, Foster, Strawberry blah, etc: by Matt Thronson, Noell Berry, ‘n crew), all of these are possible starting points of making a simple game engine**
   - M.U.G.E.N.?, lol
