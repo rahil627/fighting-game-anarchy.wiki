@@ -50,6 +50,7 @@ these are can be grassrooted, a mix of grassroots and uprooted (often suburban o
 
 ### non-grassroots hangouts:
 avoid these places! unless you only follow your real mostly local friends, these are more for fanboys/girls and/or people with egos
+  - institutions (universities...)
   - twitter
   - reddit
   - twitch
