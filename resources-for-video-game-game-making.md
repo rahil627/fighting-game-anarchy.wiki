@@ -8,7 +8,7 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 a short list of video game engines, ordered by features / size, 
 ### 2D
-  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**
+  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
   - Unity, Mono, C# or custom scripting language UnityScript preferred
   - **Godot**, Mono, custom scripting language GDScript preferred, 2d emphasis along with 3d potential
   - Heaps, Haxe/HashLink, **though not Godot I believe you would learn the most about game programming and game engines using this**, examples: Dead Cells
@@ -31,9 +31,9 @@ these can be used or combined to help you make your own game engine
 these provide access to the platform’s input (controllers) and output (graphics)
   - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
-  - **OpenFrameworks**, C++, uses SDL, made for new media artists, **this has everything but the engine!**
+  - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists, **this has everything but the engine!**
   - HashLink, Haxe, uses SDL, used by Heaps.io, easy to understand for such a large engine, **probably my personal choice to start**
-  - Kha, Haxe, high and low level apis, good performance but for some reason it didn’t catch on
+  - Kha, Haxe, high and low level apis, good performance but for some reason it doesn’t seem to ever have caught on...
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, uses SDL?, high-level flash-like api
@@ -50,12 +50,12 @@ these provide access to the graphics api
 ### game engine front-end
 this is the part you make!
 
-though you make this yourself, it can help to look at other open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
+though you make this yourself simply adding what’s necessary, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: scene, layers, ids, entities, camera, composition (minimal inheritance, no components)
   - Flixel/HaxeFlixel, like FlashPunk/HaxePunk but with more helper singletons, this made it much easier to use though made it felt more limited, bloated, and less creative
-  - Monocle Engine, 2d with 3d possibilities, FlashPunk for MonoGame
+  - Monocle Engine, 2d/3d, FlashPunk for MonoGame
   - Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Godot, also it simply being written in Haxe makes it much easier than the other C/C++ engines to read
-  - Godot, 2d/3d, entity-component, with a game editor, much smaller than Unity yet already quite complex so you can just imagine what Unity or Unreal is like...
+  - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already too complex, so you can just imagine what Unity or Unreal is like...!
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source it’s worth trying the most complete free-to-use engine
 
-So, start with SDL or a media framework in your favorite higher-level langauge, then build-up as you need from there. Languages frequently used for game-making probably have bindings for SDL.
+So, start with a media framework in your favorite language then build-up as you need from there.
