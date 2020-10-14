@@ -19,7 +19,7 @@ these games neither contain special moves nor combo moves (but has a ton of comb
 - **Rivals of Ether**
 
 ### fighting games
-- Towerfall
+- **Towerfall**
 - SamuraiGunn
 - Foiled
 - Spelunky (death-match mode)
@@ -27,13 +27,13 @@ these games neither contain special moves nor combo moves (but has a ton of comb
 ### battle games?
 these games made you do something else to fight your opponent
 - Super Mario Bros. (vs mode)
-- Bomberman (death-match mode)
-- various mini-games from Mario Party [series]
-- various mini-games from WarioWare [series]
+- **Bomberman (death-match mode)**
+- **various mini-games from Mario Party [series]**
+- **various mini-games from WarioWare [series]**
 - Mario Kart [series] (battle mode)
 
 ### battle sports games?
-some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Now it’s a fighting game.
+some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Boom. Now it’s a fighting game!
 - Crystal Brawl, :)
 - Pole Riders, one of my favorite fighting games of all time!
 - BariBariBall, along with Crystal Brawl, one of the best examples of this genre
@@ -86,6 +86,7 @@ these games, often in addition to the already list of cumbersome special moves a
 ##### battle royale
 - PUBG
 - Fortnite
+- SpellCaster [or whatever it’s called]
 
 ### team deathmatch
 - Team Fortresss
