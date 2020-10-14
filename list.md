@@ -38,6 +38,7 @@ this is the genre i plan to make games in, working my way up in complexity
 - **SamuraiGunn**, a great example of minimal fighting game
 - **Crawl**, an absolute gem, though not a fighting game, it’s compelling to imagine if it were one
 - Nidhogg, cool for 10 minutes... some good ideas in it though
+- BrawlHalla, never played, appears to be smash-like
 - Spelunky (death-match mode)
 
 ### Smash-like games :) :)
