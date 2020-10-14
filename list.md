@@ -9,8 +9,9 @@ i think it may be best order it by simplicity, with simple on top. But still kee
 [fightbase](http://fightabase.com/gameSelect.aspx), hella ugly on my iPad, but maybe can ask for their data?  
 * [a list of full games made with mugen](https://mugen.fandom.com/wiki/Category:Full_Games)  
 * [a timeline of fighting games by fighters generation](http://www.fightersgeneration.com/features/timeline.html)  
+* [an ordered list of Capcom fighting games by Black Falcon Games](http://www.blackfalcongames.net/?p=211), ordered by time
 * [a list of Capcom fighting games by the Capcom fandom wiki](https://capcom.fandom.com/wiki/Category:Fighting_Games)  
-* [a great list of SNK games by Wikipedia](https://en.m.wikipedia.org/wiki/List_of_SNK_games), all games, not just fighting
+* [a list of SNK games by Wikipedia](https://en.m.wikipedia.org/wiki/List_of_SNK_games), all games, not just fighting ones
 * could try getting a list of games used at evo  
 * could try searching for e-sports games, although disliking the word very much
 
