@@ -57,7 +57,8 @@ this is where a lot of good traditional fighting games should belong. They often
 - **Street Fighter [series]**
 - **King of Fighters [series]**
 - **Guilty Gear [series]**
-- Samurai Showdown
+- Garou: Mark of the Wind
+- Samurai Shodown
 - ...
 
 ### SFII-like games with combo moves (built-in the game, different from natural combos)
