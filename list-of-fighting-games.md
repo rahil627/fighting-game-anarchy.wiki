@@ -8,6 +8,7 @@ i think it’s a good idea to categorize them by genre: traditional, smash, simp
 [fightbase](http://fightabase.com/gameSelect.aspx), hella ugly on my iPad, but maybe can ask for their data?
 
 # simple
+- Super Mario Bros. (vs mode)
 - Towerfall
 - SamuraiGunn
 - Foiled
