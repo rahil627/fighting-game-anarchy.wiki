@@ -1,4 +1,4 @@
-[title: hearth]
+title: hearth [todo: change upon site move]
 
 Welcome to the anarchy, fighter!
 
