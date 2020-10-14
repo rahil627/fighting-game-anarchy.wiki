@@ -10,23 +10,50 @@ i think it’s a good idea to categorize them by genre: traditional, smash, simp
 # simple
 maybe can separate battle games from fighting games somehow
 
+## Smash-like games
+these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive
+- **Smash [series]**
+- **Rivals of Ether**
+
+## fighting games
 - Towerfall
 - SamuraiGunn
 - Foiled
-- Bomberman (death-match mode)
 - Spelunky (death-match mode)
 
+## battle games?
+these games made you do something else to fight your opponent
 - Super Mario Bros. (vs mode)
+- Bomberman (death-match mode)
+- various mini-games from Mario Party [series]
+- various mini-games from WarioWare [series]
+- Mario Kart [series] (battle mode)
 
-# smash-like
-- Smash [series]
-- rivals of ether
+## battle sports games?
+some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Now it’s a fighting game.
+- Crystal Brawl, :)
+- Pole Riders, one of my favorite fighting games of all time! :)
+- BariBariBall, along with Crystal Brawl, one of the best examples of this genre
+- Hokra, possibly the most minimal example of this genre
+
+## sports games
+not a fighting game at all, not even a battle sports game, but good to have, so we know how to seperate
+- Super Tecmo Bowl
+- all standard sports games
 
 # traditional
-- Street Fighter [series]
-- Guilty Gear [series]
 
-- Mortal Kombat [series]
+## Street Fighter II like games
+this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious of the ones that didn’t, or just contained a few, as in SFV
+- **Street Fighter [series]**
+- **King of Fighters [series]**
+- **Guilty Gear [series]**
+- Samurai Showdown
+- ...
 
-- Tekken [series]
-- etc.
+## games with combo moves (built-in the game, different from natural combos)
+these games, often in addition to the already list of cumbersome special moves added a giant string of inputs in order to execute a combo move. Avoid these games!
+- Mortal Kombat [series], starting from MKIII
+- Killer Instinct [series], this is a series based off of that single stupid idea!
+- Tekken [series], this series blends combos, special moves, and normal attacks in an interesting way...
+- ...
