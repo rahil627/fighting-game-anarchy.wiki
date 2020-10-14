@@ -73,10 +73,12 @@ not a fighting game at all, not even a battle sports game, but good to have so w
 - World of Warcraft [series] (some sort of arena mode?)
 
 ### actually 3d third person
+i can’t recall... but i don’t think these took off as traditional or FPS have
 - ?
 
 ## third-person camera fixed view
-- PowerStone
+this seems to be an unexplored category... There’s surely some PowerStone lovers out there in the fgc world.
+- **PowerStone**
 - various mini-games from Mario Party
 - ...?
 
@@ -107,3 +109,12 @@ these games, like sports games, often have an objective other than killing the e
 - GoldenEye
 - Halo [series]
 - Call of Duty [series, after CoD:MW]
+
+## RTS:
+StarCraft [series]
+  - arena custom maps (like DOTA), wherein you control a single unit
+
+## turn-based?
+ew
+card games
+
