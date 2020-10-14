@@ -1,6 +1,6 @@
-[title: fgdb]
+eventually this may use a database. [title: fgdb?]
 
-i think it’s a good idea to categorize them by genre: traditional, smash, simple (for indie games, Bomberman deathmatch, etc.)
+i think it’s a good idea to categorize them by genre, especially based on the input: traditional, smash, simple (for indie games, Bomberman deathmatch, etc.)
 
 # list of lists / possible sources
 [wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
