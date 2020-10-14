@@ -22,7 +22,7 @@ this is the genre i plan to make games in, working my way up in complexity
 - Foiled
 - Spelunky (death-match mode)
 
-### Smash-like games
+### Smash-like games :) :)
 these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive
 - **Smash [series]**
 - **Rivals of Ether**
