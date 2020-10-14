@@ -14,7 +14,7 @@ i think it may be best order it by simplicity, with simple on top. But still kee
 * [a list of _all_ Capcom games by various contributors of Wikipedia](https://en.m.wikipedia.org/wiki/List_of_Capcom_games)
 * [fightbase](http://fightabase.com/gameSelect.aspx), this site is hideous on my iPad
 * could try getting a list of games used at evo  
-* could try searching for e-sports games, although disliking the word very much
+* could try searching for e-sports games
 
 # ideal data format
 comma separated values
