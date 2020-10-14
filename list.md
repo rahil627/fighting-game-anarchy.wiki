@@ -67,8 +67,8 @@ these games, often in addition to the already having a list of special moves for
 - Tekken [series], this game at least blended combos, special moves, and normal attacks in an interesting way...
 - ...
 
-### battle games?
-these games made you do something else to fight your opponent
+### battle games? party games?
+these games often made you do something else to fight your opponent, like fetching an item to throw at them. Many of these games existed as a separate mode of a much larger single player game.
 - Super Mario Bros. (vs mode)
 - **Bomberman (death-match mode)**
 - **various mini-games from Mario Party [series]**
