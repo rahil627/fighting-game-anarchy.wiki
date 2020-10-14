@@ -7,7 +7,8 @@ i think it may be best order it by simplicity, with simple on top. But still kee
 # sources
 [wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
 [fightbase](http://fightabase.com/gameSelect.aspx), hella ugly on my iPad, but maybe can ask for their data?  
-[a list of full games made with mugen](https://mugen.fandom.com/wiki/Category:Full_Games)  
+[a list of full games made with mugen](https://mugen.fandom.com/wiki/Category:Full_Games)
+[a timeline of fighting games by fighters generation](http://www.fightersgeneration.com/features/timeline.html)
 could try getting a list of games used at evo  
 could try searching for e-sports games, although disliking the word very much
 
