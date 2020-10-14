@@ -51,7 +51,7 @@ it would be nice to include a curated list of fighting game prototypes, collecti
 ### SFII-like games without special moves/attacks
 - ?
 
-### SF-II-like games with special moves/attacks
+### SF-II-like games aka traditional fighters
 this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious and separate the ones that didn’t, and list them under Smash-like games.
 - **Street Fighter [series]**
 - **King of Fighters [series]**
@@ -60,10 +60,10 @@ this is where a lot of good traditional fighting games should belong. They often
 - ...
 
 ### SFII-like games with combo moves (built-in the game, different from natural combos)
-these games, often in addition to the already list of cumbersome special moves added a giant string of inputs in order to execute a combo move. Avoid these games!
+these games, often in addition to the already having a list of special moves for each character, added giant strings of inputs in order to execute a combo move. Avoid these games!
 - Mortal Kombat [series], starting from MKIII
 - Killer Instinct [series], this is a series based off of that single stupid idea!
-- Tekken [series], this series blends combos, special moves, and normal attacks in an interesting way...
+- Tekken [series], this game at least blended combos, special moves, and normal attacks in an interesting way...
 - ...
 
 ### battle games?
@@ -77,7 +77,7 @@ these games made you do something else to fight your opponent
 ### battle sports games?
 some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Boom. Now it’s a fighting game!
 - Crystal Brawl, :)
-- Pole Riders, one of my favorite fighting games of all time!
+- **Pole Riders**, one of my favorite fighting games!
 - BariBariBall, along with Crystal Brawl, one of the best examples of this genre
 - Hokra, possibly the most minimal example of this genre
 
@@ -89,12 +89,13 @@ not a fighting game at all, not even a battle sports game, but good to have so w
 
 ## third-person camera view
 ### isometric (wtf does that even mean?)
+if you were to take out the item aspect of these games, they could all be potentially great fighting games. They often have a fighting game mode: PvP, arena, battlegrounds.
 - Diablo [series]
-- Guild Wars [series]
 - World of Warcraft [series] (some sort of arena mode?)
+- Guild Wars [series]
 
 ### actually 3d third person
-i can’t recall... but i don’t think these took off as traditional or FPS have
+i can’t recall... but i don’t think these took off compared to traditional or FPS
 - ?
 
 ## third-person camera fixed view
