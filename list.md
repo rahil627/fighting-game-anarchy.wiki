@@ -2,17 +2,15 @@ eventually this may use a database. [title: fgdb?]
 
 i think it’s a good idea to categorize them by genre, especially based on the input: traditional, smash, simple (for indie games, Bomberman deathmatch, etc.)
 
-# list of lists / possible sources
+# sources
 [wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
 [a list of full games made with mugen] (https://mugen.fandom.com/wiki/Category:Full_Games)  
-[fightbase](http://fightabase.com/gameSelect.aspx), hella ugly on my iPad, but maybe can ask for their data?
-
+[fightbase](http://fightabase.com/gameSelect.aspx), hella ugly on my iPad, but maybe can ask for their data?  
+could try getting a list of games used at evo  
+could try searching for e-sports games, although disliking the word very much
 
 # the list
-
-
-# video games
-## simple
+## video games
 maybe can separate battle games from fighting games somehow
 
 ### Smash-like games
@@ -37,19 +35,16 @@ these games made you do something else to fight your opponent
 ### battle sports games?
 some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Now it’s a fighting game.
 - Crystal Brawl, :)
-- Pole Riders, one of my favorite fighting games of all time! :)
+- Pole Riders, one of my favorite fighting games of all time!
 - BariBariBall, along with Crystal Brawl, one of the best examples of this genre
 - Hokra, possibly the most minimal example of this genre
 
 ### sports games
-not a fighting game at all, not even a battle sports game, but good to have, so we know how to seperate
+not a fighting game at all, not even a battle sports game, but good to have so we know how to separate
 - Super Tecmo Bowl
 - all standard sports games
 
-
-
-## traditional
-### Street Fighter II like games
+### Street Fighter II like games (normal attacks and special moves/attacks)
 this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious of the ones that didn’t, or just contained a few, as in SFV
 - **Street Fighter [series]**
 - **King of Fighters [series]**
@@ -57,7 +52,7 @@ this is where a lot of good traditional fighting games should belong. They often
 - Samurai Showdown
 - ...
 
-### games with combo moves (built-in the game, different from natural combos)
+### SFII-like games with combo moves (built-in the game, different from natural combos)
 these games, often in addition to the already list of cumbersome special moves added a giant string of inputs in order to execute a combo move. Avoid these games!
 - Mortal Kombat [series], starting from MKIII
 - Killer Instinct [series], this is a series based off of that single stupid idea!
