@@ -17,6 +17,8 @@ a short list of video game engines, ordered by features / size,
   - HaxeFlixel, Haxe/native,
   - **HaxePunk, Haxe/native, (also: Monocle Engine, Foster, Strawberry blah, etc: by Matt Thronson, Noell Berry, ‘n crew), all of these are possible starting points of making a simple game engine**
   - M.U.G.E.N.?, lol
+  - Love2D, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua?
+  - big Lua engines (Corona SDK, Defold, Gideros), many small companies I’ve personally known used Corona SDK, Defold seems to focus on it’s web target, and I’ve never heard of Gideros...
 
 ### 3D
   - custom
