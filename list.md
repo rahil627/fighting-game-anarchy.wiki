@@ -18,11 +18,27 @@ these games neither contain special moves nor combo moves (but has a ton of comb
 - **Smash [series]**
 - **Rivals of Ether**
 
-### fighting games
+### simple fighting games :)
+this is the genre i plan to make games in, working my way up in complexity
 - **Towerfall**
 - SamuraiGunn
 - Foiled
 - Spelunky (death-match mode)
+
+### Street Fighter II like games (normal attacks and special moves/attacks)
+this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious of the ones that didn’t, or just contained a few, as in SFV
+- **Street Fighter [series]**
+- **King of Fighters [series]**
+- **Guilty Gear [series]**
+- Samurai Showdown
+- ...
+
+### SFII-like games with combo moves (built-in the game, different from natural combos)
+these games, often in addition to the already list of cumbersome special moves added a giant string of inputs in order to execute a combo move. Avoid these games!
+- Mortal Kombat [series], starting from MKIII
+- Killer Instinct [series], this is a series based off of that single stupid idea!
+- Tekken [series], this series blends combos, special moves, and normal attacks in an interesting way...
+- ...
 
 ### battle games?
 these games made you do something else to fight your opponent
@@ -44,20 +60,6 @@ not a fighting game at all, not even a battle sports game, but good to have so w
 - Super Tecmo Bowl
 - all standard sports games
 
-### Street Fighter II like games (normal attacks and special moves/attacks)
-this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious of the ones that didn’t, or just contained a few, as in SFV
-- **Street Fighter [series]**
-- **King of Fighters [series]**
-- **Guilty Gear [series]**
-- Samurai Showdown
-- ...
-
-### SFII-like games with combo moves (built-in the game, different from natural combos)
-these games, often in addition to the already list of cumbersome special moves added a giant string of inputs in order to execute a combo move. Avoid these games!
-- Mortal Kombat [series], starting from MKIII
-- Killer Instinct [series], this is a series based off of that single stupid idea!
-- Tekken [series], this series blends combos, special moves, and normal attacks in an interesting way...
-- ...
 
 ## third-person camera view
 ### isometric (wtf does that even mean?)
