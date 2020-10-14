@@ -23,7 +23,7 @@ this is the genre i plan to make games in, working my way up in complexity
 - Spelunky (death-match mode)
 
 ### Smash-like games :) :)
-these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive
+these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive (but by no means simple)
 - **Smash [series]**
 - **Rivals of Ether**
 
@@ -31,7 +31,7 @@ these games neither contain special moves nor combo moves (but has a ton of comb
 - ?
 
 ### SF-II-like games with special moves/attacks
-this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious and separate the ones that didn’t
+this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious and separate the ones that didn’t, and list them under Smash-like games.
 - **Street Fighter [series]**
 - **King of Fighters [series]**
 - **Guilty Gear [series]**
