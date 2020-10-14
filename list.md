@@ -11,6 +11,18 @@ i think it may be best order it by simplicity, with simple on top. But still kee
 could try getting a list of games used at evo  
 could try searching for e-sports games, although disliking the word very much
 
+# ideal data format
+comma separated values
+title, creator, year, ... comments / notes
+
+camera style (currently the list uses this to separate categories)  
+input (currently the list uses this to separate categories
+
+other possible data fields:  
+can it be played (at all)? through an emulator or a recent console?  
+can it be played online? built-in or through an emulator  
+
+
 # the list
 ## video games
 maybe can separate battle games from fighting games somehow
