@@ -34,15 +34,16 @@ maybe can separate battle games from fighting games somehow
 
 ### simple fighting games :)
 this is the genre i plan to make games in, working my way up in complexity
-- **Towerfall**
-- SamuraiGunn
-- Foiled
+- **Towerfall**, the standard example of a minimal fighting game
+- **SamuraiGunn**, a great example of minimal fighting game
+- **Crawl**, an absolute gem, though not a fighting game, it’s compelling to imagine if it were one
+- Nidhogg, cool for 10 minutes... some good ideas in it though
 - Spelunky (death-match mode)
 
 ### Smash-like games :) :)
 these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive (but by no means simple)
 - **Smash [series]**
-- **Rivals of Ether**
+- **Rivals of Aether**
 
 ### game prototypes
 it would be nice to include a curated list of fighting game prototypes, collecting game prototypes that have interesting or good game systems ‘n mechanics.
