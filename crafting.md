@@ -1,4 +1,4 @@
-title art of making
+title: craft: the art of making [todo: change when site is moved]
 
 ## overview
 a simple overview about making fgs
