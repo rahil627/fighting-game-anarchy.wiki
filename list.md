@@ -1,8 +1,8 @@
-eventually this may use a database. [title: fgdb?]
+eventually this may use a database. [todo: title: fgdb?]
 
-i think it’s a good idea to categorize them by genre, especially based on the input: traditional, smash, simple (for indie games, Bomberman deathmatch, etc.)
+i think it might be a good idea to categorize them by genre. First based on the camera style, then based on input: traditional, smash, simple (for simple indie games, Bomberman deathmatch, etc.), ‘n so on.
 
-i think it may be best order it by simplicity, with simple on top, but still keep it separated by genre, since FPS is quite different from traditional fgs.
+i think it may be best order it by simplicity, with simple on top. But still keep it separated by genre, since FPS is quite different from traditional fgs.
 
 # sources
 [wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
@@ -26,6 +26,9 @@ this is the genre i plan to make games in, working my way up in complexity
 these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive (but by no means simple)
 - **Smash [series]**
 - **Rivals of Ether**
+
+### game prototypes
+it would be nice to include a curated list of fighting game prototypes, collecting game prototypes that have interesting or good game systems ‘n mechanics.
 
 ### SFII-like games without special moves/attacks
 - ?
