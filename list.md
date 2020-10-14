@@ -83,7 +83,7 @@ not a fighting game at all, not even a battle sports game, but good to have so w
 
 ## first-person camera view
 ### deathmatch
-- Half-Life
+- Half-Life (deathmatch)
 - * a ton of awesome half-life mods
 - Quake Deathmatch
 - Unreal Tournament
@@ -96,9 +96,14 @@ not a fighting game at all, not even a battle sports game, but good to have so w
 - SpellCaster [or whatever it’s called]
 
 ### team deathmatch
-- Team Fortresss
-- Counter-Strike
+these games, like sports games, often have an objective other than killing the enemy. Most have a pure deatchmatch mode tho.
+- * a ton of awesome half-life mods:
+- Team Fortresss [series]
+- Counter-Strike [series]
 - Vampire Slayer
-- Left 4 Dead
 - Dystopia
+- Left 4 Dead
 - ...
+- GoldenEye
+- Halo [series]
+- Call of Duty [series, after CoD:MW]
