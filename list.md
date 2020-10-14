@@ -2,6 +2,8 @@ eventually this may use a database. [title: fgdb?]
 
 i think it’s a good idea to categorize them by genre, especially based on the input: traditional, smash, simple (for indie games, Bomberman deathmatch, etc.)
 
+i think it may be best order it by simplicity, with simple on top, but still keep it separated by genre, since FPS is quite different from traditional fgs.
+
 # sources
 [wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
 [a list of full games made with mugen] (https://mugen.fandom.com/wiki/Category:Full_Games)  
@@ -13,11 +15,6 @@ could try searching for e-sports games, although disliking the word very much
 ## video games
 maybe can separate battle games from fighting games somehow
 
-### Smash-like games
-these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive
-- **Smash [series]**
-- **Rivals of Ether**
-
 ### simple fighting games :)
 this is the genre i plan to make games in, working my way up in complexity
 - **Towerfall**
@@ -25,8 +22,16 @@ this is the genre i plan to make games in, working my way up in complexity
 - Foiled
 - Spelunky (death-match mode)
 
-### Street Fighter II like games (normal attacks and special moves/attacks)
-this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious of the ones that didn’t, or just contained a few, as in SFV
+### Smash-like games
+these games neither contain special moves nor combo moves (but has a ton of combos!!), making them way way more accessible and intuitive
+- **Smash [series]**
+- **Rivals of Ether**
+
+### SFII-like games without special moves/attacks
+- ?
+
+### SF-II-like games with special moves/attacks
+this is where a lot of good traditional fighting games should belong. They often have special moves... but I’d be vey very curious and separate the ones that didn’t
 - **Street Fighter [series]**
 - **King of Fighters [series]**
 - **Guilty Gear [series]**
