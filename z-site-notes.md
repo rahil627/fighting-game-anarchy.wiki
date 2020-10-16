@@ -5,3 +5,8 @@ https://jekyllrb.com/docs/
 
 https://pages.github.com/themes/
   - list of themes that GitHub Pages has
+
+
+- - -
+making a navigation / wiki-like list of contents:  
+https://stackoverflow.com/questions/25452429/excluding-page-from-jekyll-navigation-bar/25459859#25459859
