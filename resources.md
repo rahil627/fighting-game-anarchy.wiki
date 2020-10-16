@@ -32,7 +32,7 @@ these are can be grassrooted, a mix of grassroots and uprooted (often suburban o
 
 ##### lists of discord servers
   - [smashcords](https://smashcords.com/) by Lewdcario, attempts to gather public discord servers, especially grassroots / regional ones
-  - [FGC discord compendium](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
+  - [**FGC discord compendium**](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
   - [disboard](https://disboard.org/servers/tag/fighting-games), [todo: my discord discovery doesn’t work on iOS], you have to try various tags (melee, ssbm, smash; fgc, fighting-games; etc.) because the search function sucks and servers are limited to using 5 tags
 
 ##### a short-list of discord servers that may be helpful / in the interests of FGA
