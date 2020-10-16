@@ -46,6 +46,7 @@ these are can be grassrooted, a mix of grassroots and uprooted (often suburban o
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
 
 ##### making-oriented
+  - Game Dev League, massive, like 10,000+ people?, notably good because there are no lame restrictions (game-oriented, software-oriented)
   - [Weekly Game Jam](https://disboard.org/server/343313343773409282), 3000+ online, a general game-making server, surely can find people to make stuff with here and share game-making knowledge and tools with
 
 ### non-grassroots hangouts:
