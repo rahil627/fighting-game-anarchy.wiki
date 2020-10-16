@@ -34,8 +34,8 @@ these can be used or combined to help you make your own game engine
 ### media frameworks, media layers, foundational frameworks, etc.
 these provide access to the platform’s input (controllers) and output (graphics)  
 not ordered  
-  - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
-  - SFML, C++
+  - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
+  - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
   - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists
   - HashLink, Haxe, contains SDL as an optional library?, this is the foundation of Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
   - Kha, Haxe, high and low level apis, good performance but for some reason it doesn’t seem to ever have caught on...
