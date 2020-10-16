@@ -9,7 +9,9 @@ https://pages.github.com/themes/
 
 - - -
 making a navigation / wiki-like list of contents:  
+https://jekyllrb.com/tutorials/navigation/  
 https://stackoverflow.com/questions/25452429/excluding-page-from-jekyll-navigation-bar/25459859#25459859
 
-whoa:  
+- - -
+whoa
 https://stackoverflow.com/questions/41966638/jekyll-on-github-pages-include-markdown-in-another-markdown-file
