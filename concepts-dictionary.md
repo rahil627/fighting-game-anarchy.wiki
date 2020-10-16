@@ -1,4 +1,4 @@
-category: theory [todo: add category upon site move]
+[todo: add to theory category upon site move]
 
 a simple dictionary of fg concepts
 
