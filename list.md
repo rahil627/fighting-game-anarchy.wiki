@@ -5,6 +5,8 @@ i think it might be a good idea to categorize them by genre. First based on the 
 i think it may be best order it by simplicity, with simple on top. But still keep it separated by genre, since FPS is quite different from traditional fgs.
 
 # sources
+* [todo: try searching for battle games]
+* [todo: try searching for party games]
 * [a list of fighting games by various contributors of Wikipedia](https://en.m.wikipedia.org/wiki/List_of_fighting_games), some lovely soul put their heart out into making this list, it’s even categorized!!  
 * [a list of full games made with mugen](https://mugen.fandom.com/wiki/Category:Full_Games)
 * [a timeline of fighting games by fighters generation](http://www.fightersgeneration.com/features/timeline.html)
