@@ -1,6 +1,6 @@
 title: hearth [todo: change upon site move]
 
-Welcome to the anarchy, fighter!
+Welcome weary fighter. Have a drink, stay ‘n listen!
 
 Fighting Games Anarchy is an attempt to begin a digital communal space that specializes in the documentation, research, and development of fighting games. See the [vision](vision) or just [come ‘n hang out at the discord](https://discord.gg/Bg86ZJ).
 
