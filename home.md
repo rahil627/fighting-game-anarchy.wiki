@@ -8,3 +8,5 @@ Fighting Games Anarchy is an attempt to begin a digital communal space that spec
 
 other places:
 [disboard](https://disboard.org/server/764641707156307988)
+
+[todo: rename to Battle Game Anarchy?]
