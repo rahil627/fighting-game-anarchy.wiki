@@ -42,7 +42,7 @@ these are can be grassrooted, a mix of grassroots and uprooted (often suburban o
   - [Melee Training Room](https://disboard.org/server/589214248660631564), solely by the description, seems to have good morals and a friendly environment and helpful
 
 ##### research-oriented
-  - FIGHTING GAME ANARCHY :) :)
+  - fighting game anarchy :) :)
   - [Fight Game Base](https://disboard.org/server/378323291854602240), as in database, seems to be documentation-oriented
 
 ##### making-oriented
