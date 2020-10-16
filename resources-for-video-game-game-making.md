@@ -19,7 +19,7 @@ a short list of video game engines, ordered by features / size,
   - HaxeFlixel, Haxe/native,
   - **HaxePunk, Haxe/native, (also: Monocle Engine, Foster, Strawberry blah, etc: by Matt Thronson, Noell Berry, ‘n crew), all of these are possible starting points of making a simple game engine**
   - M.U.G.E.N.?, lol
-  - Love2D, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua?
+  - **Love2D**, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua? sounds like a good entry point if Lua is your thing
   - big Lua engines (Corona SDK, Defold, Gideros), many small companies I’ve personally known used Corona SDK, Defold seems to focus on it’s web target, and I’ve never heard of Gideros...
 
 ### 3D
@@ -31,17 +31,18 @@ a short list of video game engines, ordered by features / size,
 ## software frameworks
 these can be used or combined to help you make your own game engine
 
-### media frameworks, media layers, foundational frameworks, etc.:
-these provide access to the platform’s input (controllers) and output (graphics)
+### media frameworks, media layers, foundational frameworks, etc.
+these provide access to the platform’s input (controllers) and output (graphics)  
+not ordered  
   - **SDL(2), C, the de facto library**, ***the* choice if you’re good at programming with C**
   - SFML, C++
-  - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists, **this has everything but the engine!**
-  - HashLink, Haxe, uses SDL, used by Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
+  - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists
+  - HashLink, Haxe, contains SDL as an optional library?, this is the foundation of Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
   - Kha, Haxe, high and low level apis, good performance but for some reason it doesn’t seem to ever have caught on...
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, uses SDL?, high-level flash-like api
-  - MonoGame, Mono, open-source copy of Microsoft XNA’s api, this seemed like a popular choice for C# people, but it was mostly used because Microsoft forced you to use it to to publish games on xbox live arcade
+  - **MonoGame**, Mono, open-source copy of Microsoft XNA’s api, this seems like a solid foundation for those super organized systems-thinking C# people
   - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that...
  
 
