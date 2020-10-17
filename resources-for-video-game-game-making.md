@@ -87,7 +87,14 @@ though you make this yourself simply adding what’s necessary, it can help to l
 So, start with a media framework in your favorite language then build-up as you need from there.
 
 ### other notes
-languages:
+new / future languages
 
-nim, statically-typed python with perl expressiveness, aims for efficiency, then expressiveness, then elegance, in that order
-crystal, for ruby lovers that want to be able to embed into C
+game-specific:
+**jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next gsme
+**beef**, built with it’s IDE to provide debug features
+
+general:
+- rust, ...maybe not so much for games as the point is to have the option to manage memory...
+- nim, statically-typed python with perl expressiveness, aims for efficiency, then expressiveness, then elegance, in that order; **this seems quite powerful...**
+- crystal, for ruby lovers that want to be able to embed into C
+odin
