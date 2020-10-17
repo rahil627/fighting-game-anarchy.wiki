@@ -80,28 +80,28 @@ this just generates bindings of various OpenGL or Vulkan for you, to several lan
 ### game engine front-end
 this is the part you make!
 
-though you make this yourself simply adding what’s necessary, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
-  - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: scene, layers, ids, entities, camera, composition (minimal inheritance, no components)
-  - Flixel/HaxeFlixel, like FlashPunk/HaxePunk but with more helper singletons, this made it much easier to use though made it felt more limited, bloated, and less creative
-  - Monocle Engine, 2d/3d, FlashPunk for MonoGame
-  - Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Godot, also it simply being written in Haxe makes it much easier than the other C/C++ engines to read
+though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
+  - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, ids, entities, camera, composition (minimal inheritance, but no components)
+  - Monocle Engine, 2d/3d, FlashPunk for MonoGame, added tags, turned most things into components: graphics, collision, physics, etc.
+  - Luxe, 2d/3d, ecs, written really well
+  - Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Godot, also it being written in Haxe makes it much easier to read compared to other C/C++ engines
   - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already too complex, so you can just imagine what Unity or Unreal is like...!
-  - Unity, 2d/3d, entity-component, with a game editor, although not open-source it’s worth trying the most complete free-to-use engine
+  - Unity, 2d/3d, entity-component, with a game editor, although not open-source(?) it’s worth trying the most complete free-to-use engine
 
 So, start with a media framework in your favorite language then build-up as you need from there.
 
 ### languages
 personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 
 
-#### newer languages
-try to focus on scripting languages that embed to C: embedded scripting languages
-
-game-specific:
-these are worth looking at, investing time in for long-term thinking folk. Game-specific languages usually tackle the memory management problem, and make life easier by providing ways to express game-specific things and debug game-specific problems.
+#### game-specific
+these are worth looking at for long-term game-makers, as it’s quite an investment in time. Game-specific languages probably have these features: a memory management system that’s good for game-making, ways to express game-specific things, and debugging features for game-specific problems.
 - **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game
 - **beef**, built with it’s IDE to provide debug features
 
-general:
+#### general:
+try to focus on scripting languages that embed to C: “embedded scripting languages”.
+
+newer general languages:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
 - **nim**, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order; **in my mind, this approaches quite a nice ideal** for a general programming language
 - crystal, **for ruby lovers** that want to be able to embed into C
@@ -109,9 +109,9 @@ in general, most of these languages are just a combination of the maker’s favo
 - wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
-#### current languages
+current general languages:
 - rust, **C++ without the problems of memory management** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
-- Go - well-developed, Google-supported
-- D
-- Haskell
-- TypeScript, typed ecmascript
+- Go, well-developed, Google-supported
+- D, ?
+- Haskell, ?
+- TypeScript, typed ecmascript, ?
