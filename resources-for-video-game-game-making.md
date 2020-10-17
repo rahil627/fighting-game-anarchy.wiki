@@ -46,14 +46,21 @@ these provide access to the platform’s input (controllers) and output (graphic
 not ordered  
   - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
-  - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists
+  - **LibGDX**, Java, Java’s answer to SDL
+  - **MonoGame**, Mono, open-source copy of Microsoft XNA’s api, this seems like a solid foundation for those super organized systems-thinking C# people; people found this to be very similar to LibGDX
+  * - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that...
   - HashLink, Haxe, contains SDL as an optional library?, this is the foundation of Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
-  - Kha, Haxe, high and low level apis, good performance but for some reason exrtremely unpopular
-  - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
+
+creative:
+- OpenFrameworks, C++, maybe uses SDL?, made for new media artists
+- Cinder, C++
+
+other:  
+  - LWJGL3, Java, OpenGL, OpenAL,and OpenCL api
+  - Kha, Haxe, high and low level apis, good performance but for some reason exrtremely unpopular
   - NME, Haxe, uses SDL?, high-level flash-like api
-  - **MonoGame**, Mono, open-source copy of Microsoft XNA’s api, this seems like a solid foundation for those super organized systems-thinking C# people
-  - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that...
+  - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
  
 
 ### graphics back-ends
@@ -62,6 +69,9 @@ these provide abstractions to access various graphics apis, some come with rende
   - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
   - Diligent Engine, C++14
   - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...
+
+this just generates bindings of various OpenGL or Vulkan for you, to several languages:
+  - GLAD
 
 ### game engine front-end
 this is the part you make!
