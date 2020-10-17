@@ -87,10 +87,10 @@ though you make this yourself simply adding what’s necessary, it can help to l
 So, start with a media framework in your favorite language then build-up as you need from there.
 
 ### languages
-personally, languages don’t bother me much. As long as it can do what ActionScript3 did, I’m alright. Except... objective-c. 😨 
+personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 
 
 #### newer languages
-try to focus on scripting languages that embed to C
+try to focus on scripting languages that embed to C: embedded scripting languages
 
 game-specific:
 these are worth looking at, investing time in for long-term thinking folk. Game-specific languages usually tackle the memory management problem, and make life easier by providing ways to express game-specific things and debug game-specific problems.
