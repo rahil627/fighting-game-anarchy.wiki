@@ -58,9 +58,9 @@ creative:
 
 other:  
   - LWJGL3, Java, OpenGL, OpenAL,and OpenCL api
-  - Kha, Haxe, high and low level apis, good performance but for some reason exrtremely unpopular
-  - NME, Haxe, uses SDL?, high-level flash-like api
+  - Kha, Haxe, high and low level apis, good performance but for some reason criminally unpopular
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
+  - NME, Haxe, uses SDL?, high-level flash-like api, unlike OpenFL this library doesn’t separate the graphics side from the i/o side
  
 
 ### graphics back-ends
