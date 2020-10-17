@@ -100,5 +100,5 @@ in general, most of these languages are just a combination of the maker’s favo
 - rust, **C++ without the problems of memory management** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
 - **nim**, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order; **in my mind, this approaches quite a nice ideal** for a general programming language
 - crystal, **for ruby lovers** that want to be able to embed into C
-- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms 🤭
+- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
