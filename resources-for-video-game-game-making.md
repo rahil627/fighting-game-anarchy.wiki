@@ -23,9 +23,11 @@ a short list of video game engines, ordered by features / size,
   - Love2D, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua? sounds like a good entry point if Lua is your thing
 
 new minimalism:  
-most of these aim for minimalism, portability, independent (no dependencies)
-
-  - nCine, Lua,
+most of these aim for minimalism, portability, independent (no dependencies)  
+many use SDL, GLFW (for OpenGL and Vulkan), imGui
+  - nCine, Lua
+  - nimGL, Nim
+  - ?, Crystal
 
 
 
