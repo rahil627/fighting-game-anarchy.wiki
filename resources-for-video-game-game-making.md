@@ -10,16 +10,16 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 a short list of video game engines, ordered by features / size, 
 ### 2D
-  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; becuase of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
   - Unity, Mono, C# or custom scripting language UnityScript preferred
   - **Godot**, Mono, custom scripting language GDScript preferred, 2d emphasis along with 3d potential
-  - Heaps, Haxe/HashLink, made by the maker of the Haxe, **this would be my personal choice** alongside Godot, examples: Dead Cells
+  - Heaps, Haxe/HashLink, made by the maker of the Haxe, **my personal choice** alongside Godot, examples: Dead Cells
   - Cocos2D-x, C++, huge commercial use ‘n support, even has an IDE! (Cocos Creator)
-  - GameMaker, **with and without programing**—this allowed children who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
+  - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
   - HaxeFlixel, Haxe/native, all off the Flash programmers probably ran here
   - Construct, **no programming**, back in 2013 **this thing worked like a dream**, I have no clue how it is now...
   - **HaxePunk, Haxe/native, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many initially ran to MonoGame, then down to building their own on top of C/C++
   - Love2D, Lua, a small engine that many people seem to... love! Sounds like a good start for Lua
+  - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
   - M.U.G.E.N.?, lol
 
 new minimalism:  
@@ -31,10 +31,10 @@ many use SDL, GLFW (for OpenGL and Vulkan), imGui
   - ?, Crystal
 
 ### 3D
-  - custom
   - Unreal, C/C++?
-  - **Unity**
+  - **Unity**, this is where everyone learned 3D game programming
   - Godot
+  - custom
 
 ## software frameworks
 these can be used or combined to help you make your own game engine
