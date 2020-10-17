@@ -91,12 +91,14 @@ So, start with a media framework in your favorite language then build-up as you 
 try to focus on scripting languages that embed to C
 
 game-specific:
+these are worth looking at, investing time in for long-term thinking folk. Game-specific languages usually tackle the memory management problem, and make life easier by providing ways to express game-specific things and debug game-specific problems.  
 **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game
 **beef**, built with it’s IDE to provide debug features
 
 general:
+in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution.  
 - rust, C++ with some fancy new memory management solution (borrow checker) to make life easier; memory-safe, performant, and concurrent (for threading), i have no clue if this is good for games or not as i’m not a systems programmer...
-- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms
-- odin, another neat scripting language for C, plus it parses emoticons!! 😮 
 - nim, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, in that order; this could be really powerful in the right hands...
 - crystal, **for ruby lovers** that want to be able to embed into C
+- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms
+- odin, another cute scripting language for C, plus it parses emoticons!! 😮 
