@@ -86,8 +86,10 @@ though you make this yourself simply adding what’s necessary, it can help to l
 
 So, start with a media framework in your favorite language then build-up as you need from there.
 
-### other notes
-#### new / future languages
+### languages
+personally, languages don’t bother me much. As long as it can do what ActionScript3 did, I’m alright. Except... objective-c. 😨 
+
+#### newer languages
 try to focus on scripting languages that embed to C
 
 game-specific:
@@ -96,9 +98,16 @@ these are worth looking at, investing time in for long-term thinking folk. Game-
 - **beef**, built with it’s IDE to provide debug features
 
 general:
-in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution.  
-- rust, **C++ without the problems of memory management** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
+in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
 - **nim**, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order; **in my mind, this approaches quite a nice ideal** for a general programming language
 - crystal, **for ruby lovers** that want to be able to embed into C
+- julia, seems to be aimed at scientific purposes: data-heavy visualizations, machine learning, etc.
 - wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
+
+#### current languages
+- rust, **C++ without the problems of memory management** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
+- Go - well-developed, Google-supported
+- D
+- Haskell
+- TypeScript, typed ecmascript
