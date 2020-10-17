@@ -47,11 +47,11 @@ not ordered
  
 
 ### graphics back-ends
-these provide access to the graphics api
+these provide abstractions to access various graphics apis, some come with renderers and some don’t
   - GLFW, C?, very low-level(?) OpenGL api, the standard for OpenGL renderer
   - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
   - Diligent Engine, C++14
-  - ...
+  - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...
 
 ### game engine front-end
 this is the part you make!
