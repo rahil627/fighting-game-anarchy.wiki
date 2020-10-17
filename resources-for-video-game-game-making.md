@@ -94,7 +94,8 @@ game-specific:
 **beef**, built with it’s IDE to provide debug features
 
 general:
-- rust, ...maybe not so much for games as the point is to have the option to manage memory...
+- rust, c with some fancy garbage collecting mechanism to make life easier, ...but maybe not so much for games as the point is to have the option to manage memory...
+- wren
+- odin, a neat alternative to C, plus it parses emoticons!! 😮 
 - nim, statically-typed python with perl expressiveness, aims for efficiency, then expressiveness, then elegance, in that order; **this seems quite powerful...**
 - crystal, for ruby lovers that want to be able to embed into C
-odin
