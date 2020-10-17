@@ -85,3 +85,9 @@ though you make this yourself simply adding what’s necessary, it can help to l
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source it’s worth trying the most complete free-to-use engine
 
 So, start with a media framework in your favorite language then build-up as you need from there.
+
+### other notes
+languages:
+
+nim, statically-typed python with perl expressiveness, aims for efficiency, then expressiveness, then elegance, in that order
+crystal, for ruby lovers that want to be able to embed into C
