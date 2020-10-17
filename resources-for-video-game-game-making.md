@@ -91,9 +91,9 @@ So, start with a media framework in your favorite language then build-up as you 
 try to focus on scripting languages that embed to C
 
 game-specific:
-these are worth looking at, investing time in for long-term thinking folk. Game-specific languages usually tackle the memory management problem, and make life easier by providing ways to express game-specific things and debug game-specific problems.  
-**jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game
-**beef**, built with it’s IDE to provide debug features
+these are worth looking at, investing time in for long-term thinking folk. Game-specific languages usually tackle the memory management problem, and make life easier by providing ways to express game-specific things and debug game-specific problems.
+- **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game
+- **beef**, built with it’s IDE to provide debug features
 
 general:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution.  
