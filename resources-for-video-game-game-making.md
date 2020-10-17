@@ -95,7 +95,7 @@ game-specific:
 
 general:
 - rust, c with some fancy garbage collecting mechanism to make life easier, ...but maybe not so much for games as the point is to have the option to manage memory...
-- wren
+- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really good choice in case Lua is too meta-level / minimal for you** and you feel safer hiding behind classes ‘n object-oriented paradigms
 - odin, a neat alternative to C, plus it parses emoticons!! 😮 
-- nim, statically-typed python with perl expressiveness, aims for efficiency, then expressiveness, then elegance, in that order; **this seems quite powerful...**
-- crystal, for ruby lovers that want to be able to embed into C
+- nim, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, in that order; **this seems quite powerful...**
+- crystal, **for ruby lovers** that want to be able to embed into C
