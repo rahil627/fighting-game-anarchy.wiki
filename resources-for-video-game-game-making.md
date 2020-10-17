@@ -25,7 +25,6 @@ a short list of video game engines, ordered by features / size,
 new minimalism:  
 most of these aim for minimalism, portability, independent (no dependencies)  
 many use SDL, GLFW (for OpenGL and Vulkan), imGui
-  - Sokol, C stb style
   - nCine, Lua
   - nimGL, Nim
   - ?, Crystal
@@ -41,10 +40,17 @@ these can be used or combined to help you make your own game engine
 
 ### media frameworks, media layers, foundational frameworks, etc.
 these provide access to the platform’s input (controllers) and output (graphics)  
-not ordered  
+not ordered
+
+old classics:
   - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
-  - **LibGDX**, Java, Java’s answer to SDL
+  - LibGDX, Java, Java’s answer to SDL
+
+the new old:
+  - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
+
+high-level:
   - **MonoGame**, Mono, open-source copy of Microsoft XNA’s api, this seems like a solid foundation for those super organized systems-thinking C# people; people found this to be very similar to LibGDX
   * - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? This is why it’s best to choose SDL or something built on top of that...
   - HashLink, Haxe, contains SDL as an optional library?, this is the foundation of Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
