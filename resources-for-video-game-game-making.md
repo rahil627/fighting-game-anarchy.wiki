@@ -38,7 +38,7 @@ not ordered
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
   - **OpenFrameworks**, C++, maybe uses SDL?, made for new media artists
   - HashLink, Haxe, contains SDL as an optional library?, this is the foundation of Heaps.io, easy to understand for such a large engine, **probably my personal choice to start, along with oF**
-  - Kha, Haxe, high and low level apis, good performance but for some reason it doesn’t seem to ever have caught on...
+  - Kha, Haxe, high and low level apis, good performance but for some reason exrtremely unpopular
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided
   - OpenFL, Haxe, uses Lime, high-level flash-like api
   - NME, Haxe, uses SDL?, high-level flash-like api
@@ -48,8 +48,9 @@ not ordered
 
 ### graphics back-ends
 these provide access to the graphics api
-  - GLFW, C?, very low-level(?) OpenGL api
+  - GLFW, C?, very low-level(?) OpenGL api, the standard for OpenGL renderer
   - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
+  - Diligent Engine, C++14
   - ...
 
 ### game engine front-end
