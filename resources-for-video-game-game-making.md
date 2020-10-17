@@ -16,11 +16,19 @@ a short list of video game engines, ordered by features / size,
   - Heaps, Haxe/HashLink, **though not Godot I believe you would learn the most about game programming and game engines using this**, examples: Dead Cells
   - GameMaker, with and without programing, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
   - Construct, no programming, back in 2013 **this thing worked like a dream**, I have no clue how it is now though
-  - HaxeFlixel, Haxe/native,
+  - Cocos2D-x, C++, huge commercial use ‘n support
+  - HaxeFlixel, Haxe/native
   - **HaxePunk, Haxe/native, (also: Monocle Engine, Foster, Strawberry blah, etc: by Matt Thronson, Noell Berry, ‘n crew), all of these are possible starting points of making a simple game engine**
   - M.U.G.E.N.?, lol
-  - **Love2D**, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua? sounds like a good entry point if Lua is your thing
-  - big Lua engines (Corona SDK, Defold, Gideros), many small companies I’ve personally known used Corona SDK, Defold seems to focus on it’s web target, and I’ve never heard of Gideros...
+  - Love2D, Lua, a small engine that many people seem to... love! perhaps the FlashPunk of Lua? sounds like a good entry point if Lua is your thing
+
+new minimalism:  
+most of these aim for minimalism, portability, independent (no dependencies)
+
+  - nCine, Lua,
+
+
+
 
 ### 3D
   - custom
