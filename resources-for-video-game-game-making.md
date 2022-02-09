@@ -10,6 +10,21 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 a short list of video game engines
 ### 2D
+third engines, new indie modern C++ engines
+most of these aim for minimalism, portability, independent (no dependencies)  
+many use SDL, GLFW (for OpenGL and Vulkan), imGui, OpenAL, etc.
+
+indie:
+  - Foster
+  - StrawberryBF
+
+big:
+  - EntTT
+  - nCine, Lua
+  - nimGL, Nim
+  - ?, Crystal
+  - Halley
+
 second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
   - Heaps, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
@@ -48,17 +63,10 @@ awesome cpp
   - otherwise, it’s just through searching github..
 
 
-new C/C++ minimalism:  
-most of these aim for minimalism, portability, independent (no dependencies)  
-many use SDL, GLFW (for OpenGL and Vulkan), imGui
-  - nCine, Lua
-  - nimGL, Nim
-  - ?, Crystal
-
 ### 3D
   - Unreal, C/C++?
   - **Unity**, this is where everyone learned 3D game programming
-  - Godot
+  - **Godot**
   - custom
 
 ## software frameworks
@@ -72,7 +80,6 @@ old classics:
   - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
   - LibGDX, Java, Java’s answer to SDL
-  - Allegro, C++, ?
 
 the new old:
   - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
@@ -86,6 +93,8 @@ high-level:
 creative:
 - OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community
 - Cinder, C++, ?
+- Allegro, C++, ?
+- PolyCode, Ivan’s stuff, abandoned?
 
 
 Haxe:
@@ -143,5 +152,4 @@ in general, most of these languages are just a combination of the maker’s favo
 current general languages:
 - rust, **C++ without the problems of memory management(??)** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
 - ecmascript?
-
 
