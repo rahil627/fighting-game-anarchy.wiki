@@ -15,8 +15,7 @@ most of these aim for minimalism, portability, independent (no dependencies)
 many use SDL, GLFW (for OpenGL and Vulkan), imGui, OpenAL, etc.
 
 indie:
-  - Foster
-  - StrawberryBF
+  - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
 
 big:
   - EntTT
@@ -120,11 +119,12 @@ this just generates bindings of various OpenGL or Vulkan for you, to several lan
 ### game engine front-end
 this is the part you make!
 
-though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
-  - Heaps.io, 2d/3d, closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
+though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engines, ordered from simplest to most complex:
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, entities, simple 2d collision, collision helper functions, math helper functions, camera, composition (minimal inheritance, but no components)
+    - and it’s possible successors: Foster, StrawberryBF, blah, Rise
   - Monocle Engine, 2d/3d, a great FlashPunk user made this in MonoGame, added tags, turned most things into components: graphics, collision, physics, etc.
   - Luxe, 2d/3d, ecs, written really well, abandoned, but people took the good pieces with them
+  - Heaps.io, 2d/3d, closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
   - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already too complex, so you can just imagine what Unity or Unreal is like...!
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source(?) it’s worth trying the most complete free-to-use engine
 
