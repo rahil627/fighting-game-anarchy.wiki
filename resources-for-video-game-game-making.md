@@ -1,6 +1,6 @@
 # tools
 ## game engines
-[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**.
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, or make use of genre-specific tools.
 
 **the quickest way to make a game is: ...to make one! Making a top-down 2D game such as a schmup is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
 
@@ -8,21 +8,47 @@
 
 a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua), or can compile (_transpile_) down to C (Haxe, Wren?, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most devices use C. I also favored languages that are fast, performing at near-C speeds.
 
-a short list of video game engines, ordered by features / size, 
+a short list of video game engines
 ### 2D
-  - Unity, Mono, C# or custom scripting language UnityScript preferred
-  - **Godot**, Mono, custom scripting language GDScript preferred, 2d emphasis along with 3d potential
-  - Heaps, Haxe/HashLink, made by the maker of the Haxe, **my personal choice** alongside Godot, examples: Dead Cells
-  - Cocos2D-x, C++, huge commercial use ‘n support, even has an IDE! (Cocos Creator)
-  - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
-  - HaxeFlixel, Haxe/native, all off the Flash programmers probably ran here
-  - Construct, **no programming**, back in 2013 **this thing worked like a dream**, I have no clue how it is now...
-  - **HaxePunk, Haxe/native, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many initially ran to MonoGame, then down to building their own on top of C/C++
-  - Love2D, Lua, a small engine that many people seem to... love! Sounds like a good start for Lua
+second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
-  - M.U.G.E.N.?, lol
+  - Heaps, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
+  - although there are a ton of new C/C++/new language indie-made game engines, very few focus on 2d...
+  - Cocos2D-x, C++, seems really commercial..? Was popular for it’s Objective-C version for iOS
 
-new minimalism:  
+
+programming-only first game engines people have fond memories of <3 <3:
+  - **HaxePunk**, Haxe/native, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines
+    - note: inactive since *at least* 2018, likely further back, *but* OpenFL, it’s back-end, is still alive ‘n well, so, it’s probably still just fine
+  - HaxeFlixel, Haxe/native, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
+  - Love2D, Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
+  - Raylib, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
+
+
+the big boys:
+  - **Godot**, Mono, C/C++ native, custom GDScript, **2d emphasis** along with great 3d potential, open-source
+  - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution
+
+
+non-programming interfaces:
+  - Construct, **no programming**, back in 2013 **this thing worked like a dream, even on console!**, I have no clue how it is now...
+  - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
+  - Stencyl, not sure if this one’s still alive...
+
+
+special:
+  - M.U.G.E.N., fighting-genre-specific game engine, likely limiting
+
+
+resources:
+awesome cpp
+  - https://github.com/fffaraz/awesome-cpp#frameworks
+  - https://github.com/fffaraz/awesome-cpp#game-engine
+  - this is a pretty good place to keep track of “modern” C/C++ game engines, which is all the craze now
+  - otherwise, it’s just through searching github..
+
+
+new C/C++ minimalism:  
 most of these aim for minimalism, portability, independent (no dependencies)  
 many use SDL, GLFW (for OpenGL and Vulkan), imGui
   - nCine, Lua
@@ -38,7 +64,7 @@ many use SDL, GLFW (for OpenGL and Vulkan), imGui
 ## software frameworks
 these can be used or combined to help you make your own game engine
 
-### media frameworks, media layers, foundational frameworks, etc.
+### media frameworks, media layers, foundational frameworks, io frameworks, etc.
 these provide access to the platform’s input (controllers) and output (graphics)  
 not ordered
 
@@ -46,6 +72,7 @@ old classics:
   - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice
   - LibGDX, Java, Java’s answer to SDL
+  - Allegro, C++, ?
 
 the new old:
   - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
@@ -57,15 +84,19 @@ high-level:
   - OpenFL, Haxe, uses Lime, high-level flash-like api
 
 creative:
-- OpenFrameworks, C++, maybe uses SDL?, made for new media artists
-- Cinder, C++
+- OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community
+- Cinder, C++, ?
 
-other:  
-  - LWJGL3, Java, OpenGL, OpenAL,and OpenCL api
+
+Haxe:
   - Kha, Haxe, high and low level apis, good performance but for some reason criminally unpopular
   - Lime, Haxe, uses SDL? for native targets, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
   - NME, Haxe, uses SDL?, high-level flash-like api, unlike OpenFL this library doesn’t separate the graphics side from the i/o side
  
+
+other:  
+  - LWJGL3, Java, OpenGL, OpenAL,and OpenCL api
+
 
 ### graphics back-ends
 these provide abstractions to access various graphics apis, some come with renderers and some don’t
@@ -81,10 +112,10 @@ this just generates bindings of various OpenGL or Vulkan for you, to several lan
 this is the part you make!
 
 though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engine, ordered from simplest to most complex:
-  - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, ids, entities, camera, composition (minimal inheritance, but no components)
-  - Monocle Engine, 2d/3d, FlashPunk for MonoGame, added tags, turned most things into components: graphics, collision, physics, etc.
-  - Luxe, 2d/3d, ecs, written really well
-  - Heaps.io, 2d/3d, entity-component, with a game editor, much simpler and easier to digest than Godot, also it being written in Haxe makes it much easier to read compared to other C/C++ engines
+  - Heaps.io, 2d/3d, closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
+  - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, entities, simple 2d collision, collision helper functions, math helper functions, camera, composition (minimal inheritance, but no components)
+  - Monocle Engine, 2d/3d, a great FlashPunk user made this in MonoGame, added tags, turned most things into components: graphics, collision, physics, etc.
+  - Luxe, 2d/3d, ecs, written really well, abandoned, but people took the good pieces with them
   - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already too complex, so you can just imagine what Unity or Unreal is like...!
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source(?) it’s worth trying the most complete free-to-use engine
 
@@ -103,15 +134,14 @@ try to focus on scripting languages that embed to C: “embedded scripting langu
 
 newer general languages:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
-- **nim**, statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order; **in my mind, this approaches quite a nice ideal** for a general programming language
+- **nim**, “statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order;” *sounds nice to me!*
 - crystal, **for ruby lovers** that want to be able to embed into C
 - julia, seems to be aimed at scientific purposes: data-heavy visualizations, machine learning, etc.
 - wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
 current general languages:
-- rust, **C++ without the problems of memory management** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
-- Go, well-developed, Google-supported
-- D, ?
-- Haskell, ?
-- TypeScript, typed ecmascript, ?
+- rust, **C++ without the problems of memory management(??)** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
+- ecmascript?
+
+
