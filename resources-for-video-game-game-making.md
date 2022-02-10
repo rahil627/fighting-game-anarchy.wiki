@@ -16,6 +16,8 @@ many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
 
 indie:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
+    - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
+    - Foster, in particular, is super clean C#, and basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.)
 
 big:
   - EntTT
@@ -23,7 +25,7 @@ big:
   - nimGL, Nim
   - ?, Crystal
   - Halley
-  - Kha, Haxe
+  - Kha, Haxe, this one is kinda esoteric, lol, a very quirky man is behind it
 
 second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
