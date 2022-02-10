@@ -12,7 +12,7 @@ a short list of video game engines
 ### 2D
 third engines, new indie modern C++ engines
 most of these aim for minimalism, portability, independent (no dependencies)  
-many use SDL, GLFW (for OpenGL and Vulkan), imGui, OpenAL, etc.
+many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
 
 indie:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
@@ -23,12 +23,15 @@ big:
   - nimGL, Nim
   - ?, Crystal
   - Halley
+  - Kha, Haxe
 
 second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
+  - MonoGame, C#, all the way back to Fez
+    - FNA, open-source XNA, frozen version for porting
   - Heaps, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
-  - although there are a ton of new C/C++/new language indie-made game engines, very few focus on 2d...
-  - Cocos2D-x, C++, seems really commercial..? Was popular for it’s Objective-C version for iOS
+  - a ton of new C/C++/new language indie-made game engines (see above)
+  - x/Cocos2D-x, C++, seems really commercial..? was popular for it’s Objective-C version for iOS wayyy back in the day
 
 
 programming-only first game engines people have fond memories of <3 <3:
@@ -40,8 +43,9 @@ programming-only first game engines people have fond memories of <3 <3:
 
 
 the big boys:
-  - **Godot**, Mono, C/C++ native, custom GDScript, **2d emphasis** along with great 3d potential, open-source
+  - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis** along with great 3d potential, open-source, i think it’s C/C++ native which makes it a really really cool way to get handle of C++, using this as leaping stone to smaller C++ engines
   - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution
+  - Unreal, C++, sounds like you need a very advanced team to use it, lol
 
 
 non-programming interfaces:
@@ -51,7 +55,7 @@ non-programming interfaces:
 
 
 special:
-  - M.U.G.E.N., fighting-genre-specific game engine, likely limiting
+  - M.U.G.E.N., fighting-genre-specific game engine, likely old and limiting
 
 
 resources:
@@ -62,11 +66,6 @@ awesome cpp
   - otherwise, it’s just through searching github..
 
 
-### 3D
-  - Unreal, C/C++?
-  - **Unity**, this is where everyone learned 3D game programming
-  - **Godot**
-  - custom
 
 ## software frameworks
 these can be used or combined to help you make your own game engine
