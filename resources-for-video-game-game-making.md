@@ -17,7 +17,10 @@ many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
 indie:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
     - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
-    - Foster, in particular, is super clean C#, and basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.)
+    - Foster, super clean C#, and basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.)
+    - Rise, by the FlashPunk man himself, looks like a C#/SDL successor to FlashPunk, or pre-cursor to Foster
+    - blah, C++, maybe newer than Foster? or simultaneous?
+    - StrawberryBF, **Beef programming language**, Maddy, absolutely disgusting name tho
 
 big:
   - EntTT
