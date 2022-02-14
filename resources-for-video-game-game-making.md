@@ -1,5 +1,8 @@
 # tools
 ## game engines
+https://thomasgervraud.com/best-2d-game-engine/
+  - a very good list
+
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, or make use of genre-specific tools.
 
 **the quickest way to make a game is: ...to make one! Making a top-down 2D game such as a schmup is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
@@ -10,7 +13,7 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 a short list of video game engines
 ### 2D
-third engines, new indie modern C++ engines
+third engines, new experimental indie modern C++ engines
 most of these aim for minimalism, portability, independent (no dependencies)  
 many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
 
@@ -22,7 +25,7 @@ indie:
     - blah, C++, maybe newer than Foster? or simultaneous?
     - StrawberryBF, **Beef programming language**, Maddy, absolutely disgusting name tho
 
-big:
+bigger experiments:
   - EntTT
   - nCine, Lua
   - nimGL, Nim
@@ -38,7 +41,6 @@ second engines, coding-style / non-game-editor:
   - Luxe (new), C/C++/Wren, well-designed stuff by the snowkit collective(?), stuck in closed-beta for a long long time, but promising!
     - follow https://luxeengine.com/
   - a ton of new C/C++/new language indie-made game engines (see above)
-  - x/Cocos2D-x, C++, seems really commercial..? was popular for it’s Objective-C version for iOS wayyy back in the day
 
 
 programming-only first game engines people have fond memories of <3 <3:
@@ -50,9 +52,11 @@ programming-only first game engines people have fond memories of <3 <3:
 
 
 the big boys:
+  - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution, *the titan* of all game engines
   - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis** along with great 3d potential, open-source, i think it’s C/C++ native which makes it a really really cool way to get handle of C++, using this as leaping stone to smaller C++ engines
-  - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution
-  - Unreal, C++, sounds like you need a very advanced team to use it, lol
+  - Unreal, C++, seems like you need a very advanced team to use it, lol
+  - Solar2D (aka CoronaSDK, lol), C/Lua, used to make mobile games for a decade!
+  - Cocos2D, C++, also used to make mobile games for a decade!, the Obj-c version was especially popular to make iOS games back in the day
 
 
 non-programming interfaces:
