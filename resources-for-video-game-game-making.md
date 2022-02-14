@@ -35,7 +35,7 @@ bigger experiments:
   - nimGL, Nim
   - ?, Crystal
   - Halley
-  - Kha, Haxe, this one is kinda esoteric, lol, a very quirky man is behind it
+  - Kha, Haxe, this one is kinda esoteric, lol, a very quirky man is behind it, used in Armory (a game engine made to be used with Blender)
 
 second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
@@ -49,10 +49,10 @@ second engines, coding-style / non-game-editor:
 
 
 programming-only first game engines people have fond memories of <3 <3:
-  - **HaxePunk**, Haxe/native, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines
+  - **HaxePunk**, Haxe, OpenFL?, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines
     - note: inactive since *at least* 2018, likely further back, *but* OpenFL, it’s back-end, is still alive ‘n well, so, it’s probably still just fine
-  - HaxeFlixel, Haxe/native, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
-  - Love2D, Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
+  - HaxeFlixel, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
+  - Love(2D), Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
   - Raylib, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
 
 
