@@ -18,7 +18,7 @@ third engines, new experimental indie modern C++ engines
 most of these aim for minimalism, portability, independent (no dependencies)  
 many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
 
-indie:
+#### experimental indie-made engines:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
     - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
     - Foster, super clean C#, and basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.)
@@ -28,8 +28,10 @@ indie:
       - the old tool-set: https://celestegame.tumblr.com/tools
         - their sound tool, FMOD, became a tutorial!
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
+    - Luxe, deserves another mention
 
-bigger experiments:
+#### experimental technical stuff
+these just seem too technical, toward the modern C++ header-only trend:
   - EntTT, C++, just an entity system?, used in Minecraft and Diablo II’s remake
   - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too!),
   - nCine, Lua, more along the line of i/o engines like SFML, i think
@@ -38,29 +40,29 @@ bigger experiments:
   - Halley
   - Kha, Haxe, this one is kinda esoteric, lol, a very quirky man is behind it, used in Armory (a game engine made to be used with Blender)
 
-second engines, coding-style / non-game-editor:
+#### second engines, coding-style / non-game-editor:
   - custom game engine, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
-  - MonoGame, C#, all the way back to Fez, started as an open-source port of Microsoft Xbox’s XNA framework
+  - **MonoGame**, 2D/3D, C#, an indie darling all the way back to Fez, to Stardew Valley, to Celeste, started as an open-source port of Microsoft Xbox’s XNA framework, but be warned: **it’s less of a game engine and more of a game tool-set**, still alive ‘n well, still perhaps the main alternative to the big boy engines
     - FNA, open-source XNA 4.0(?), frozen version kept for porting
-  - Heaps, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
+  - **Heaps**, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
   - Luxe (new), C/C++/Wren, well-designed stuff by the snowkit collective(?), stuck in closed-beta for a long long time, but promising!
     - follow https://luxeengine.com/
   - a ton of new C/C++/new language indie-made game engines (see above)
   - Xenko, ?
 
 
-programming-only first game engines people have fond memories of <3 <3:
-  - **HaxePunk**, Haxe, OpenFL?, FlashPunk was my favorite engine but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines
+#### programming-only first game engines people have fond memories of <3 <3:
+  - **HaxePunk**, 2D, Haxe, OpenFL?, FlashPunk was **my favorite engine** but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines
     - note: inactive since *at least* 2018, likely further back, *but* OpenFL, it’s back-end, is still alive ‘n well, so, it’s probably still just fine
-  - HaxeFlixel, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
-  - Love(2D), Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
-  - Raylib, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
+  - HaxeFlixel, 2D, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
+  - **Love(2D)**, Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
+  - **Raylib**, 2D?, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
   - Gideros, Lua, ?
 
-the big boys:
-  - more 3D oriented:
-    - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution, *the titan* of all game engines
-    - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis** along with great 3d potential, open-source, small 20mb standalone size, i think it’s C/C++ native which makes it a really really cool way to get handle of C++, using this as leaping stone to smaller C++ engines
+#### the big boys:
+  - more 3D oriented, with 2D:
+    - Unity, Mono, C#, custom UnityScript, 3d emphasis along with solid 2D, best cross-platform solution, *the titan* of all game engines
+    - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, i think it’s **C/C++ native which makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines**
     - Unreal, C++, seems like you need a very advanced team to use it, lol
 
   - 2D only
@@ -68,27 +70,21 @@ the big boys:
     - Cocos2D, C++, also used to make mobile games for a decade!, the Obj-c version was especially popular to make iOS games back in the day
 
 
-non-programming interfaces:
+#### non-programming interfaces:
   - Construct, **no programming**, back in 2013 **this thing worked like a dream, even on console!**, I have no clue how it is now...
   - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
   - GDevelop, a newer one worth looking at
   - Stencyl, not sure if this one’s still alive...
 
 
-special:
-  - mostly genre-specific game engines...
+#### special:
+mostly genre-specific stuff
   - M.U.G.E.N., fighting games!!!, but likely old and limiting :(
   - RPG game maker
   - adventure game maker
   - etc.
 
 
-resources:
-awesome cpp
-  - https://github.com/fffaraz/awesome-cpp#frameworks
-  - https://github.com/fffaraz/awesome-cpp#game-engine
-  - this is a pretty good place to keep track of “modern” C/C++ game engines, which is all the craze now
-  - otherwise, it’s just through searching github..
 
 
 
@@ -169,9 +165,9 @@ try to focus on scripting languages that embed to C: “embedded scripting langu
 newer general languages:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
 - **nim**, “statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order;” *sounds nice to me!*
-- crystal, **for ruby lovers** that want to be able to embed into C
+- crystal, **for ruby lovers** that want to be able to **embed into C**
 - julia, seems to be aimed at scientific purposes: data-heavy visualizations, machine learning, etc.
-- wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
+- **wren**, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
   - dome engine
     - https://github.com/domeengine/dome
     - domepunk
@@ -183,8 +179,17 @@ current general languages:
 - ecmascript?
 
 
+
+
+
 resources:
 https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
   - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
 
 https://love2d.org/forums/viewtopic.php?t=92556&p=246175
+
+awesome cpp
+  - https://github.com/fffaraz/awesome-cpp#frameworks
+  - https://github.com/fffaraz/awesome-cpp#game-engine
+  - this is a pretty good place to keep track of “modern” C/C++ game engines, which is all the craze now
+  - otherwise, it’s just through searching github..
