@@ -151,9 +151,12 @@ in general, most of these languages are just a combination of the maker’s favo
 - crystal, **for ruby lovers** that want to be able to embed into C
 - julia, seems to be aimed at scientific purposes: data-heavy visualizations, machine learning, etc.
 - wren, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
+  - dome engine
+    - https://github.com/domeengine/dome
+    - domepunk
+      - https://github.com/NinjasCL/domepunk#project-explanation
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
 current general languages:
 - rust, **C++ without the problems of memory management(??)** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
 - ecmascript?
-
