@@ -35,6 +35,8 @@ second engines, coding-style / non-game-editor:
   - MonoGame, C#, all the way back to Fez
     - FNA, open-source XNA, frozen version for porting
   - Heaps, Haxe/HashLink, made by the maker of the Haxe, spiritual successor of HaxePunk for the 2d module, **my personal choice** alongside Godot, examples: Dead Cells
+  - Luxe (new), C/C++/Wren, well-designed stuff by the snowkit collective(?), stuck in closed-beta for a long long time, but promising!
+    - follow https://luxeengine.com/
   - a ton of new C/C++/new language indie-made game engines (see above)
   - x/Cocos2D-x, C++, seems really commercial..? was popular for it’s Objective-C version for iOS wayyy back in the day
 
@@ -127,8 +129,7 @@ though you make this part yourself by simply adding what you need, it can help t
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, entities, simple 2d collision, collision helper functions, math helper functions, camera, composition (minimal inheritance, but no components)
     - and it’s possible successors: Foster, StrawberryBF, blah, Rise
   - Monocle Engine, 2d, a great FlashPunk user made this in MonoGame, added tags, turned most things into components: graphics, collision, physics, etc.
-  - Luxe, 2d>3d, ecs, written really well, the original version was abandoned to make it right using Wren and C++
-    - follow https://luxeengine.com/
+  - Luxe, 2d>3d, ecs, written really well, the original version was abandoned, but that doesn’t mean you can’t learn from it!
   - Heaps.io, 2d/3d, closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
   - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already too complex, so you can just imagine what Unity or Unreal is like...!
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source(?) it’s worth trying the most complete free-to-use engine
