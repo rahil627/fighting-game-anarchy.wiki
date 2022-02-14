@@ -3,6 +3,9 @@
 https://thomasgervraud.com/best-2d-game-engine/
   - a very good list
 
+https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
+  - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
+
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, or make use of genre-specific tools.
 
 **the quickest way to make a game is: ...to make one! Making a top-down 2D game such as a schmup is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
@@ -54,7 +57,7 @@ programming-only first game engines people have fond memories of <3 <3:
   - HaxeFlixel, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..
   - Love(2D), Lua, a small engine that many people seem to... love! Sounds like a great start to Lua too!
   - Raylib, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
-
+  - Gideros, Lua, ?
 
 the big boys:
   - more 3D oriented:
