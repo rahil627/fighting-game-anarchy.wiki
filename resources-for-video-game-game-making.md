@@ -1,10 +1,8 @@
 # tools
 ## game engines
+resources:
 https://thomasgervraud.com/best-2d-game-engine/
   - a very good list
-
-https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
-  - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
 
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, or make use of genre-specific tools.
 
@@ -183,3 +181,10 @@ in general, most of these languages are just a combination of the maker’s favo
 current general languages:
 - rust, **C++ without the problems of memory management(??)** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
 - ecmascript?
+
+
+resources:
+https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
+  - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
+
+https://love2d.org/forums/viewtopic.php?t=92556&p=246175
