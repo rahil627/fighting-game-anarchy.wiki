@@ -54,7 +54,7 @@ programming-only first game engines people have fond memories of <3 <3:
 
 the big boys:
   - Unity, Mono, C#, custom UnityScript, 3d emphasis, best cross-platform solution, *the titan* of all game engines
-  - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis** along with great 3d potential, open-source, i think it’s C/C++ native which makes it a really really cool way to get handle of C++, using this as leaping stone to smaller C++ engines
+  - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis** along with great 3d potential, open-source, small 20mb standalone size, i think it’s C/C++ native which makes it a really really cool way to get handle of C++, using this as leaping stone to smaller C++ engines
   - Unreal, C++, seems like you need a very advanced team to use it, lol
   - Solar2D (aka CoronaSDK, lol), C/Lua, used to make mobile games for a decade!
   - Cocos2D, C++, also used to make mobile games for a decade!, the Obj-c version was especially popular to make iOS games back in the day
