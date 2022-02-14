@@ -24,6 +24,7 @@ indie:
     - Rise, by the FlashPunk man himself, looks like a C#/SDL successor to FlashPunk, or pre-cursor to Foster
     - blah, C++, maybe newer than Foster? or simultaneous?
     - StrawberryBF, **Beef programming language**, Maddy, absolutely disgusting name tho
+      - the old tool-set: https://celestegame.tumblr.com/tools
 
 bigger experiments:
   - EntTT
