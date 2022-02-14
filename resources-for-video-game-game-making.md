@@ -29,7 +29,8 @@ indie:
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
 
 bigger experiments:
-  - EntTT
+  - EntTT, C++, just an entity system?, used in Minecraft and Diablo II’s remake
+  - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too!),
   - nCine, Lua, more along the line of i/o engines like SFML, i think
   - nimGL, Nim
   - ?, Crystal
