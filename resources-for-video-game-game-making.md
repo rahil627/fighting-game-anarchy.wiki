@@ -25,6 +25,8 @@ indie:
     - blah, C++, maybe newer than Foster? or simultaneous?
     - StrawberryBF, **Beef programming language**, Maddy, absolutely disgusting name tho
       - the old tool-set: https://celestegame.tumblr.com/tools
+        - their sound tool, FMOD, became a tutorial!
+          - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
 
 bigger experiments:
   - EntTT
