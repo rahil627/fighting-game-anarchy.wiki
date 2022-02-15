@@ -196,3 +196,8 @@ awesome cpp
   - https://github.com/fffaraz/awesome-cpp#game-engine
   - this is a pretty good place to keep track of “modern” C/C++ game engines, which is all the craze now
   - otherwise, it’s just through searching github..
+
+https://www.reddit.com/r/haxe/comments/4ojgtc/haxe_vs_c_syntax/
+  - the GPU is the fastest way to render objects, so an "objects per second" test is really more of a test of the GPU installed in the test machine. For the record, **both C++ code and C# code run on the CPU, and they have the same options available for passing instructions to the GPU. This reduces the advantage of C++ code.**
+
+    But that isn't the whole story either. It's possible to use the GPU efficiently or inefficiently. A good library might be able to render many more objects than a bad one, so it depends how well-optimized Kha, OpenFL, and Monogame are.
