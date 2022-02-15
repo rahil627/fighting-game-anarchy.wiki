@@ -186,6 +186,9 @@ current general languages:
 
 
 resources:
+https://blog.kylekukshtel.com/csharp-game-engine-dotnet-5-kinc-monogame-xna-dinghy/
+  - talks about making an engine on top of Kinc, slightly different from Foster
+
 https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
   - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
 
