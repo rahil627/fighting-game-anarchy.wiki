@@ -105,10 +105,10 @@ old classics:
   - **SDL(2), C, the de facto library**, _the_ choice, usually used as a core library, then accessed through a higher-level language
   - SFML, C++, SDL’s #1 contender?, for object-oriented thinking people, it’s just a style choice. maybe more for creative / DIY people so that they can tinker the back-end
   - LibGDX, Java, Java’s answer to SFML, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
-  - LWJGL, Java, maybe the new LibGDX?, OpenGL/OpenAL/OpenCL
-
 
 the new old:
+  - Kinc, “low-level game library and hardware abstraction”
+  - LWJGL, Java, maybe the new LibGDX?, OpenGL/OpenAL/OpenCL
   - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
 
 high-level / io frameworks:
