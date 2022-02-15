@@ -44,6 +44,8 @@ these are more programmer-oriented, more freedom, but at the cost of game engine
     - (written elsewhere) closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
   - Luxe (new), C/C++/Wren, well-designed stuff by the snowkit collective(?), stuck in closed-beta for a long long time, but **appears to be the game engine of my dreams** (the original one was much loved for it’s design)
     - follow https://luxeengine.com/
+  - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster)
+    - https://github.com/afterschoolstudio/Depot
   - a ton of new C/C++/new language indie-made game engines (see below)
   - custom game engines, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
 
@@ -107,7 +109,7 @@ old classics:
   - LibGDX, Java, Java’s answer to SFML, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
 
 the new old:
-  - Kinc, “low-level game library and hardware abstraction”
+  - Kinc, “low-level game library and hardware abstraction”, the base of Kha
   - LWJGL, Java, maybe the new LibGDX?, OpenGL/OpenAL/OpenCL
   - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
 
