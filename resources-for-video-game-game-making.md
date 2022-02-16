@@ -65,7 +65,9 @@ many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
     - Luxe, Wren/C, deserves another mention
     - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster)
-      - https://github.com/afterschoolstudio/Depot
+      - https://dinghy.xyz/
+      - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
+        - https://github.com/afterschoolstudio/Depot
 
 
 ##### experimental technical stuff
