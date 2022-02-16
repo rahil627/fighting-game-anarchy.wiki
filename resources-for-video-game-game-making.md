@@ -19,7 +19,7 @@ a list of video game engines
 #### the big boys:
   - more 3D oriented, with 2D:
     - Unity, Mono, C#, custom UnityScript, 3d emphasis along with solid 2D, best cross-platform solution, _**the titan** of all game engines_
-    - **Godot**, Mono, **C/C++ native?**, custom GDScript, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, i think it’s **C/C++ native which makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines**
+    - **Godot**, Mono?, **C#, C/C++ native?, custom GDScript, custom? VisualScript** , **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, i think it’s **C/C++ native which makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C#**
     - Unreal, C++, seems like you need a very advanced team to use it, lol
 
   - 2D only
