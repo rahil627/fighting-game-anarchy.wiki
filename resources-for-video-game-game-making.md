@@ -89,8 +89,10 @@ these just seem too technical (for me), toward the modern C++ header-only trend:
 
 
 #### specialized:
-mostly genre-specific stuff
-despite that, however, these are quite popular in game jams, where content > programming-needed design
+  - **Pico-8**, a “fantasy console”, just from [this page about the development of voxatron](https://www.lexaloffle.com/voxatron.php?page=dev), full of little GIFs that display truly awesome little features, what’s there not to love?—well, for one, i’m not a pixel, and definitely not a voxel (_vomit_) lover. :(. Beyond that though, this is truly a great little project, possibly even a model for a game-maker project.
+
+##### genre-specific stuff:
+despite that limitation, these are quite popular in game jams, where content > programming-needed design
   - M.U.G.E.N., fighting games!!!, but likely old and limiting :(
   - RPG game maker
   - adventure game maker
