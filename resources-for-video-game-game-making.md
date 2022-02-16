@@ -10,7 +10,7 @@ https://thomasgervraud.com/best-2d-game-engine/
 
 (todo: for 3D? what’s the simplest?)
 
-a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua), or can compile (_transpile_) down to C (Haxe, Wren?, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most devices use C. I also favored languages that are fast, performing at near-C speeds.
+a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua, Wren?), or can compile (_transpile_) down to C (Haxe, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most devices use C. I also favored languages that are fast, performing at near-C speeds. (update: as it turns out, the GPU code is probably the most important, and it doesn’t really matter what language sends the GPU instructions, because those instructions are the same).
 
 
 
