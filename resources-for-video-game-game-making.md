@@ -14,6 +14,18 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 
 
+my personal opinion / choices:
+start with a simple 2D-focused engine that makes programming fun(!) (see first game engines). then,  
+stick to the modern language route, particularly C#. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
+
+the Haxe world dead-ends with Heaps
+
+the C++ world is a stable one, but often focusing on engine design rather than game design
+
+the C# world is supported by the big boys and indies alike  
+—
+
+
 a list of video game engines
 
 #### the big boys:
