@@ -143,19 +143,19 @@ these provide abstractions to access various graphics apis, some come with rende
   - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...”
   - GLAD, this just generates bindings of various OpenGL or Vulkan for you, to several languages
 
-#### an example of a bunch of independent libs used to make an engine
+#### an example of a bunch of independent libs used to make a simple game engine
 from TidyEngine, a tiny engine made by college kid
   - https://github.com/AntiSC2/TidyEngine
-CMake, used for building the project
-assimp, used for 3D mesh loading
-GLFW, used for handling windows and the input
-glad, used for OpenGL rendering. (glad is already included in this repository)
-glm, used for vectors and matrixes
-stb_image.h, used for bitmap loading
-OpenAL, used for audio
-libogg & libvorbis, used for loading sound samples
-LuaJIT, used for Lua scripting
-Freetype2, used for font loading and rendering
+* CMake, used for building the project
+* assimp, used for 3D mesh loading
+* GLFW, used for handling windows and the input
+* glad, used for OpenGL rendering. (glad is already included in this repository)
+* glm, used for vectors and matrixes
+* stb_image.h, used for bitmap loading
+* OpenAL, used for audio
+* libogg & libvorbis, used for loading sound samples
+* LuaJIT, used for Lua scripting
+* Freetype2, used for font loading and rendering
 
 
 ### game engine front-end
