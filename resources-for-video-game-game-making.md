@@ -223,6 +223,9 @@ resources:
 https://thomasgervraud.com/best-2d-game-engine/
   - a good starting point on making a list
 
+https://notes.underscorediscovery.com/
+  - the blog of the maker of Luxe engine
+
 https://blog.kylekukshtel.com/csharp-game-engine-dotnet-5-kinc-monogame-xna-dinghy/
   - talks about making an engine on top of Kinc, slightly different from Foster
   - https://dinghy.xyz/posts/experts-and-beginners/
