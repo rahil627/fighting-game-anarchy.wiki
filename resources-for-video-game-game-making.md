@@ -1,23 +1,26 @@
 # tools
 ## game engines
 
-[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects), a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, or make use of genre-specific tools.
 
-**the quickest way to make a game is: ...to make one! Making a top-down 2D game such as a schmup is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
+### how to start 
+**the quickest way to make a game is: well.. to make one! Making a top-down 2D game such as a shoot ‘em up (shmup) is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
 
-(todo: for 3D? what’s the simplest?)
+After that, try the Godot tutorial and quickly make a shmup again to get familiar with the engine, but this time, after that, do it yet again, but in 3D!
 
-a quick note about the engines i listed: much of it is merely out of personal experience, personal taste, and gut feeling, yet, there are some reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua, Wren?), or can compile (_transpile_) down to C (Haxe, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most devices use C. I also favored languages that are fast, performing at near-C speeds. (update: as it turns out, the GPU code is probably the most important, and it doesn’t really matter what language sends the GPU instructions, because those instructions are the same).
+After that, the choice between Godot or a more bare modular framework will be put to you. It’s just a preference.
 
 
-
-my personal opinion / choices:
+### my personal opinion / choices:
 1. start with a simple 2D-focused engine that makes programming fun(!) (see *loved* first game engines). then,
-2. try Godot (or Defold?). even if you don’t like it, it’s worth trying for a week.
-3. stick to the modern language route, particularly C#; or, if you are like me and *need* a community for every passion that you have, choose a small language such as Haxe. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
+2. try Godot (or Defold?). even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two. then,
+3. stick to the modern language route, particularly C#; or, if you are like me and *need* a community for every passion that you have, choose a small language such as Haxe. If you really feel risky, go with the more experimental Wren/Luxe (preview/open beta), Jai (when Jon releases his engine), or Beef. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
 
 
-a list of video game engines
+### a quick note about the engines i listed:
+much of it is merely out of personal personal taste and gut feeling, yet, there are some underlying reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua, Wren), or can compile (_transpile_) down to C (Haxe, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most hardware devices use C. I also favored languages that are fast, performing at near-C speeds (update: as it turns out, the GPU code is probably the most important, and it doesn’t really matter what language sends the GPU instructions, because those instructions are the same). Thus, there are no engines listed that use pop languages such as python, javascript, or anything like that.
+
+
+# a list of video game engines
 
 #### the big boys:
   - more 3D oriented, with 2D:
@@ -187,7 +190,7 @@ So, start with a media framework in your favorite language then build-up as you 
 
 
 ### languages
-personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented, general-purpose, references by default / pointers optional, somehow can interact with C/C++.
+personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented, general-purpose, references by default (optional pointers?), game-oriented garbage collection choices, somehow can interact with C/C++.
 
 the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL and SFML are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
 
@@ -233,6 +236,9 @@ resources:
 people that make games
 wandering around github
 people in various game-related discord servers
+
+[itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects)
+  - a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, such as genre-specific tools which require no programming at all!
 
 https://thomasgervraud.com/best-2d-game-engine/
   - a good starting point on making a list
