@@ -227,7 +227,7 @@ in general, most of these languages are just a combination of the maker’s favo
 
 
 
-resources:
+# resources:
 people that make games
 wandering around github
 people in various game-related discord servers
