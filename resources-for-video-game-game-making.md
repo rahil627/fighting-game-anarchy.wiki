@@ -14,12 +14,6 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 my personal opinion / choices:
 start with a simple 2D-focused engine that makes programming fun(!) (see first game engines). then,  
 stick to the modern language route, particularly C#. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
-
-the Haxe world dead-ends with Heaps
-
-the C++ world is a stable one, but often focusing on engine design rather than game design
-
-the C# world is supported by the big boys and indies alike  
 —
 
 
@@ -193,7 +187,19 @@ So, start with a media framework in your favorite language then build-up as you 
 
 
 ### languages
-personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 
+personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented, general-purpose, references by default / pointers optional, somehow can interact with C/C++.
+
+the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL and SFML are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
+
+the C# world is supported by the big boys (Unity, Godot through bindings) and indies alike (MonoGame), and it’s quite easy to write bindings for C/C++, making it rather ideal for indies, hobbyists, and game-designers; also, .NET is just a super powerful language with a fuck-ton of features...
+
+the Haxe world is a really cool alt to Microsoft’s massive C#, involving a rad little community of loner hobbyist hackers ‘n makers. With a community, and unlike C#, you can feel like you make a differences, as many of the things made in this world are made by people like yourself: an artist. Like C#, it’s very easy to write bindings for C/C++ or even just rewrite libraries completely, yet, it’s libraries (via package manager haxelibs) are rather lacking, so you might just have to DIY. Thankfully, it’s a very game-oriented world, thanks to the mass migration of people from the Flash world to OpenFl, the open-source cross-platform version of Flash, which is written in Haxe. Though a small community, there’s certainly nothing wrong with the code. It works. It works quite well too. The language itself is maintained fantastically by the Haxe foundation; OpenFl is maintained by another group; And Heaps is maintained by the maker of Haxe, who himself runs a game company, using his own engine, Heaps, with Haxe. The language magically transpiles into anything, has its own super optimized VM, and so on, much before Google’s Dart, and somehow far more performant than both Dart and C#. Whereas C# becomes a massive monster supporting everything, along the same path as Unity, Haxe is generally *minimal, modular, dependency-free, written squeaky clean*. Everything is written this way because we are humans, and we can only handle so much, therefore, the code must be simple enough for a hobbyist to understand. Having said that, the Haxe world is great for game programmers, but can be intimidating for people that rely on big game engines complete with an editor and all tools and libs that come together—with the exception of HaxeFlixel.
+
+I don’t know much about the Java world. LibGDX seems to be exceptional though, loved by many. Where SDL may be daunting, LibGDX may be a more creative alternative. Similar to Haxe it uses a VM, JVM, to transform the high-level code into hardware-level byte-code, making it cross-platform.
+
+Newer things like Wren, Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have extremely high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Nim or Beef..). I trust these individuals over any open-source project.
+
+
 
 #### game-specific
 these are worth looking at for long-term game-makers, as it’s quite an investment in time. Game-specific languages probably have these features: a memory management system that’s good for game-making, ways to express game-specific things, and debugging features for game-specific problems.
