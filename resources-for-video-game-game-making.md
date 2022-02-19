@@ -12,9 +12,9 @@ a quick note about the engines i listed: much of it is merely out of personal ex
 
 
 my personal opinion / choices:
-start with a simple 2D-focused engine that makes programming fun(!) (see first game engines). then,  
-stick to the modern language route, particularly C#. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
-—
+1. start with a simple 2D-focused engine that makes programming fun(!) (see *loved* first game engines). then,
+2. try Godot (or Defold?). even if you don’t like it, it’s worth trying for a week.
+3. stick to the modern language route, particularly C#; or, if you are like me and *need* a community for every passion that you have, choose a small language such as Haxe. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
 
 
 a list of video game engines
@@ -34,14 +34,14 @@ a list of video game engines
 #### programming-only first game engines people have fond memories of <3 <3:
   - **HaxePunk**, 2D, Haxe, OpenFL?, *abandoned*, FlashPunk was **my favorite engine** but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines... although abandoned, it’s probably just fine, just some years of OpenFL updates, cross-platform, however, would require quite a bit of work..
     - note: inactive since *at least* 2018, likely further back, *but* OpenFL, it’s back-end, is still alive ‘n well, so, it’s probably still just fine
-  - HaxeFlixel, 2D, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..., seems to even have kept up Switch support (one console is more than enough imo)
+  - **HaxeFlixel**, 2D, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..., seems to even have kept up Switch support (one console is *more than enough* imo), though Flixel has always been the rather fat bloated big brother of HaxePunk, there’s no doubt that it’s the most beginner-friendly, with documentation written for beginners, a great debug console, etc. etc.
   - **Love(2D)**, Lua, a small engine that many people seem to... love! Sounds like **a great start to Lua** too!
   - **Raylib**, 2D?, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
-  - Gideros, Lua, 2D, seems like something similar to Love2D, another simple no editor engine
+  - Gideros, Lua, 2D, seems like something similar to Love2D: another simple no editor engine
 
 
 #### second engines, coding-first-style / non-game-editor:
-these are more programmer-oriented, **more freedom—the ability to make anything without constraints**, but at the cost of game engine features, and i mean *features*!!! Instead, they are more modular-oriented, so, instead of providing you with a collision system, tweening system, a physics system, etc., you will have to integrate (or make?) these libs yourself. It’s a sort of **assemble your own engine approach**... Unlike the big 2D-only engines, however, these make nicer jumps to 3D, and well, a good way to become a real game programmer, as you can freely access the graphics parts, 2D or 3D
+these are more programmer-oriented, **more freedom—the ability to make anything without constraints**, but at the cost of game engine features, and i mean *features*!!! Instead, they are more modular-oriented, so, instead of providing you with a collision system, tweening system, a physics system, etc., you will have to integrate (or make?) these libs yourself. It’s a sort of **assemble your own engine approach**... Unlike the big 2D-only engines, these make for better jumps to 3D, and well, to the path of becoming a true game and game engine programmer, with these there really are **no limitations**, you have access to *everything*,.. it’ll just take time. If you’ve got a big project, then these are the way to go. If you just want to quickly prototype something that uses commonly used features, then these are not the way (use the loved first engines or big boys). However, if your prototype is rather experimental, innovative, requires game engine access, then these are still the way to go!
   - **MonoGame**, 2D/3D, C#, an indie darling all the way back to Fez, to Stardew Valley, up-to Celeste, started as an open-source port of Microsoft Xbox’s XNA framework, but be warned: *it’s barely even an io framework**, still alive ‘n well, still perhaps the main alternative to the big boy engines
     - MonoGame Extended, *you’ll need this*, or something like this for the actual game-part of framework (at the least it’s entity system, scene system, and collision system)
     - FNA, open-source XNA 4.0(?), rock stable frozen version kept for porting and longevity
