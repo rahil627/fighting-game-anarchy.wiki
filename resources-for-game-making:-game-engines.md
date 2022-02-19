@@ -1,40 +1,33 @@
-# tools
-## game engines
+# how to start 
+1. **the quickest way to make a game is: well.. to make one! Making a top-down 2D game such as a shoot ‘em up (shmup) is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc. I suggest starting with one of the much-loved simpler 2D-centric game engines (see *much loved first game engines*). After that
 
+2. try the Godot tutorial and make a shmup yet again to quickly get familiar with the editor-style workflow and api, but this time, after that’s complete, make it one more time, in 3D! :O Even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two, or at least a weekend game jam! Then
 
-### how to start 
-**the quickest way to make a game is: well.. to make one! Making a top-down 2D game such as a shoot ‘em up (shmup) is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc.
+3. the choice between a simple 2D game engine, a complete game-making environment, or a bare-bones build-as-you-go base will become more clear, depending on the project needs.
 
-After that, try the Godot tutorial and quickly make a shmup again to get familiar with the engine, but this time, after that, do it yet again, but in 3D!
-
-After that, the choice between Godot or a more bare modular framework will be put to you. It’s just a preference.
-
-
-### my personal opinion / choices:
-1. start with a simple 2D-focused engine that makes programming fun(!) (see *loved* first game engines). then,
-2. try Godot (or Defold?). even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two. then,
-3. stick to the modern language route, particularly C#; or, if you are like me and *need* a community for every passion that you have, choose a small language such as Haxe. If you really feel risky, go with the more experimental Wren/Luxe (preview/open beta), Jai (when Jon releases his engine), or Beef. For a long time C# has been dominated by MonoGame/FNA/XNA (and the U word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
+I’d suggest sticking to the modern language route, particularly C#; or, if you are like me and *need* a social community for every passion that you have, choose a small language such as Haxe. If you’re really feelin’ it, go with the more experimental engine/language combo such as: Wren/Luxe (preview/open beta), Jai (when Jon releases his engine), or Beef. You could actually be a part of something cool, rather than being just another slave for the-u-word. For a long time C# has been dominated by MonoGame/FNA/XNA (and the-u-word), but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
 
 
 ### a quick note about the engines i listed:
-much of it is merely out of personal personal taste and gut feeling, yet, there are some underlying reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua, Wren), or can compile (_transpile_) down to C (Haxe, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most hardware devices use C. I also favored languages that are fast, performing at near-C speeds (update: as it turns out, the GPU code is probably the most important, and it doesn’t really matter what language sends the GPU instructions, because those instructions are the same). Thus, there are no engines listed that use pop languages such as python, javascript, or anything like that.
+much of it is merely out of personal personal taste and gut feeling, yet, there are some underlying reasons: game engines that are either written in C, or can talk (_embed_) to C (Lua, Wren), or can compile (_transpile_) down to C (Haxe, Dart?) are chosen because they enable the engine to have the potential to be cross-platform, since most hardware devices use C. I also favored languages that are fast, performing at near-C speeds (update: as it turns out, the GPU code is probably the most important, and it doesn’t really matter what language sends the GPU instructions, because those instructions are the same). Thus, there are no engines listed that use pop languages such as python, javascript, or anything like that. Also, i just don’t care about super duper engines with a complexity of Unreal, as i am but a mere mortal.
 
 
 # a list of video game engines
 
-#### the big boys:
-  - more 3D oriented, with 2D:
-    - Unity, Mono, C#, custom UnityScript, 3d emphasis along with solid 2D, best cross-platform solution, _**the titan** of all game engines_
-    - **Godot**, Mono?, **C#, C/C++ native?, custom GDScript, custom? VisualScript** , **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, i think it’s **C/C++ native which makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C#**
-    - Unreal, C++, seems like you need a very advanced team to use it, lol
+## the big boys:
+### more 3D oriented, with 2D:
+   - **Godot**, **C/C++ core**, custom GDScript, custom? VisualScript** , janky community-maintained C#/Mono bindings, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, the C/C++ core makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C# through bindings**
+    - Unity, Mono, C#, custom UnityScript, 3d emphasis along with solid 2D, **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, closed-source (but does that mean you cannot understand what the code actually does?); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox)
+    - Unreal, C++, seems like you need a very advanced team to use it?? lol, *reeks* of shit “AAA” (*what does that mean?*) games and human-labor-abusing companies
 
-  - 2D *only*
-    - Defold, 2D/slight 3D, Lua, became open source recently, **great for mobile**, modular building results in a tiny executable, great tutorials, easy to get started, no-autocomplete code editor in the IDE??, **perhaps the best alternative to Godot**
-    - Cocos2D, C++, also used to make mobile games for over a decade, the Obj-c version was especially popular to make iOS games back in the day, has that icky commercial feeling
-    - Solar2D (aka CoronaSDK, lol), C/Lua, used to make mobile games for over a decade, but also has that icky commercial feeling, no editor
+### 2D *only*
+*all of these **reek** of the nasty smell of degrading immoral mobile “game” companies, god-awful Facebook “games”, and gambling companies; i think for that reason alone, i’ve tended to avoid these*
+    - Defold, 2D/slight 3D, Lua, became open source rather recently (2020?), **great for mobile**, modular building results in a tiny executable, great tutorials, easy to get started, no-autocomplete in the provided IDE’s code editor??, **perhaps the best alternative to Godot** (but must really research adecide if the company is truly evil: are their games evil? is their work culture evil? ..and so on)
+    - Cocos2D, C++, open-source, used to make shitty 2D mobile games for over a decade, now comes with a complete IDE (Cocos Creator), the Obj-c version was especially popular to make iOS games back in the day, **i used it for one local-networked iOS game and stopped using a computer for a decade,** how much of that was causal is a philosophical problem :D
+    - Solar2D (aka CoronaSDK, lol), open-source, C/Lua, also used to make shitty 2D mobile games for over a decade, no editor?
 
 
-#### programming-only first game engines people have fond memories of <3 <3:
+## programming-only first game engines people have fond memories of <3 <3:
   - **HaxePunk**, 2D, Haxe, OpenFL?, *abandoned*, FlashPunk was **my favorite engine** but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines... although abandoned, it’s probably just fine, just some years of OpenFL updates, cross-platform, however, would require quite a bit of work..
     - note: inactive since *at least* 2018, likely further back, *but* OpenFL, it’s back-end, is still alive ‘n well, so, it’s probably still just fine
   - **HaxeFlixel**, 2D, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..., seems to even have kept up Switch support (one console is *more than enough* imo), though Flixel has always been the rather fat bloated big brother of HaxePunk, there’s no doubt that it’s the most beginner-friendly, with documentation written for beginners, a great debug console, etc. etc.
@@ -43,7 +36,7 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
   - Gideros, Lua, 2D, seems like something similar to Love2D: another simple no editor engine
 
 
-#### second engines, coding-first-style / non-game-editor:
+## second engines, coding-first-style / non-game-editor:
 these are more programmer-oriented, **more freedom—the ability to make anything without constraints**, but at the cost of game engine features, and i mean *features*!!! Instead, they are more modular-oriented, so, instead of providing you with a collision system, tweening system, a physics system, etc., you will have to integrate (or make?) these libs yourself. It’s a sort of **assemble your own engine approach**... Unlike the big 2D-only engines, these make for better jumps to 3D, and well, to the path of becoming a true game and game engine programmer, with these there really are **no limitations**, you have access to *everything*,.. it’ll just take time. If you’ve got a big project, then these are the way to go. If you just want to quickly prototype something that uses commonly used features, then these are not the way (use the loved first engines or big boys). However, if your prototype is rather experimental, innovative, requires game engine access, then these are still the way to go!
   - **MonoGame**, 2D/3D, C#, an indie darling all the way back to Fez, to Stardew Valley, up-to Celeste, started as an open-source port of Microsoft Xbox’s XNA framework, but be warned: *it’s barely even an io framework**, still alive ‘n well, still perhaps the main alternative to the big boy engines
     - MonoGame Extended, *you’ll need this*, or something like this for the actual game-part of framework (at the least it’s entity system, scene system, and collision system)
@@ -55,11 +48,11 @@ these are more programmer-oriented, **more freedom—the ability to make anythin
   - custom game engines, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
 
 
-#### third engines, new experimental indie modern C++ engines or new game-oriented languages
-most of these aim for minimalism, portability, independent (no dependencies)  
-many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
+## third engines, new experimental indie modern C++ engines or new game-oriented languages
+most of these aim for minimalism, portability, independency 
+many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?), openAL, imgui, etc.
 
-##### experimental indie-made engines:
+### experimental indie-made engines:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
     - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
     - Foster, super clean modern C#, up-to-date as of 2022, basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.): **a modern io framework**, similar to MonoGame but written much more simply and far for flexible / future-proof, no game features whatsoever making it even more bare than the already skeletal MonoGame
@@ -69,35 +62,34 @@ many use SDL, GLFW (for OpenGL and Vulkan) or bgfx(?), openAL, imgui, etc.
       - the old tool-set: https://celestegame.tumblr.com/tools
         - their sound tool, FMOD, became a tutorial!
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
-    - Luxe, Wren/C, deserves another mention
     - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
       - https://dinghy.xyz/
       - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
         - https://github.com/afterschoolstudio/Depot
 
 
-##### experimental technical stuff
-these just seem too technical (for me), toward the modern C++ header-only trend:
-  - EntTT, C++, just an entity system?, used in Minecraft and Diablo II’s remake
-  - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too!),
-  - nCine, Lua, more along the line of i/o engines like SFML, i think
+### experimental technical stuff
+these just seem too technical for me, toward the modern C++ independency header-only trend. Have to be careful of these, as it gets easier to make game engines, programmer-personality people just seem to make them without much reason, and often lack any sort of vision, often becoming abandoned school projects. It’s better to stick with indie game devs whom have a serious life-long passion motivating their works.
+  - EntTT, C++, just an entity system?, used in Minecraft and the Diablo II remake
+  - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too! 👹)
+  - nCine, Lua, more along the level of i/o engines like SFML, *i think*
   - nimGL, Nim
   - ?, Crystal
   - Halley
   - Kha, Haxe, self-claimed to be low-level, this one is kinda esoteric, a very quirky man is behind it, lol, used in Armory (a game engine made to be used with Blender)
 
 
-#### non-programming interfaces:
+## non-programming interfaces:
   - Construct, **no programming**, back in 2013 **this thing worked like a dream, even on console!**, I have no clue how it is now...
   - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
   - GDevelop, a newer one worth looking at
   - Stencyl, not sure if this one’s still alive... made in Haxe!
 
 
-#### specialized:
-  - **Pico-8**, a “fantasy console”, just from [this page about the development of voxatron](https://www.lexaloffle.com/voxatron.php?page=dev), full of little GIFs that display truly awesome little features, what’s there not to love?—well, for one, i’m not a pixel, and definitely not a voxel (_vomit_) lover. :(. Beyond that though, this is truly a great little project, possibly even a model for a game-maker community project.
+## specialized:
+  - **Pico-8**, a “fantasy console”, just from [this page about the development of voxatron](https://www.lexaloffle.com/voxatron.php?page=dev), full of little GIFs that display truly awesome little features, what’s there not to love?—well, for one, i’m not a pixel, and definitely not a voxel (_vomit_) lover :(. Beyond that though, this is truly a charming little world, possibly even a model for any game-maker community project
 
-##### genre-specific stuff:
+### genre-specific stuff:
 despite that limitation, these are quite popular in game jams, where content > programming-needed design
   - M.U.G.E.N., fighting games!!!, but likely old and limiting :(
   - RPG game maker
@@ -108,24 +100,24 @@ despite that limitation, these are quite popular in game jams, where content > p
 
 
 
-## software frameworks
+# software frameworks
 these can be used or combined to help you make your own game engine
 
-### media frameworks, media layers, foundational frameworks, io frameworks, back-ends, etc.
+## media frameworks, media layers, foundational frameworks, io frameworks, back-ends, etc.
 these provide access to the platform’s input (controllers) and output (graphics)  
 not ordered
 
-old classics:
+### classics:
   - **SDL(2)**, C, **_the_ de facto library**, usually used as a core library, then accessed through a higher-level language, *serves as the base of most game engines**
   - SFML, C++, **SDL’s #1 contender?**, for object-oriented thinking people, it’s just a style choice. maybe more accessible for creative / DIY people who want to tinker the back-end
   - LibGDX, Java, Java’s answer to SFML, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
 
-the new old:
+### the new old:
   - Kinc, “low-level game library and hardware abstraction”, used as the base of Kha
   - LWJGL, Java, maybe the new LibGDX?, OpenGL/OpenAL/OpenCL
   - Sokol, C stb style, **this rides that minimal C wave but really does seem fantastic**, metal/dx3d11/etc. new stuff
 
-high-level io frameworks:
+### high-level io frameworks:
 probably could also be used like a “creative” framework to make just about anything, but providing a more familiar game engine feel to it, making integrations of common game-related features much easier / common
   - **MonoGame**, Mono, open-source copy of Microsoft XNA’s api, this seems like a solid foundation for those super organized systems-thinking C# people; people find this to be very similar to LibGDX
   * - FNA, Mono, an actively maintained copy of XNA 4.0 api which enables longevity... because... who knows how long a software framework will last? (This is why it’s best to choose SDL or something built on top of that...)
@@ -133,24 +125,23 @@ probably could also be used like a “creative” framework to make just about a
     - HashLink, Heaps.io’s back-end?, optional SDL integration?
   - OpenFL, Haxe, uses Lime as it’s back-end, of these io frameworks this might provide the highest level api, flash-like api
 
-“creative” frameworks:
+### “creative” frameworks:
 often uses in new media art, installations, hardware devices, etc.
-- OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community
+- OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community, used by Zack Gage to make iOS games back in the day, including helping Vlambeer making Ridiculous Fishing
 - Cinder, C++, ?
 - Allegro, C++, ?
 - PolyCode, Ivan’s stuff, abandoned?
 
 
-Haxe “back-ends”: 
-because this part of the Haxe world is hella confusing
+### Haxe “back-ends”: 
+this needs it’s own section because thi part of the Haxe world, unfortunately, is hella confusing and probably the main cause of deflecting people away from Haxe
   - Lime, Haxe, **the back-end for OpenFL**, uses SDL for native targets?, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
-  - Kha, Haxe, high and low level apis, good performance but for some reason criminally unpopular, used for the Armory game engine
-  - NME, Haxe, uses SDL?, high-level flash-like api, unlike Lime this library doesn’t separate the graphics side from the i/o side(?)
- 
+  - NME, Haxe, like the SDL of Haxe, high-level flash-like api, unlike Lime this library doesn’t separate the graphics side from the i/o side(?), i actually don’t know... i’ve always confused this one with Lime
+ - Kha, Haxe, high and low level apis, good performance but for some reason criminally unpopular, served as **the base Armory game engine**
 
 
-### graphics back-ends
-these provide abstractions to access various graphics apis, some come with renderers and some don’t
+## graphics back-ends
+these provide abstractions to access various graphics apis (i have no clue what’s going on at the level)
   - GLFW, C?, very low-level(?) OpenGL api, the standard for OpenGL renderer
   - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
   - Veldrid, C#, graphics-agnostic renderer, *solely uses C#/.NET5, no dependencies*?
@@ -158,7 +149,7 @@ these provide abstractions to access various graphics apis, some come with rende
   - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...”
   - GLAD, this just generates bindings of various OpenGL or Vulkan for you, to several languages
 
-#### an example of a bunch of independent libs used to make a simple game engine
+## an example of a bunch of independent libs used to make a simple game engine
 from TidyEngine, a tiny engine made by college kid
   - https://github.com/AntiSC2/TidyEngine
 * CMake, used for building the project
@@ -175,7 +166,7 @@ from TidyEngine, a tiny engine made by college kid
 todo: Dome Engine also makes a good example of a minimal game engine
 
 
-### game engine front-end
+## game engine “front-end”
 this is the part you make!
 
 though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engines, ordered from simplest to most complex:
@@ -186,10 +177,10 @@ though you make this part yourself by simply adding what you need, it can help t
   - Godot, 2d/3d, entity-component, with a game editor, although much smaller than Unity it’s already quite complex, so you can just imagine what Unity or Unreal is like...!
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source (? does that mean you can see the core code??), it’s worth trying the most complete free-to-use engine
 
-So, start with a media framework in your favorite language then build-up as you need from there.
+So, start with a media framework in your favorite language, then build-up as you need from there.
 
 
-### languages
+# languages
 personally, languages don’t bother me much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented, general-purpose, references by default (optional pointers?), game-oriented garbage collection choices, somehow can interact with C/C++.
 
 the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL and SFML are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
@@ -204,29 +195,33 @@ Newer things like Wren, Nim, or even game-specific Beef, Jai, are all in their i
 
 
 
-#### game-specific
+## game-specific
 these are worth looking at for long-term game-makers, as it’s quite an investment in time. Game-specific languages probably have these features: a memory management system that’s good for game-making, ways to express game-specific things, and debugging features for game-specific problems.
-- **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game
+- **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game, the IDE itself might be written in Jai..
 - **beef**, built with it’s IDE to provide debug features
 
-#### general:
+## general:
 try to focus on scripting languages that embed to C: “embedded scripting languages”.
 
-newer general languages:
+### newer small general languages:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
 - **nim**, “statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order;” *sounds nice to me!*
 - crystal, **for ruby lovers** that want to be able to **embed into C**
-- julia, seems to be aimed at scientific purposes: data-heavy visualizations, machine learning, etc.
 - **wren**, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
-  - dome engine
+  - **dome engine**, a very cool simple game engine! :)
     - https://github.com/domeengine/dome
-    - domepunk
+    - **domepunk**, the punks never die! :p
       - https://github.com/NinjasCL/domepunk#project-explanation
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
-current general languages:
-- rust, **C++ without the problems of memory management(??)** thanks to it’s borrow-checker solution; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not as i’m not a low-level programmer...
+### newer big / standardized general languages
+- rust, **C++ without the problems of memory management(??)** thanks to it’s “borrow-checker solution”; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not... but what the programmer mass trend-seekers love often doesn’t align with what game devs need, so, can’t be sure
+- Dart, Google’s version of Haxe?
 - ecmascript?
+- Kotlin, Google’s replacement for Java
+- Swift, Apple’s replacement for god-forsaken Objective-C
+
+
 
 
 
