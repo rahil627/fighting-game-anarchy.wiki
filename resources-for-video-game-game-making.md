@@ -32,9 +32,10 @@ a list of video game engines
     - Unreal, C++, seems like you need a very advanced team to use it, lol
 
   - 2D only
-    - Solar2D (aka CoronaSDK, lol), C/Lua, used to make mobile games for over a decade, but has that icky commercial feeling
-    - Cocos2D, C++, also used to make mobile games for over a decade, the Obj-c version was especially popular to make iOS games back in the day. also has that icky commercial feeling
-    - Defold, 2D, ?, definitely has that icky commercial feeling
+    - Defold, 2D/slight 3D, Lua, became open source recently, **great for mobile**, modular building results in a tiny executable, great tutorials, easy to get started, no-autocomplete code editor in the IDE??, **perhaps the best alternative to Godot**
+    - Cocos2D, C++, also used to make mobile games for over a decade, the Obj-c version was especially popular to make iOS games back in the day, has that icky commercial feeling
+    - Solar2D (aka CoronaSDK, lol), C/Lua, used to make mobile games for over a decade, but also has that icky commercial feeling, no editor
+
 
 #### programming-only first game engines people have fond memories of <3 <3:
   - **HaxePunk**, 2D, Haxe, OpenFL?, *abandoned*, FlashPunk was **my favorite engine** but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk; i think many of the original Punks initially ran to MonoGame, then further down a level to building their own C/C++ engines... although abandoned, it’s probably just fine, just some years of OpenFL updates, cross-platform, however, would require quite a bit of work..
@@ -50,9 +51,9 @@ these are more programmer-oriented, more freedom, but at the cost of game engine
   - **MonoGame**, 2D/3D, C#, an indie darling all the way back to Fez, to Stardew Valley, up-to Celeste, started as an open-source port of Microsoft Xbox’s XNA framework, but be warned: *it’s barely even an io framework**, still alive ‘n well, still perhaps the main alternative to the big boy engines
     - MonoGame Extended, you’ll need this, or something like this for the actual game-part of framework
     - FNA, open-source XNA 4.0(?), rock stable frozen version kept for porting and longevity
-  - **Heaps**, 2D/3D complete modules, Haxe (then to C++ or bytecode via HashLink, like the Lua interpreter), made by the maker of the Haxe programming language, a very bare framework who’s 2D module resembles HaxePunk’s core without many of it’s helper functions (no collision, entity, etc.), **my personal choice** (until a better modern C# engine is out), examples: Dead Cells
+  - **Heaps**, 2D/3D complete modules, Haxe (then to C++ or bytecode via HashLink, like the Lua interpreter), made by the maker of the Haxe programming language, **a very bare framework** who’s 2D module resembles HaxePunk’s core without many of it’s helper functions (no collision, entity, etc.), **my personal choice** (until a better modern C# engine is out), examples: Dead Cells
     - (written elsewhere) closer to an io framework than a game engine (hence the name): no entity system, no collision system, no physics, etc., it’s a “modular adventure”, Haxe makes it much easier to read compared to other C/C++ engines
-  - Luxe (new), C/C++/Wren, well-designed stuff by the snowkit collective(?), stuck in closed-beta for a long long time, but **appears to be the game engine of my dreams**, the original one was much loved for it’s design
+  - **Luxe**, C/C++/Wren, well-designed stuff by the snowkit collective’s ruby0x1, stuck in closed-beta for a long long time, but **appears to be the game engine of my dreams**, the original one was much loved for it’s design
     - follow https://luxeengine.com/
   - a ton of new C/C++/new language indie-made game engines (see below)
   - custom game engines, **i’m guessing all of the great fighting games had engines built specifically for the game and even specifically for the target console; because of this there aren’t any good public fg specific engines [that I know of] [todo: make one!]**; it’s also unfortunate because no individual would want to write networking code
@@ -233,6 +234,8 @@ https://blog.kylekukshtel.com/csharp-game-engine-dotnet-5-kinc-monogame-xna-ding
 
 https://www.bayustudio.com/en/finding-the-perfect-2d-game-engine/
   - more on the big 2d engines (godot, defold, cocos, corona/solar2d)
+https://www.bayustudio.com/en/godot-vs-defold-which-one-is-better-for-me/
+  - godot vs defold (very close ‘n comparable!)
 
 https://love2d.org/forums/viewtopic.php?t=92556&p=246175
 
