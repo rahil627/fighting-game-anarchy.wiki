@@ -33,7 +33,7 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
   - **HaxeFlixel**, 2D, Haxe, OpenFL?, all off the Flash programmers probably ran here, **still active as of 2022!!!**— that’s incredible really..., seems to even have kept up Switch support (one console is *more than enough* imo), though Flixel has always been the rather fat bloated big brother of HaxePunk, there’s no doubt that it’s the most beginner-friendly, with documentation written for beginners, a great debug console, etc. etc.
   - **Love(2D)**, Lua, a small engine that many people seem to... love! Sounds like **a great start to Lua** too!
   - **Raylib**, 2D?, C/C++, **this is probably the best step into making games with C/C++**, after making a few things with that, then, you should be able to just use any C/C++ library and make stuff!... and that’s really special!
-  - Gideros(Mobile), Lua, 2D, mobile-focused, seems like something similar to Love2D: another simple no editor engine, apparently the code is so stable that games made in 2012 still work, yet it is still being updated!, comparable to Corona / Cocos2D / Defold, but with a tiny non-commercial-backed community
+  - Gideros(Mobile), Lua, 2D, mobile-focused, comparable to Corona / Cocos2D / Defold, but with a tiny non-commercial-backed community, apparently the code is so stable that games made in 2012 still work, yet it is still being updated as of 2022!, also the android support and exe size are excellent
 
 
 ## second engines, coding-first-style / non-game-editor:
@@ -268,4 +268,3 @@ https://www.reddit.com/r/haxe/comments/4ojgtc/haxe_vs_c_syntax/
 
 http://forum.giderosmobile.com/discussion/7977/what-are-the-core-benefits-you-feel-gideros-delivers-better-than-other-development-systems
   - just checking the forums...
-
