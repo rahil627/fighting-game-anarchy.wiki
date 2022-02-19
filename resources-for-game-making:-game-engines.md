@@ -135,9 +135,10 @@ often uses in new media art, installations, hardware devices, etc.
 
 ### Haxe “back-ends”: 
 this needs it’s own section because thi part of the Haxe world, unfortunately, is hella confusing and probably the main cause of deflecting people away from Haxe
-  - Lime, Haxe, **the back-end for OpenFL**, uses SDL for native targets?, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
-  - NME, Haxe, like the SDL of Haxe, high-level flash-like api, unlike Lime this library doesn’t separate the graphics side from the i/o side(?), i actually don’t know... i’ve always confused this one with Lime
- - Kha, Haxe, high and low level apis, good performance but for some reason criminally unpopular, served as **the base Armory game engine**
+  - Lime, **the back-end for OpenFL**, uses SDL for native targets?, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
+  - NME, like the SDL of Haxe, high-level flash-like api, unlike Lime this library doesn’t separate the graphics side from the i/o side(?), i actually don’t know... i’ve always confused this one with Lime
+  - Kha, high and low level apis, good performance but for some reason criminally unpopular, served as **the base Armory game engine**
+  - snow, was the back-end for the original _luxe_ engine, probably a simple & clean layer over SDL
 
 
 ## graphics back-ends
