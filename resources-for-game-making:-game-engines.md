@@ -104,13 +104,14 @@ despite that limitation, these are quite popular in game jams, where content > p
 these can be used or combined to help you make your own game engine
 
 ## media frameworks, media layers, foundational frameworks, io frameworks, back-ends, etc.
-these provide access to the platform’s input (controllers) and output (graphics)  
+these provide access to the platform’s input and output (graphics, “contexts”, etc.), windowing, and often including audio and font rendering too
 not ordered
 
 ### classics:
-  - **SDL(2)**, C, **_the_ de facto library**, usually used as a core library, then accessed through a higher-level language, *serves as the base of most game engines**
-  - SFML, C++, **SDL’s #1 contender?**, for object-oriented thinking people, it’s just a style choice. maybe more accessible for creative / DIY people who want to tinker the back-end
-  - LibGDX, Java, Java’s answer to SFML, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
+  - **SDL(2)**, C, **_the_ de facto library**, usually used as a core library, then accessed through a higher-level language, *serves as the base of most game engines**, written in straight C that can be difficult to understand, has a history of porting games to Linux (and therefore the beginning of games for Linux, often open-source), supported by Valve, there’s really no competition
+  - SFML, C++, for object-oriented thinking people, more accessible for creative / DIY people who want to tinker really low-level stuff, but it seems no one likes it...
+  - GLFW, only handles input and graphical output and windowing, no audio/font/etc., low-level people seem to really like this one
+  - Allegro, Java?, ?
 
 ### the new old:
   - Kinc, “low-level game library and hardware abstraction”, used as the base of Kha
@@ -124,13 +125,15 @@ probably could also be used like a “creative” framework to make just about a
   - Heaps.io, Haxe, easy to understand for such a powerful engine, **probably my personal choice to start at this level, along with oF**
     - HashLink, Heaps.io’s back-end?, optional SDL integration?
   - OpenFL, Haxe, uses Lime as it’s back-end, of these io frameworks this might provide the highest level api, flash-like api
+  - LibGDX, Java, Java’s answer to SFML?, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
+
 
 ### “creative” frameworks:
 often uses in new media art, installations, hardware devices, etc.
 - OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community, used by Zack Gage to make iOS games back in the day, including helping Vlambeer making Ridiculous Fishing
 - Cinder, C++, ?
-- Allegro, C++, ?
 - PolyCode, Ivan’s stuff, abandoned?
+- Allegro, C++, (not sure if this belongs here or with SDL)
 
 
 ### Haxe “back-ends”: 
@@ -143,11 +146,11 @@ this needs it’s own section because thi part of the Haxe world, unfortunately,
 
 ## graphics back-ends
 these provide abstractions to access various graphics apis (i have no clue what’s going on at the level)
-  - GLFW, C?, very low-level(?) OpenGL api, the standard for OpenGL renderer
-  - BGFX, C?, low level?, select a graphics api? (OpenGL, Vulkan, DirectX, etc.)
+  - GLFW, C?, OpenGL api, the standard for OpenGL renderer
+  - BGFX, C?, modular? (OpenGL, Vulkan, DirectX, etc.)
   - Veldrid, C#, graphics-agnostic renderer, *solely uses C#/.NET5, no dependencies*?
   - Diligent Engine, C++14
-  - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...”
+    - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...”
   - GLAD, this just generates bindings of various OpenGL or Vulkan for you, to several languages
 
 ## an example of a bunch of independent libs used to make a simple game engine
@@ -184,7 +187,7 @@ So, start with a media framework in your favorite language, then build-up as you
 # languages
 personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default (optional pointers?), game-oriented garbage collection choices, somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.)
 
-the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL and SFML are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
+the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL (and SFML) are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
 
 the C# world is supported by the big boys (Unity, Godot through bindings) and indies alike (MonoGame), and it’s quite easy to write “interop” code for C/C++, in case you do need to use a C++ library or just a few functions, making it rather ideal for indies, hobbyists, and game-designers; also, .NET is just a super powerful language with a fuck-ton of features...
 
@@ -194,7 +197,7 @@ I don’t know much about the Java world. LibGDX seems to be exceptional though,
 
 I also don’t have experience with Lua, but i at-least know it can embed into C (via “C api”). It’s also a tiny, extremely minimalistic language that performs extremely fast (through VM?), perhaps only Wren can compete, with Haxe just a little more behind. “It's widely considered to be one of the fastest dynamic language implementations.” says the LuaJIT.org site. It’s like the most general—no, *meta*— language that’s i know of. Like, _“tables”_ are the main data structure, and with _tables_ you can _do anything_, including making most of the language features found in more complex languages, such as classes and inheritance! This shit is crazy! (i wonder if this makes it difficult for auto-complete to work though...) It’s also dynamically typed, which probably makes debugging a pain?
 
-Newer things like Wren, Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have extremely high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Nim or Beef..). I trust these individuals over any open-source project.
+Newer things like Wren (like a modern Lua), Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have extremely high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Nim or Beef..). I trust these individuals over any open-source project.
 
 
 
