@@ -186,7 +186,7 @@ So, start with a media framework in your favorite language, then build-up as you
 
 
 # languages
-personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default (optional pointers?), game-oriented garbage collection choices, somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.)
+personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default but ability to use pointers ‘n references ‘n control memory, game-oriented garbage collection choices, somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.). See [Beef’s design foreward](https://www.beeflang.org/docs/foreward/)
 
 the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL (and SFML) are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
 
