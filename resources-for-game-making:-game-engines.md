@@ -56,13 +56,15 @@ many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?)
 ### experimental indie-made engines:
   - possible FlashPunk successors: Foster, blah, StrawberryBF, Rise
     - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
-    - Foster, super clean modern C#, up-to-date as of 2022, basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.): **a modern io framework**, similar to MonoGame but written much more simply and far for flexible / future-proof, no game features whatsoever making it even more bare than the already skeletal MonoGame
+    - **Foster**, super clean modern C#, up-to-date as of 2022, basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.): **a modern io framework**, similar to MonoGame but written much more simply and far for flexible / future-proof, no game features whatsoever making it even more bare than the already skeletal MonoGame
     - Rise, abandoned?, by the FlashPunk man himself, looks like a C#/SDL successor to FlashPunk, or a pre-cursor to Foster
     - blah, C++, up-to-date as of 2021?, maybe newer than Foster? or simultaneous? seems more experimental
     - StrawberryBF, **Beef programming language**, up-to-date as of 2021?, also seems quite experimental, made by Maddy, an absolutely disgusting name tho, ew :/
       - the old tool-set: https://celestegame.tumblr.com/tools
         - their sound tool, FMOD, became a tutorial!
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
+
+    - Beed2D, beef, 2d, 
     - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
       - https://dinghy.xyz/
       - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
@@ -127,6 +129,7 @@ probably could also be used like a “creative” framework to make just about a
     - HashLink, Heaps.io’s back-end?, optional SDL integration?
   - OpenFL, Haxe, uses Lime as it’s back-end, of these io frameworks this might provide the highest level api, flash-like api
   - LibGDX, Java, Java’s answer to SFML?, and just as old and solid too, this one is *much loved*, sorta has a cult fan community like OpenFrameworks
+ - Beef’s corelib folder, just a wrapper over SDL?
 
 
 ### “creative” frameworks:
