@@ -64,7 +64,8 @@ many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?)
         - their sound tool, FMOD, became a tutorial!
           - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
 
-    - Beed2D, beef, 2d, 
+    - Beef2D, beef, 2d, included in the main Beef language repo
+    - Pile, beef, more like Foster: modular renderer
     - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
       - https://dinghy.xyz/
       - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
