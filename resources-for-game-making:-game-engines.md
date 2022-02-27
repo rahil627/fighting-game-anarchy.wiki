@@ -15,8 +15,8 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
 # a list of video game engines
 
 ## the big boys
-### more 3D oriented, with 2D
-  - Unity, Mono, C#, custom UnityScript, 3d emphasis along with solid 2D (even with mobile devices—it has a bajillion optimizations), **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, although closed-source the C# code is available for “reference” on github (the C++ code is not); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox); yet, if you stay sane, you can make anything with it, likely without touching the asset store
+### 3D, with 2D
+  - Unity, Mono, C#, custom UnityScript, **3d emphasis along with solid 2D** (even with mobile devices—**it has a bajillion optimizations**), **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, although closed-source the C# code is available for “reference” on github (the C++ code is not); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox); yet, if you stay sane, you can make anything with it, likely without touching the asset store
    - **Godot**, **C/C++ core**, custom GDScript, custom? VisualScript** , janky community-maintained C#/Mono bindings, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, the C/C++ core makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C# through bindings**
     - Unreal, C++, seems like you need a very advanced team to use it?? lol, *reeks* of shit “AAA” (*what does even that mean??*) games and human-labor-abusing companies
 
