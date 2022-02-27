@@ -178,6 +178,7 @@ todo: Dome Engine also makes a good example of a minimal game engine
 ## game engine “front-end”
 this is the part you make!
 
+### top-down approach of learning: dive into the deep end
 though you make this part yourself by simply adding what you need, it can help to look at other simple open-source engines to get an idea. I’d suggest looking at the following engines, ordered from simplest to most complex:
   - FlashPunk/HaxePunk, 2d, simple flash-like api combined with a 2d engine: 2d scene graph, layers, entities, simple 2d collision, collision helper functions, math helper functions, camera, composition (minimal single-level inheritance, but no components)
   - Nez, 2d, a 2d framework on top of MonoGame, provides you with everything you need: ecs, collision, optional physics system, etc.
@@ -187,6 +188,17 @@ though you make this part yourself by simply adding what you need, it can help t
   - Unity, 2d/3d, entity-component, with a game editor, although not open-source (? does that mean you can see the core code??), it’s worth trying the most complete free-to-use engine
 
 So, start with a media framework in your favorite language, then build-up as you need from there.
+
+
+### bottom-up approach of learning; making from “scratch”
+okay, well, not scratch scratch, but *assembling a game engine* is actually less crazy than i had first thought. Now with so many good, simple, open-source libraries, you can just throw a bunch together in your own favorite language and make an engine. This way, you aren’t burdened by a massive framework you didn’t write. Everything in it exists because you yourself wrote it, and you yourself can always change it. Hopefully you wrote it out of a specific need for it. It’s specific (to your needs) as opposed to general.
+  - SDL
+    - although the main file is like 6000+ lines, it’s much simpler than it seems; just glance at the api docs, and you’ll be like, “oh yeah, right on right on..”
+  - Zach Barth’s “minimalist game framework” is barely more than a SDL wrapper for C#, which gives off a rather powerful feeling of *freedom*
+    - https://github.com/zachbarth/minimalist-game-framework
+  - Beef’s corelib module/folder, contains a wrapper for SDL, and the SDL functions are used directly in the sample “Space Game” provided, which makes for a really cool **“low-level” with a high-level language way of making**
+    - Beef’s Beef2D module/folder is the natural next step
+  - Noel Berry’s Foster is like SDL for C#, with the OpenGL renderer portion being optional / modular, and the goal being to maximize the use of C#/.NET as opposed to relying on SDL/C
 
 
 # languages
@@ -208,27 +220,28 @@ Newer things like Wren (like a modern Lua), Nim, or even game-specific Beef, Jai
 
 ## game-specific
 these are worth looking at for long-term game-makers, as it’s quite an investment in time. Game-specific languages probably have these features: a memory management system that’s good for game-making, ways to express game-specific things, and debugging features for game-specific problems.
-- **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game, the IDE itself might be written in Jai..
-- **beef**, built with it’s IDE to provide debug features
+- **jai**, Jonathan Blow’s baby, built alongside it’s IDE and even alongside his next game, the IDE itself might be written in Jai(?), closed-source (while in dev at least..)
+- **beef**, built with it’s IDE to provide debug features (at the cost of being less supportive of other pop IDEs?), the maker of it has habit of using horrible code conventions: mVariable for member variables and gVariable for global variables 🤮, open-source
 
 ## general:
-try to focus on scripting languages that embed to C: “embedded scripting languages”.
+try to focus on languages that can communicate to C
 
 ### newer small general languages:
-in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative, save rust’s memory management solution. Only only a few will catch on, become popular, have libraries, and live on.  
+in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative. Only only a few will catch on, become popular, have libraries, and live on... but that doesn’t mean they shouldn’t be used. Use whatever makes you happy! :) Anyway, it can be really cool making your own little world in your favorite language... As long as it works with C/C++, the worst case is you have to write some “interop” or otherwise “wrapper” code. 
 - **nim**, “statically-typed **python syntax with perl expressiveness**, aims for efficiency, then expressiveness, then elegance, has metaprogramming too, in that order;” *sounds nice to me!*
 - crystal, **for ruby lovers** that want to be able to **embed into C**
-- **wren**, “Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
+- **wren**, **“Think Smalltalk in a Lua-sized package with a dash of Erlang and wrapped up in a familiar, modern syntax.”**, looks like **a really cute alternative to Lua**, in case Lua is too meta-level / minimal for you and you feel safer hiding behind classes ‘n object-oriented paradigms; used ‘n heavily contributed by the maker of the Luxe engine and made by the guy who wrote the game programming patterns book / site
   - **dome engine**, a very cool simple game engine! :)
     - https://github.com/domeengine/dome
     - **domepunk**, the punks never die! :p
       - https://github.com/NinjasCL/domepunk#project-explanation
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
-### newer big / standardized general languages
-- rust, **C++ without the problems of memory management(??)** thanks to it’s “borrow-checker solution”; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not... but what the programmer mass trend-seekers love often doesn’t align with what game devs need, so, can’t be sure
+### newer pop or corporate-backed general languages
+- rust, **C++ without the problems of memory management(??)** thanks to it’s “borrow-checker solution”; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not... but what the programmer mass trend-seekers love often doesn’t align with what game devs need, so, can’t be sure..
 - Dart, Google’s version of Haxe?
-- ecmascript?
+  - i mean, Flutter is a top-notch cross-platform app solution, so why haven’t i seen any game engines..?
+- ECMAscript?
 - Kotlin, Google’s replacement for Java
 - Swift, Apple’s replacement for god-forsaken Objective-C
 
@@ -239,9 +252,9 @@ in general, most of these languages are just a combination of the maker’s favo
 
 
 # resources:
-people that make games
 wandering around github
-people in various game-related discord servers
+people that make games
+people in various game-making-related discord servers
 
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects)
   - a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, such as genre-specific tools which require no programming at all!
