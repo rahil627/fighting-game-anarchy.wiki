@@ -20,8 +20,9 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
    - **Godot**, **C/C++ core**, custom GDScript, custom? VisualScript , janky community-maintained C#/Mono bindings, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, the C/C++ core makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C# through bindings
     - Unreal, C++, seems like you need a very advanced team to use it?? lol, *reeks* of shit “AAA” (*what does even that mean??*) games and human-labor-abusing companies
 
-### 2D *only*
-_all of these **reek** of the nasty smell of degrading immoral mobile “game” companies, god-awful Facebook “games”, and gambling companies (in shady places like Russia and China); i think for that reason alone, i’ve tended to avoid thes_
+### 2D _only_
+_all of these **reek** of the nasty smell of degrading immoral mobile “game” companies, god-awful Facebook “games”, and gambling companies (in shady places like Russia and China); i think for that reason alone, i’ve tended to avoid these_
+
     - Defold, 2D/slight 3D, Lua, became open source rather recently (2020?), **great for mobile**, modular building results in a tiny executable, great tutorials, easy to get started, no-autocomplete in the provided IDE’s code editor??, **perhaps the best alternative to Godot** (but must really research adecide if the company is truly evil: are their games evil? is their work culture evil? ..and so on)
     - Cocos2D, C++, open-source, used to make shitty 2D mobile games for over a decade, now comes with a complete IDE (Cocos Creator), the Obj-c version was especially popular to make iOS games back in the day, **i personally used this once for a local-networked iOS game, and after that, i stopped using a computer for a decade,** how much of that was actually causal is a philosophical problem :D
     - Solar2D (aka CoronaSDK, lol), open-source, C/Lua, also used to make shitty 2D mobile games for over a decade, no editor?
