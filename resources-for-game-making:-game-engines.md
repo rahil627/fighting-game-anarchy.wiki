@@ -255,7 +255,9 @@ in general, most of these languages are just a combination of the maker’s favo
 
 # resources:
 wandering around github
+
 people that make games
+
 people in various game-making-related discord servers
 
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects)
