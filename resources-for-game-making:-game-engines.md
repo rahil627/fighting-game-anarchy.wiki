@@ -230,7 +230,7 @@ these are worth looking at for long-term game-makers, as it’s quite an investm
 ## general:
 try to focus on languages that can communicate to C
 
-https://github.com/learn-anything/programming-languages
+https://github.com/learn-anything/programming-languages#multi-paradigm
 
 ### newer small general languages:
 in general, most of these languages are just a combination of the maker’s favorite languages mixed together. None are really innovative. Only only a few will catch on, become popular, have libraries, and live on... but that doesn’t mean they shouldn’t be used. Use whatever makes you happy! :) Anyway, it can be really cool making your own little world in your favorite language... As long as it works with C/C++, the worst case is you have to write some “interop” or otherwise “wrapper” code. 
