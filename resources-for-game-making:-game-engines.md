@@ -55,23 +55,23 @@ many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?)
 
 ### experimental indie-made engines:
 #### made with love by FlashPunk OGs
-    - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
-    - **Foster**, super clean modern C#, up-to-date as of 2022, basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.): **a modern io framework**, similar to MonoGame but written much more simply and far for flexible / future-proof, no game features whatsoever making it even more bare than the already skeletal MonoGame
-    - Rise, abandoned?, by the FlashPunk man himself, looks like a C#/SDL successor to FlashPunk, or a pre-cursor to Foster
-    - blah, C++, up-to-date as of 2021?, maybe newer than Foster? or simultaneous? seems more experimental
-    - StrawberryBF, **Beef programming language**, up-to-date as of 2021?, also seems quite experimental, made by Maddy, an absolutely disgusting name tho, ew :/
-      - the old tool-set: https://celestegame.tumblr.com/tools
-        - their sound tool, FMOD, became a tutorial!
-          - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
-    - Luxe
+  - all of these are kinda experimental, but they are written so simply and so well, i personally feel i can jump into any. :)
+  - **Foster**, super clean modern C#, up-to-date as of 2022, basically just a giant interface for different backends (SDL, GLFW, Vulkan, etc.): **a modern io framework**, similar to MonoGame but written much more simply and far for flexible / future-proof, no game features whatsoever making it even more bare than the already skeletal MonoGame
+  - Rise, abandoned?, by the FlashPunk man himself, looks like a C#/SDL successor to FlashPunk, or a pre-cursor to Foster
+  - blah, C++, up-to-date as of 2021?, maybe newer than Foster? or simultaneous? seems more experimental
+  - StrawberryBF, **Beef programming language**, up-to-date as of 2021?, also seems quite experimental, made by Maddy, an absolutely disgusting name tho, ew :/
+    - the old tool-set: https://celestegame.tumblr.com/tools
+      - their sound tool, FMOD, became a tutorial!
+        - https://www.fmod.com/resources/documentation-studio?version=2.02&page=appendix-a-celeste.html
+  - Luxe
 
 #### everything else
-    - Beef2D, beef, 2d, included in the main Beef language repo
-    - Pile, beef, more like Foster: modular renderer
-    - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
-      - https://dinghy.xyz/
-      - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
-        - https://github.com/afterschoolstudio/Depot
+  - Beef2D, beef, 2d, included in the main Beef language repo
+  - Pile, beef, more like Foster: modular renderer
+  - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
+    - https://dinghy.xyz/
+    - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
+      - https://github.com/afterschoolstudio/Depot
 
 
 ### experimental technical stuff
