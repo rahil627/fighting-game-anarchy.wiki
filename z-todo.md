@@ -4,3 +4,7 @@ Then, once I get a laptop (this week?), i’ll spend the month game jamming out 
 
 
 ..this wiki repo could be used to generate a Jekyll site too
+
+this feature is amazing:
+https://stackoverflow.com/questions/41966638/jekyll-on-github-pages-include-markdown-in-another-markdown-file
+  - with this, can make writing much more modular, like code! :) including bits here ‘n there
