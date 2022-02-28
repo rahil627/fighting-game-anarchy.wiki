@@ -1,8 +1,3 @@
 a place to keep all of the notes regarding making the web-site
 
-making a navigation / wiki-like list of contents:  
-https://jekyllrb.com/tutorials/navigation/  
-https://stackoverflow.com/questions/25452429/excluding-page-from-jekyll-navigation-bar/25459859#25459859
-- - -
-
 https://stackoverflow.com/questions/41966638/jekyll-on-github-pages-include-markdown-in-another-markdown-file, whoa! heck yes.
