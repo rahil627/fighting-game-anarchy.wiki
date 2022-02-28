@@ -24,6 +24,7 @@ Nowadays, most of the communities moved from forums to chat channels (discord), 
 #### international forums
 these forums brought disparate grassroots communities together, usually collectivizing beneath a single game. They were also the OG place for heated discussions in the 90s and 2000s, making them possibly the best written source for [writings and discussions on theory](theory).
 - [smashboards](https://smashboards.com/forums/), *the* smash forums; avoid the main site: it has a more commercial appearance, stick to the forums content; still hasn’t changed from old forums software to discourse
+  - [themeleelibrary](http://www.meleelibrary.com/) contains a giant list of links ‘n short summary to great smashboards posts, *this is an incredible way to save old content for the next gen, wow*
 - [shoryuken](https://forums.shoryuken.com/), *the* forums for Street Fighter and possibly most traditional 2D fighting games; avoid the main site: it has become commercialized, full of click-bait articles, stick to the forums content; updated to discourse; try searching for ‘theory #fighting-games:fighting-game-discussion’
 - ...
 
