@@ -7,6 +7,7 @@ can either write from scratch or grab from other similar dictionaries on the web
 can just keep it one giant list for now (and just search using control+f). Later, maybe it can be moved to a database, along with the fight game list.
 
 # sources
+https://glossary.infil.net/
 
 # the dictionary
 * meta - a trend of ways to fight, usually of the contemporary competitive culture, heavily dependent on time and culture
