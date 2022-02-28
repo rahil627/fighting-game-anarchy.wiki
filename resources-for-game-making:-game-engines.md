@@ -16,7 +16,7 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
 
 ## the big boys
 ### 3D, with 2D
-  - Unity, Mono, C#, custom UnityScript, **3d emphasis along with solid 2D** (even with mobile devices—**it has a bajillion optimizations**), **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, although closed-source the C# code is available for “reference” on github (the C++ code is not); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox); yet, if you stay sane, you can make anything with it, likely without touching the asset store
+  - Unity(3D), Mono, C#, custom UnityScript, **3d emphasis along with solid 2D** (even with mobile devices—**it has a bajillion optimizations**), **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, although closed-source the C# code is available for “reference” on github (the C++ code is not); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox); yet, if you stay sane, you can make anything with it, likely without touching the asset store
    - **Godot**, **C/C++ core**, custom GDScript, custom? VisualScript , janky community-maintained C#/Mono bindings, **2d emphasis _along with great 3d_**, open-source, small 20mb standalone size, the C/C++ core makes it a really really cool way to get handle of C++, using it as leaping stone to more DIY-style modular engines, yet also retaining all of the programming power of C# through bindings
     - Unreal, C++, seems like you need a very advanced team to use it?? lol, *reeks* of shit “AAA” (*what does even that mean??*) games and human-labor-abusing companies
 
@@ -77,19 +77,26 @@ many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?)
 ### experimental technical stuff
 these just seem too technical for me, toward the modern C++ independency header-only trend. Have to be careful of these, as it gets easier to make game engines, programmer-personality people just seem to make them naturally, without much reason, and often lack any sort of vision or long-term mentality, often becoming abandoned school projects. It’s better to stick with indie game devs whom have a serious life-long passion motivating their works, or at-least some games they plan to keep forever.
   - EntTT, C++, just an entity system??, used in Minecraft and the Diablo II remake
-  - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too! 👹)
   - nCine, Lua, more along the level of i/o engines like SFML *i think*
   - nimGL, Nim, graphics layer?
   - ?, Crystal, *i think there was one in written in Crystal...*
   - Halley, C++, inspired Foster
-  - Kha, Haxe, self-claimed to be low-level, this one is kinda esoteric, a very quirky man is behind it, lol, used in Armory (a game engine made to be used with Blender)
+  - Kha, Haxe, self-claimed to be low-level, this one is kinda esoteric, a very quirky man is behind it, lol, used in Armory
+
+
+### 3D
+i have no clue about these
+  - Urho3d, C++, inspired by Ogre3d (and sounds like an ogre’s name too! 👹)
+  - Panda3d, ?
+  - Armory(3d?), a game engine inside the industrial animation software Blender??, sounds very specific... like for making Ghibli level games?
+
 
 
 ## non-programming interfaces:
   - Construct, **no programming**, back in 2013 **this thing worked like a dream, even on console!**, I have no clue how it is now...
   - GameMaker, **with and without programing**—this allowed people who don’t know programming to learn in a very intuitive way and most importantly by following intrinsic passion, custom scripting language, examples: Rivals of Aether (Dan had to wait for the big GM2 update before releasing it on the Switch, and even then, it took 3 years to port), Hyper Light Drifter
   - GDevelop, a newer one worth looking at
-  - Stencyl, not sure if this one’s still alive... made in Haxe!
+  - Stencyl, not sure if this one’s still alive... **made in Haxe!, and maybe can even use Haxe to actually write code!?!?** that alone makes it a top pick imo! <3
 
 
 ## specialized:
@@ -265,11 +272,17 @@ people that make games
 
 people in various game-making-related discord servers
 
+games from scratch (youtube series and web-site)
+
 [itch.io game engines used list sorted by popularity](https://itch.io/game-development/engines/most-projects)
   - a _current_ list of game engines used by itch.io game jammers sorted by most used / popular. This is also a very good place to see source code of various simple games, before they become too large or too abstracted (often unnecessary refactoring of code); this is probably **the quickest way to _understand_ how a game is made**. But _beware_, game jammers aren’t the best programmers, and so they’re going to focus on tools specifically made for jamming, such as genre-specific tools which require no programming at all!
 
 https://thomasgervraud.com/best-2d-game-engine/
   - a good starting point on making a list
+
+https://www.slant.co/topics/341/~best-2d-game-engines
+https://www.slant.co/topics/1495/~best-3d-game-engines
+  - pretty generic no life site, but it’s a list! and the pros and cons work!
 
 https://notes.underscorediscovery.com/
   - the blog of the maker of Luxe engine
