@@ -9,3 +9,6 @@ maybe just go over the obvious problems: frame-by-frame collision areas, if 2d t
 a simple guide on making fighting games
 
 ## tools
+
+### game engines
+moved to https://github.com/rahil627/fighting-game-anarchy/wiki/resources-for-game-making:-game-engines
