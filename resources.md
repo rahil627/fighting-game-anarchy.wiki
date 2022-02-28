@@ -32,6 +32,7 @@ these forums brought disparate grassroots communities together, usually collecti
 these are can be grassrooted, a mix of grassroots and uprooted (often suburban or remote, even international individuals), or absolutely uprooted. No matter their roots, most still attempt to be communities.
 
 ##### lists of discord servers
+  - [blippi](https://blippi.gg/discord)
   - [smashcords](https://smashcords.com/) by Lewdcario, attempts to gather public discord servers, especially grassroots / regional ones
   - [**FGC discord compendium**](https://docs.google.com/spreadsheets/u/0/d/1ac2nRBy0tTPz6k6heook5w8R7dDngutW8OkK5alhI7k/htmlview), a massive community made and maintained list of tfg discord servers, grassroots / regional servers from all over the world are listed and categorized
   - [disboard](https://disboard.org/servers/tag/fighting-games), [todo: my discord discovery doesn’t work on iOS], you have to try various tags (melee, ssbm, smash; fgc, fighting-games; etc.) because the search function sucks and servers are limited to using 5 tags
@@ -73,4 +74,10 @@ local
 national / international / major
 
 ## other awesome stuff
-https://cookbook.gg/
+
+generally, info-making is a mess, scattered among individual sites, dis-organized ‘n chaotic, but this is natural
+
+### examples
+  - https://cookbook.gg/
+  - https://discord.gg/KUJ6XZU
+  - http://melee.guru/characters/marth.html
