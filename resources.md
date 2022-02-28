@@ -71,3 +71,6 @@ https://en.m.wikipedia.org/wiki/Fighting_game_community
 ## tourneys?
 local  
 national / international / major
+
+## other awesome stuff
+https://cookbook.gg/
