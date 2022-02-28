@@ -78,8 +78,8 @@ national / international / major
 generally, info-making is a mess, scattered among individual sites, dis-organized ‘n chaotic, but this is natural
 
 ### examples
-  - https://blippi.gg/discord
-    - incredible one-stop resource for the melee mod ‘n community
+  - https://blippi.gg/
+    - incredible one-stop resource for the melee modding community, and just for the general community
   - https://cookbook.gg/
   - https://discord.gg/KUJ6XZU
   - http://melee.guru/characters/marth.html
