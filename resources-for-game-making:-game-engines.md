@@ -226,7 +226,7 @@ okay, well, not scratch scratch, but *assembling a game engine* is actually less
 
 
 # languages
-personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default but ability to use pointers ‘n references ‘n other stuff to control memory, game-oriented garbage collection *choices* ([a list of scripting languages and GC implementation](https://github.com/dbohdan/embedded-scripting-languages)), somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.), don’t be too slow! (see [a list of game scripting languages with their benchmark scores](https://github.com/r-lyeh-archived/scriptorium). See [Beef’s design foreward](https://www.beeflang.org/docs/foreward/).
+personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default but ability to use pointers ‘n references ‘n other stuff to control memory (“un-managed code”), game-oriented garbage collection *choices* ([a list of scripting languages and GC implementation](https://github.com/dbohdan/embedded-scripting-languages)), somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.), don’t be too slow! (see [a list of game scripting languages with their benchmark scores](https://github.com/r-lyeh-archived/scriptorium). See [Beef’s design foreward](https://www.beeflang.org/docs/foreward/).
 
 the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL (and SFML) are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
 
@@ -234,9 +234,9 @@ the C# world is supported by the big boys (Unity, Godot through bindings) and in
 
 the Haxe world is a really cool alt to Microsoft’s massive C#, involving a rad little community of loner hobbyist hackers ‘n makers. With a community, and unlike C#, you can feel like you make a differences, as many of the things made in this world are made by people like yourself: an artist. Like C#, it’s very easy to write bindings for C/C++ or even just rewrite libraries completely, yet, it’s libraries (via package manager haxelibs) are rather lacking, so you might just have to DIY. Thankfully, it’s a very game-oriented world, thanks to the mass migration of people from the Flash world to OpenFl, the open-source cross-platform version of Flash, which is written in Haxe. Though a small community, there’s certainly nothing wrong with the code. It works. It works quite well too. The language itself is maintained fantastically by the Haxe foundation; OpenFl is maintained by another group; And Heaps is maintained by the maker of Haxe, who himself runs a game company, using his own engine, Heaps, with Haxe. The language magically transpiles into anything, has its own super optimized VM, and so on, much before Google’s Dart, and somehow far more performant than both Dart and C#. Whereas C# becomes a massive monster supporting everything, along the same path as Unity, Haxe is generally *minimal, modular, dependency-free, written squeaky clean*. Everything is written this way because we are humans, and we can only handle so much, therefore, the code must be simple enough for a hobbyist to understand. Having said that, the Haxe world is great for game programmers, but can be intimidating for people that rely on big game engines complete with an editor and all tools and libs that come together—with the exception of HaxeFlixel.
 
-I don’t know much about the Java world. LibGDX seems to be exceptional though, loved by many. Where SDL may be daunting, LibGDX may be a more creative alternative. Similar to Haxe it uses a VM, JVM, to transform the high-level code into hardware-level byte-code, making it cross-platform.
+I don’t know much about the Java world. LibGDX seems to be exceptional though, loved by many. Where SDL may be *meh*, LibGDX may be a more creative alternative. Similar to Haxe it uses a VM, JVM, to transform the high-level code into hardware-level byte-code, thus making it cross-platform.
 
-I also don’t have experience with Lua, but i at-least know it can embed into C (via “C api”). It’s also a tiny, extremely minimalistic language that performs extremely fast (through VM?), perhaps only Wren can compete, with Haxe just a little more behind. “It's widely considered to be one of the fastest dynamic language implementations.” says the LuaJIT.org site. It’s like the most general—no, *meta*— language that’s i know of. Like, _“tables”_ are the main data structure, and with _tables_ you can _do anything_, including making most of the language features found in more complex languages, such as classes and inheritance! This shit is crazy! (i wonder if this makes it difficult for auto-complete to work though...) It’s also dynamically typed, which probably makes debugging a pain?
+I also don’t have experience with Lua, but i at-least know it can embed into C (via “C api”). It’s also a tiny, extremely minimalistic language that performs extremely fast (through VM?), perhaps only Wren can compete, with Haxe perhaps not too far behind though. “It's widely considered to be one of the fastest dynamic language implementations.” says the LuaJIT.org site. It’s like the most general—no, *meta*— language that’s i know of. Like, _“tables”_ are the main data structure, and with _tables_ you can _do anything_, including making most of the language features found in more complex languages, such as classes and inheritance! This shit is crazy! (i wonder if this makes it difficult for auto-complete to work though...) It’s also dynamically typed, which probably makes debugging a pain?
 
 Newer things like Wren (like a modern Lua), Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have extremely high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Nim or Beef... yet?). I trust these individuals over any open-source project.
 
@@ -265,12 +265,11 @@ in general, most of these languages are just a combination of the maker’s favo
 - odin, another cute scripting language for C, plus it parses emoticons!! 😮
 
 ### newer pop or corporate-backed general languages
-- rust, **C++ without the problems of memory management(??)** thanks to it’s “borrow-checker solution”; **memory-safe, performant, and concurrent** (for threading?); i have no clue if this is good for games or not... but what the programmer mass trend-seekers love often doesn’t align with what game devs need, so, can’t be sure..
-- Dart, Google’s version of Haxe?
-  - i mean, Flutter is a top-notch cross-platform app solution, so why haven’t i seen any game engines..?
+- rust, **C++ without the problems of memory management(??)** thanks to it’s “borrow-checker solution”; **memory-safe, performant, and concurrent** (for threading?); i personally have no clue if this is good for games or not... but what the programmer mass trend-seekers love often doesn’t align with what game devs *need* (examples: JavaScript and Python), so, can’t be sure..
+- Dart, Google’s version of Haxe?, used in Flutter, one of the top cross-platform app frameworks
 - ECMAscript?
-- Kotlin, Google’s replacement for Java
-- Swift, Apple’s replacement for god-forsaken Objective-C
+- Kotlin, Google’s contemporary replacement for Java, **used in Android devices**
+- Swift, Apple’s contemporary replacement for god-forsaken Objective-C, **used in iOS devices** (this is a massive improvement/upgrade, and of of the few places language actually matters to me)
 
 
 
@@ -292,6 +291,9 @@ games from scratch (youtube series and web-site)
 
 https://thomasgervraud.com/best-2d-game-engine/
   - a good starting point on making a list
+
+https://gist.github.com/raysan5/909dc6cf33ed40223eb0dfe625c0de74
+  - a pretty incredible list of custom engines started by the maker of RayLib
 
 https://www.slant.co/topics/341/~best-2d-game-engines
 https://www.slant.co/topics/1495/~best-3d-game-engines
