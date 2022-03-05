@@ -292,6 +292,9 @@ https://www.slant.co/topics/1495/~best-3d-game-engines
 https://notes.underscorediscovery.com/
   - the blog of the maker of Luxe engine
 
+https://srodrigo.me/choosing-my-game-development-tech/
+  - choosing between Unity, Godot, MonoGame
+
 https://blog.kylekukshtel.com/csharp-game-engine-dotnet-5-kinc-monogame-xna-dinghy/
   - talks about making an engine on top of Kinc, slightly different from Foster
   - https://dinghy.xyz/posts/experts-and-beginners/
@@ -320,4 +323,3 @@ http://forum.giderosmobile.com/discussion/7977/what-are-the-core-benefits-you-fe
 
 https://gamedev.net/forums/topic/673603-unity-or-monogame/
   - the second post is a really good summary of what MonoGame is
-
