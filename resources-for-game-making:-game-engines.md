@@ -3,9 +3,9 @@
 
 2. try the Godot tutorial and make a shmup yet again to quickly get familiar with the editor-style workflow and api, but this time, after that’s complete, make it one more time, in 3D! :O Even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two, or at least a weekend game jam! Then
 
-3. the choice between a simple code-only 2D game engine, a complete game-making graphical interface, or a bare-bones build-as-you-go base will become more clear, depending on the project needs.
+3. the choice between a simple code-only near-complete 2D game engine, a complete game-making graphical interface, or a more bare-bones framework will become more clear, depending on the project needs.
 
-I’d suggest sticking to the modern language route, particularly C# (or Haxe for the alt community vibe). If you’re really feelin’ it, go with the more experimental engine/language combo such as: Wren/Luxe (preview/open beta), Jai (when Jon releases his engine), or Beef. You could actually be a part of something cool, rather than being just another slave for the-U-word. For a long time C# has been dominated by MonoGame/FNA/XNA and the-U-word, but surely by now, there are some simple yet wonderful little non-XNA engines out there...??
+I’d suggest sticking to the modern language route, particularly C# (or Haxe for the alt community vibe).
 
 
 ### a quick note about the engines i listed:
