@@ -1,11 +1,11 @@
 # how to start 
 1. **the quickest way to make a game is: well.. to make one! Making a top-down 2D game such as a shoot ‘em up (shmup) is the best way that I know how to learn.** Every game engine should have a top-down 2D tutorial to get you started. Use that as the base, then go from there, adding cool projectiles, player movement, etc. I suggest starting with one of the much-loved simpler 2D-centric game engines (see *much loved first game engines*). After that
 
-2. try the Godot tutorial and make a shmup yet again to quickly get familiar with the editor-style workflow and api, but this time, after that’s complete, make it one more time, in 3D! :O Even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two, or at least a weekend game jam! Then
+2. try the Unity or Godot tutorial and make a shmup yet again to quickly get familiar with the editor-style workflow and api, but this time, after that’s complete, make it one more time, in 3D! :O Even if you don’t like it, it’s worth trying the editor-entity-component style for a week or two, or at least a weekend game jam! Then
 
 3. the choice between a simple code-only near-complete 2D game engine, a complete game-making graphical interface, or a more bare-bones framework will become more clear, depending on the project needs.
 
-I’d suggest sticking to the modern language route, particularly C# (or Haxe for the alt community vibe).
+I’d suggest sticking to the modern language route, particularly C#, or Haxe for the smaller community vibe. Note: the communities behind Unity and MonoGame are *huge*, tons of activity on the forums and discord servers.
 
 
 ### a quick note about the engines i listed:
@@ -22,7 +22,7 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
 
 ## programming-only first game engines people have fond memories of <3 <3:
 these make good first engines for programmers, as the engine size is tolerable, readable, and simple, providing helper classes ‘n functions, yet abstracting the low-level stuff away from youthful eyes
-  - **Raylib**, 2D/3D, single-header-style C, GLFW, **this is probably the best step into making games with C/C++, and possibly games in general**, it already has language bindings for 50+ languages(!!!)—although, i’m not so sure about bindings for external libraries such as it’s gui—, after making a few things with that then you should be able to just use any C/C++ library and make stuff!... and that’s really special! It seems more similar to “creative frameworks” wherein all of the functions are provided in one giant main class, so that all you have to do is call DrawCircle, DrawButton, LoadTexture, and you’re good to go! I’m not sure if it actually provides game-specific libs such as scene handling, 2d scene tree, etc... but it does have several libs ‘n tools, such as one for an **immediate gui**—this makes it even compelling for making normal apps with! :o
+  - **Raylib**, 2D/3D, single-header-style C, GLFW, **this is probably the best step into making games with C/C++, and possibly games in general**, it already has language bindings for 50+ languages(!!!)—although, i’m not so sure about bindings for external libraries such as it’s gui—, after making a few things with that then you should be able to just use any C/C++ library and make stuff!... and that’s really special! It seems more similar to “creative frameworks” such as OpenFrameworks wherein all of the functions are provided in one giant main class, so that all you have to do is call DrawCircle, DrawButton, LoadTexture, and you’re good to go! I’m not sure if it actually provides game-specific libs such as scene handling, 2d scene tree, etc... but it does have several libs ‘n tools, such as one for an **immediate gui**—this makes it even compelling for making simple tool apps with! :o
   - **HaxePunk**, 2D, Haxe, OpenFL & Lime “back-end” libs, *abandoned*, FlashPunk was **my first and favorite engine** but it never seemed to stay alive, though, it seems to have transcended with the users, as people made their own engines resembling FlashPunk. i think many of the original Punks initially ran to XNA/MonoGame. although abandoned, it’s probably just fine, just some years of OpenFL updates, mobile targets however might require a bit of work... *note: inactive since at least 2018, but it’s back-end OpenFL is still alive ‘n well, so, i believe it’d be easy to update*
   - Nez, 2D, C#, MonoGame back-end, this is a *complete* 2D game engine built on top of MonoGame providing everything you need (scene handling, entity, collisions?, etc.), maybe comparable to HaxePunk(?), and also **a way to jump into MonoGame and make stuff without actually having to build your own engine** as MonoGame is a *very very bare* framework, then after having enough experience working within MonoGame you can probably make your own engine, or just customize this one to your liking
   - **Love(2D)**, Lua, a small engine that many people seem to... *love*. Sounds like **a great start to Lua** too!
@@ -80,11 +80,11 @@ many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?)
 
 
 ### experimental technical stuff
-these just seem too technical for me, toward the modern C++ independency header-only trend. Have to be careful of these, as it gets easier to make game engines, programmer-personality people just seem to make them naturally, without much reason, and often lack any sort of vision or long-term mentality, often becoming abandoned school projects. It’s better to stick with indie game devs whom have a serious life-long passion motivating their works, or at-least some games they plan to keep forever.
+these just seem too technical for me, toward the modern C++ modular header-only trend. Have to be careful of these, as it gets easier to make game engines, programmer-personality people just seem to make them naturally, without much reason, and often lack any sort of vision or long-term mentality, often becoming abandoned school projects. It’s better to stick with indie game devs whom have a serious life-long passion motivating their works, or at-least some games they plan to keep forever.
   - EntTT, C++, just an entity system??, used in Minecraft and the Diablo II remake
   - nCine, Lua, more along the level of i/o engines like SFML *i think*
   - nimGL, Nim, graphics layer?
-  - ?, Crystal, *i think there was one in written in Crystal...*
+  - ?, Crystal, *i think there was one in written in Crystal..??*
   - Halley, C++, inspired Foster
   - Kha, Haxe, self-claimed to be low-level, this one is kinda esoteric, a very quirky man is behind it, lol, used in Armory
 
@@ -152,6 +152,8 @@ probably could also be used like a “creative” framework to make just about a
 
 ### “creative” frameworks:
 often used in new media art, installations, hardware devices, etc.
+- NME and OpenFl, Haxe, see below
+- LibGDX, (todo: where did i put this..?)
 - OpenFrameworks, C++, SFML, made for new media artists, far more diverse community, also has a New York base and community, used by Zack Gage to make iOS games back in the day, including helping Vlambeer making Ridiculous Fishing
 - Cinder, C++, ?
 - PolyCode, Ivan’s stuff, abandoned?
@@ -159,11 +161,13 @@ often used in new media art, installations, hardware devices, etc.
 
 
 ### Haxe “back-ends”: 
-this needs it’s own section because thi part of the Haxe world, unfortunately, is hella confusing and probably the main cause of deflecting people away from Haxe
-  - Lime, **the back-end for OpenFL**, uses SDL for native targets?, low-level, no renderer / only various renderer contexts are provided, a core component of OpenFL
-  - NME, like the SDL of Haxe, high-level flash-like api, unlike Lime this library doesn’t separate the graphics side from the i/o side(?), i actually don’t know... i’ve always confused this one with Lime
-  - Kha, high and low level apis, good performance but for some reason criminally unpopular, served as **the base Armory game engine**
-  - snow, was the back-end for the original _luxe_ engine, probably a simple & clean layer over SDL
+this needs it’s own section because this part of the Haxe world, unfortunately, is hella confusing and probably the main cause of deflecting people away from Haxe ;(
+  - **NME**, GLFW, renderer-abstracted (now including Metal support), high-level flash-like api (graphics drawing, display list?), a very cool alternative to C++/Java "creative frameworks", **using this as a base one can make nearly anything and yet still have the comfort of high-level and power of Haxe**
+    - the person who wrote this, Hugh Sanders, wrote hxcpp, which compiles Haxe into C++, thus enabling Haxe to compile to iOS and most embedded targets
+  - OpenFl, (todo: fetch text), originally forked from NME (v4?), went on to become an open-source port of the Flash api (like MonoGame or FNA does for XNA); and thanks to Haxe's compiler options, making it a better and much faster solution than even Adobe's AIR
+    - Lime, **the back-end for OpenFL**, uses SDL for native targets?, not renderer independent(??), maybe just the graphics component of OpenFL? (no input? not windowing?)
+  - snow, *abandoned*, was the back-end for the original _luxe_ engine, probably a simple & clean layer over SDL as the maker of luxe is very *neat*
+  - Kha, high and low level apis, good performance but for some reason criminally unpopular, i personally am guessing it's because it's too "low-level" for most people, either that or the api is messy, serves as **the base Armory game engine**
 
 
 ## graphics back-ends
@@ -175,6 +179,15 @@ these provide abstractions to access various graphics apis (i have no clue what�
   - Diligent Engine, C++14
     - * “Diligent Engine Direct3D12, Vulkan and Metal, while supporting older platforms via Direct3D11, OpenGL and OpenGLES...uses HLSL as universal shading language on all platforms and rendering back-ends. Platform-specific shader representations (GLSL, DX bytecode or SPIRV) can be used with corresponding back-ends...”
   - GLAD, this just generates bindings of various OpenGL or Vulkan for you, to several languages
+
+### renderers
+i think each renderer has it's own api...
+
+OpenGL - cross-platform, standard
+  - OpenGL ES, es stands for embedded systems, used in mobile devices
+Vulkan - the new standard?
+DirectX - windows only
+Metal - Mac only (or also iOS?)
 
 ## an example of a bunch of independent libs used to make a simple game engine
 from TidyEngine, a tiny engine made by college kid
@@ -209,7 +222,7 @@ So, start with a media framework in your favorite language, then build-up as you
 
 
 ### bottom-up approach of learning; making from “scratch”
-okay, well, not scratch scratch, but *assembling a game engine* is actually less crazy than i had first thought. Now with so many good, simple, open-source libraries, you can just throw a bunch together in your own favorite language and make an engine. This way, you aren’t burdened by a massive framework you didn’t write. Everything in it exists because you yourself wrote it, and you yourself can always change it. Hopefully you wrote it out of a specific need for it. It’s specific (to your needs) as opposed to general. **Despite it being a possibility, i personally hope to never take this route..**
+okay, well, not scratch scratch, but *assembling a game engine* is actually less crazy than i had first thought. Now with so many good, simple, open-source libraries, you can just throw a bunch together in your own favorite language and make an engine. This way, you aren’t burdened by a massive framework you didn’t write. Everything in it exists because you yourself wrote it, and you yourself can always change it. Hopefully you wrote it out of a specific need for it. It’s specific (to your needs) as opposed to general. **Despite it being a possibility, i personally hope to never take this route..** Even if i did for some reason want to go down this low (level), i'd personally just use NME as a base, and go from there.
 
 #### modular renderer
     - **Pile**, inspired by Noel Berry’s Foster and Microsoft’s XNA framework, uses SDL for “system” stuff (i/o, window, etc.), contains a packager ‘n resource/asset loading and batching ‘n buffers like XNA, and built in a way to support multiple renderers like Foster (although, at the moment, only supports OpenGL)
@@ -221,11 +234,11 @@ okay, well, not scratch scratch, but *assembling a game engine* is actually less
     - although the main file is like 6000+ lines, it’s much simpler than it seems; just glance at the api docs, and you’ll be like, “oh yeah, right on right on..”
   - Zach Barth’s “minimalist game framework” is barely more than a SDL wrapper for C#, which gives off a rather powerful feeling of *freedom*
     - https://github.com/zachbarth/minimalist-game-framework
-  - Beef’s corelib module/folder, contains a wrapper for SDL, and the SDL functions are used directly in the sample “Space Game” provided, which makes for a really cool **“low-level” api through high-level language way of making**
+  - Beef’s corelib module/folder, contains a wrapper for SDL, and the SDL functions are used directly in the sample “Space Game” provided, which makes for an interesting **“low-level” api through high-level language way of making**
     - Beef’s Beef2D module/folder is the natural next step
 
 
-# languages
+# languages (todo: move to 'programming languages.txt'
 personally, languages don’t bother me *too* much. As long as it can at least do ActionScript3 did, I’m alright. Just not... objective-c. 😨 Otherwise, some features or traits i much prefer: static typing, object-oriented functionalities, general-purpose (so that you can use it to make anything, beyond games!), references by default but ability to use pointers ‘n references ‘n other stuff to control memory (“un-managed code”), game-oriented garbage collection *choices* ([a list of scripting languages and GC implementation](https://github.com/dbohdan/embedded-scripting-languages)), somehow can interact with C/C++ (“interop”, embed, “transpile”, etc.), don’t be too slow! (see [a list of game scripting languages with their benchmark scores](https://github.com/r-lyeh-archived/scriptorium). See [Beef’s design foreward](https://www.beeflang.org/docs/foreward/).
 
 the C/C++ world is a stable one, as **the most crucial low-level cross-platform libraries SDL (and SFML) are written in C or C++**, but, the engines made in purely C/C++ are often more geared toward code-only non-editor skilled game programmers that want to assemble or build their own engine
@@ -238,7 +251,7 @@ I don’t know much about the Java world. LibGDX seems to be exceptional though,
 
 I also don’t have experience with Lua, but i at-least know it can embed into C (via “C api”). It’s also a tiny, extremely minimalistic language that performs extremely fast (through VM?), perhaps only Wren can compete, with Haxe perhaps not too far behind though. “It's widely considered to be one of the fastest dynamic language implementations.” says the LuaJIT.org site. It’s like the most general—no, *meta*— language that’s i know of. Like, _“tables”_ are the main data structure, and with _tables_ you can _do anything_, including making most of the language features found in more complex languages, such as classes and inheritance! This shit is crazy! (i wonder if this makes it difficult for auto-complete to work though...) It’s also dynamically typed, which probably makes debugging a pain?
 
-Newer things like Wren (like a modern Lua), Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have extremely high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Nim or Beef... yet?). I trust these individuals over any open-source project.
+Newer things like Wren (like a modern Lua), Crystal, Nim, or even game-specific Beef, Jai, are all in their infancy. But, given how modular common libraries have become, there’s no reason to be scared, as long as they are using SDL or something similar at it’s core, then it’s just as stable as any other engine! You just have to trust their makers. For example, I have high faith in in Ruby0x1 and Bob for their development of Wren, and Jon Blow for his development of Jai (i don’t know who made Beef...). I trust these individuals over most open-source project.
 
 
 
