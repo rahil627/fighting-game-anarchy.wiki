@@ -370,7 +370,7 @@ Note: MonoGame aims to be 100% compatible to XNA. Every tutorial, resource and b
 x
 
 
-
+## concerned ape 1
 https://www.reddit.com/r/StardewValley/comments/4b8s7v/im_concernedape_developer_of_stardew_valley_ask/?sort=qa
 
 I'd probably look into something like monogame next time. Maybe even GameMaker depending on what the game is.
@@ -417,3 +417,19 @@ x
 
 You have to be prepared to put your own enjoyment and entertainment on the back burner. You'll have to become a work maniac. My advice, if you are very serious about becoming a game developer... work a job just as much as you need to to survive. Be frugal. Spend the rest of your time either sleeping or working on your game dev career. Only allow entertainment and relaxation as is necessary to stay sane and productive. You need to be very disciplined. It helps if your friends/family have confidence in you and believe that you're going to be a success and support your efforts for that reason...
 x
+
+
+## concerned ape 2
+https://vgkami.com/interview-a-peek-into-concernedapes-haunted-chocolatier/
+EB: Both Stardew Valley and Haunted Chocolatier are written in C#. But for Stardew Valley, I used the XNA Framework, which is basically a set of tools to help make games (not an engine). For Haunted Chocolatier, I switched from XNA to Monogame. The reason is that Monogame is cross-platform, open-source, and has active developers and community. XNA is very old at this point and has been abandoned for a long time.
+
+#### others:
+EB: My favorite part of game development is after all the core elements are finished, and I get to just add fun things on top of it. The little surprises for players to discover. But that’s kind of the “spice” you sprinkle on at the very end. I’m not really there yet, still working on the core elements. But I’m looking forward to it and thinking of ideas all the time.
+x
+
+EB: No, not really. Haunted Chocolatier started with me just messing around coding up an extremely simple “game” that was just one room and you could run around and swing a sword and fight some monsters. I just did that for fun, for some reason, I’m not sure. It all kind of evolved from there and I had these different ideas that came to me.
+x
+
+EB: I don’t know, and I’d rather not worry about it. I just want to make a game that I’m happy with.
+x
+
