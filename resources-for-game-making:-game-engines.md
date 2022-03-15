@@ -357,3 +357,15 @@ https://gamedev.net/forums/topic/673603-unity-or-monogame/
 
 https://community.monogame.net/t/future-of-monogame/12660
   - from a MonoGame developer: "The idea of the 4.0 and 5.0 releases for MonoGame is that 4.0 release will be the last XNA compatible release, and with 5.0 release we will break a lot of APIs, as well as the namespace change (basically making MonoGame a spiritual XNA 5)."
+
+https://steamcommunity.com/app/413150/discussions/0/365163686043643821/
+2. When XNA died there haven't been any stable and definitive alternatives. MonoGame and some other variations have just been born and were quite untested and not ready for production yet. If you browse around gamedev forums (for example https://www.reddit.com/r/gamedev ) and search for MonoGame you will also notice that MonoGame to a certain degress still has a bad reputation and there is a lot of discussion regarding its implementation and dev team. It used to be buggy and slow as hell for a long time (which caused frameworks like FNA and Ultraviolet to spawn... search for them on github if you want to have look).
+
+Another thing that XNA still offers that MonoGame etc. were not offering for a long time: it tightly integrates in Visual Studio 2010 and makes developing games very easy. Need sound effects, some textures or shaders? Simply put them into your content project and leave the rest to XNA. XNA makes sure everything runs and you can concentrate on coding. MonoGame only recently got their own content pipeline into a stable state.
+
+Long story short: MonoGame is a very good option for games now, but back in 2013 it was not in a usable state.
+
+
+Note: MonoGame aims to be 100% compatible to XNA. Every tutorial, resource and book about XNA is still valid and works fine with MonoGame. The only difference is how to set up your project and the content pipeline.
+--
+
