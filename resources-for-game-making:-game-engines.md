@@ -369,3 +369,51 @@ Long story short: MonoGame is a very good option for games now, but back in 2013
 Note: MonoGame aims to be 100% compatible to XNA. Every tutorial, resource and book about XNA is still valid and works fine with MonoGame. The only difference is how to set up your project and the content pipeline.
 --
 
+
+
+https://www.reddit.com/r/StardewValley/comments/4b8s7v/im_concernedape_developer_of_stardew_valley_ask/?sort=qa
+
+I'd probably look into something like monogame next time. Maybe even GameMaker depending on what the game is.
+
+Next time around I'm not going to try to "re-invent the wheel" like I did with Stardew, where I wrote almsot everything on my own from scratch. Yeah, it's cool for bragging rights, but is it worth months and months of extra time wasted and aggravation? No.
+
+I'm going to constrain myself even more. Like... with Stardew I didn't stick to a color palette or anything. It was all very sloppy. For my next game I'm going to be a lot more deliberate with how I do things and stick within certain boundaries that I set for myself.
+--
+
+
+It's all made using a piece of software called Propellerhead Reason. All the banjo and flute sounds are contained in the stock soundbanks. I think they actually record those instruments at all the different pitches, so you're actually hearing a real pan flute, not a synthesizer. Though there are some synths in the soundtrack as well.
+
+Basically, this software gives you a bunch of instruments and effects, and you make songs by laying down one note at a time.
+
+And thanks : )
+--
+
+I regret a lot of stuff about the development, but that's part of the learning process. One of the big ones is going with XNA (totally outdated now). I'm going to try and apply everything I learned to my next game!
+...
+Start small, work on something you are passionate about, convince yourself that you are unstoppable, never stop learning and improving, and never ever give up!
+--
+
+I always try to think about "How can I take this to the next level"... usually I hold back because that can lead to an endless amount of work. But I do enjoy adding those little touches, it's what makes a game special. I enjoy games that make me feel like a kid.
+--
+
+on a normal day, though... I get up, eat breakfast, then get to work. I normally check my business emails first to see if there's anything pressing going on, then I'll go on social media/reddit for a while and answer people's questions, help them with problems, etc. Then I will work on the game for a while... By now it's probably dinner time. Then after dinner I usually get back to work until maybe 11:00pm, then I might watch an episode of star trek DS9 and go to sleep. repeat.
+--
+
+Do you have a favorite Harvest Moon game? If so, which one?
+Back to Nature!
+--
+
+I applied a few places, no one hired me. I felt both scared and depressed about going into the "workforce" anyway. I still felt like a kid, I wasn't ready to grow up. Most of the people in my social circle are "bohemian" types anyway, so I didn't feel a lot of social pressure to start a career, house and everything. So I guess I felt like I could get away with being a "struggling artist". My girlfriend was willing to support us until the game was done. The most risky thing was probably foregoing the experience and resume-building that most of my peers were getting in the industry, in case my game flopped and I had to get a normal job. I'd have to apply for an entry level job and I'd be much older than anyone else. So it would probably be even harder to get a job at that point. It may have been a foolish decision, but I am very fortunate that it worked out.
+--
+
+Mostly just non-dev stuff:
+
+Working all day but making no money
+The way people treat you if you don't have a "real job" (i.e. make no money)
+Feeling depressed and anxious that I had a CS degree but yet I was a part-time theater usher & had thrown all my eggs in one uncertain basket.
+Feeling pressure to release a monthly development update, with new and exciting information (maintaining hype)
+Actually developing the game itself is fun! Well, mostly...
+--
+
+You have to be prepared to put your own enjoyment and entertainment on the back burner. You'll have to become a work maniac. My advice, if you are very serious about becoming a game developer... work a job just as much as you need to to survive. Be frugal. Spend the rest of your time either sleeping or working on your game dev career. Only allow entertainment and relaxation as is necessary to stay sane and productive. You need to be very disciplined. It helps if your friends/family have confidence in you and believe that you're going to be a success and support your efforts for that reason...
+--
