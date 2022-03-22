@@ -87,15 +87,15 @@ most of these aim to be *modular* / dependency-free
   - Luxe, (see elsewhere)
   - Monocle, C#, MonoGame back-end, *abandoned or closed-source*, a bit old than the rest of these, but it was used to make Celeste, a pre-cursor to Foster
 
-
-
-#### everything else
+### made by everyone else
   - Beef2D, beef, 2d, included in the main Beef language repo
   - Pile, beef, more like Foster: modular renderer
   - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
     - https://dinghy.xyz/
     - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
       - https://github.com/afterschoolstudio/Depot
+  - Arcane, Haxe, on top of Kinc, Zeta's game engine
+    - https://github.com/Apprentice-Alchemist/Arcane
 
 
 ### experimental technical stuff
@@ -435,4 +435,3 @@ x
 
 https://github.com/ConcernedApe
   -  just MonoGame and MonoGame.Extended
-
