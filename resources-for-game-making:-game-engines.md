@@ -352,6 +352,9 @@ https://www.reddit.com/r/haxe/comments/4ojgtc/haxe_vs_c_syntax/
 http://forum.giderosmobile.com/discussion/7977/what-are-the-core-benefits-you-feel-gideros-delivers-better-than-other-development-systems
   - just checking the forums...
 
+https://groups.google.com/g/haxelang/c/JCQCGbLy0xc?pli=1
+  - to figure out wtf NME is
+
 https://gamedev.net/forums/topic/673603-unity-or-monogame/
   - the second post is a really good summary of what MonoGame is
 
