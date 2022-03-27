@@ -97,6 +97,16 @@ most of these aim to be *modular* / dependency-free
   - Arcane, Haxe, on top of Kinc, Zeta's game engine
     - https://github.com/Apprentice-Alchemist/Arcane
 
+### the Rust world
+  - macroquad, "raylib inspired", meant to be beginner-friendly, so that you don't really have to worry about the borrow-checker stuff, making it a very good entry point into Rust
+    - https://github.com/not-fl3/macroquad
+  - Fyrox, aka rg3d, 3d, with an editor
+    - https://github.com/FyroxEngine/Fyrox
+
+
+https://amethyst.rs/posts/amethyst--starting-fresh
+  - a good article, a post written for the end of the amethyst engine, listing many libs 'n engines that will move forward
+
 
 ### experimental technical stuff
 these just seem too technical for me, toward the modern C++ modular header-only trend. Many rely on pop C/C++ libs such as: SDL, GLFW (for OpenGL and Vulkan?), bgfx(?), openAL, imgui, etc. Have to be careful of these, as it gets easier to make game engines, programmer-personality people just seem to make them naturally, without much reason, and often lack any sort of vision or long-term mentality, often becoming abandoned school projects. It’s better to stick with indie game devs whom have a serious life-long passion motivating their works, or at-least some games they plan to keep forever.
