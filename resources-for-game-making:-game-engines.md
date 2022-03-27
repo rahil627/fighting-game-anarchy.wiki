@@ -46,7 +46,7 @@ these are more programmer-oriented, **more freedom—the ability to make anythin
 ### the Haxe confusion
   - **NME**, Haxe, GLFW, renderer-abstracted (now including Metal support), high-level flash-inspired api (graphics drawing, display list?) *but not a port of Flash*--it's more original, a very cool alternative to older C++/Java "creative frameworks" and MonoGame, **using this as a base one can make nearly anything and target any device and yet still have the comfort of high-level and power of Haxe**; this was/is always criminally unpopular because it's fork (OpenFL) captured all the attention of the pop Flash makers, and unfortunately has always been confused to understand the difference between the two, also it felt more abandoned because there are less commits and a tiny community (if any)
     - the person who wrote this, Hugh Sanders, also wrote hxcpp, the Haxe to C++ compiler, thus enabling Haxe to compile to iOS and most embedded targets (thus, i personally wouldn't doubt the quality of NME)
-  - OpenFL, (todo: fetch text), Haxe, originally forked from NME (v4?), mirroring more closely to Flash it became the open-source port of the Flash api (like MonoGame or FNA does for XNA), thus carrying along with it the two then popular Flash game frameworks HaxeFlixel and HaxePunk; and thanks to Haxe's compiler options, making it a better and much faster solution than even Adobe's AIR; this was popular after Flash died, and still kept up-to-date as of 2022, along with HaxeFlixel. I personally don't know the actual differences between this and NME.
+  - OpenFL, (todo: fetch text), Haxe, originally forked from NME (v4?), mirroring more closely to Flash it became the open-source port of the Flash api (like MonoGame or FNA does for XNA), thus carrying along with it the two then popular Flash game frameworks HaxeFlixel and HaxePunk; and thanks to Haxe's compiler options, making it a better and much faster solution than even Adobe's AIR; this was popular after Flash died, and still kept up-to-date as of 2022, along with HaxeFlixel. I personally don't know the actual differences between this and NME... but from here-say, Lime is a mess
 
 
 
@@ -89,7 +89,7 @@ most of these aim to be *modular* / dependency-free
 
 ### made by everyone else
   - Beef2D, beef, 2d, included in the main Beef language repo
-  - Pile, beef, more like Foster: modular renderer
+  - Pile, beef, more like Foster: has a modular renderer component
   - Dinghy, C#, in development, very new as of 2021, built on top of Kinc (which makes it a little different from Foster, as Kinc does the job of handling and supporting io stuff)
     - https://dinghy.xyz/
     - he also made this JSON editing tool similar to Nicholas’s (of Haxe ‘n Heaps) CastleDB
