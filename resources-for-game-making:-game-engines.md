@@ -103,6 +103,8 @@ most of these aim to be *modular* / dependency-free
     - https://github.com/Apprentice-Alchemist/Arcane
 
 ### the Rust world
+  - amethyst game libs, includes: an ECS with parallelism, another ECS, a build-your-own-engine toolkit, an asset pipeline tool, and more
+    - https://github.com/amethyst
   - macroquad, "raylib inspired", meant to be beginner-friendly, so that you don't really have to worry about the borrow-checker stuff, making it a very good entry point into Rust
     - https://github.com/not-fl3/macroquad
   - Fyrox, aka rg3d, 3d, with an editor
