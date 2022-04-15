@@ -17,6 +17,9 @@ much of it is merely out of personal personal taste and gut feeling, yet, there 
 
 # a list of video game engines
 
+https://www.vulkan.org/tools
+  - todo: go through this list?
+
 ## main editor-based engines
   - Unity(3D), Mono, C#, custom UnityScript, **3d emphasis along with solid 2D** (even with mobile devices—**it has a bajillion optimizations**), **the best cross-platform solution—truly one-click!!**, _**the titan** of all game engines_ for individuals, although closed-source the C# code is available for “reference” on github (the C++ code is not); although it doesn’t reek of immoral people, it has the stench of bloated-ness, advertising, and an asset store deeply trenched in capitalism (though nowhere near as immoral or awful as Roblox); yet, if you stay sane, **you can make anything with it as it provides you with a complete engine**, likely without ever touching the asset store
     - Spitko said, "If I wanted to make a serious 3d project I'd probably look towards Unity. The 3d stuff I typically do is a lot more simple so heaps is fine; though I have some 3d toolchain work to look at for a prototype I want to build. Need to finish my world, material, and model editors first though, and that has further dependencies on fixing the rotted bullet bindings. way too much to get done before LD."
@@ -51,6 +54,7 @@ these are more programmer-oriented, **more freedom—the ability to make anythin
 ### the Haxe confusion
   - **NME**, Haxe, GLFW, renderer-abstracted (now including Metal support), high-level flash-inspired api (graphics drawing, display list?) *but not a port of Flash*--it's more original, a very cool alternative to older C++/Java "creative frameworks" and MonoGame, **using this as a base one can make nearly anything and target any device and yet still have the comfort of high-level and power of Haxe**; this was/is always criminally unpopular because it's fork (OpenFL) captured all the attention of the pop Flash makers, and unfortunately has always been confused to understand the difference between the two, also it felt more abandoned because there are less commits and a tiny community (if any)
     - the person who wrote this, Hugh Sanders, also wrote hxcpp, the Haxe to C++ compiler, thus enabling Haxe to compile to iOS and most embedded targets (thus, i personally wouldn't doubt the quality of NME)
+    - a little off-topic, but, **i personally would use this as a base for normal non-game gui apps, if i don't care for getting a native look,** otherwise, i'd have to use Flutter
   - OpenFL, (todo: fetch text), Haxe, originally forked from NME (v4?), mirroring more closely to Flash it became the open-source port of the Flash api (like MonoGame or FNA does for XNA), thus carrying along with it the two then popular Flash game frameworks HaxeFlixel and HaxePunk; and thanks to Haxe's compiler options, making it a better and much faster solution than even Adobe's AIR; this was popular after Flash died, and still kept up-to-date as of 2022, along with HaxeFlixel. I personally don't know the actual differences between this and NME... but from here-say, Lime is a mess
 
 
