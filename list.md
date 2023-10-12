@@ -37,8 +37,8 @@ maybe can separate battle games from fighting games somehow
 ### simple fighting games :)
 this is the genre i plan to make games in, working my way up in complexity
 - **Towerfall**, the standard example of a minimal fighting game
-- **SamuraiGunn**, a great example of minimal fighting game
 - **Crawl**, an absolute gem, though not a fighting game, it’s compelling to imagine if it were one
+- **SamuraiGunn**, a great example of a very minimal fighting game
 - Nidhogg, cool for 10 minutes... some good ideas in it though
 - BrawlHalla, never played, appears to be smash-like
 - Spelunky (death-match mode)
