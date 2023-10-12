@@ -81,12 +81,16 @@ these games often made you do something else to fight your opponent, like fetchi
 ### battle sports games?
 some-times sports mix with fighting... but it usually just distracts from the fighting... it’s less direct, as the goal isn’t beating the other person up. But... if you were to take out the sports part of the game, they can turn into a fighting game. For example, try playing Pole Riders, but change your objective to kill the other person. Boom. Now it’s a fighting game!
 - Crystal Brawl, :)
+- Super Mario Strikers, ??
 - **Pole Riders**, one of my favorite fighting games!
-- BariBariBall, along with Crystal Brawl, one of the best examples of this genre
+- BariBariBall
 - Hokra, possibly the most minimal example of this genre
 
 ### sports games
 not a fighting game at all, not even a battle sports game, but good to have so we know how to separate
+- Mario Tennis, ??
+- Mario Golf, ??
+- **Kirby Dream Course**, quite unique!
 - Super Tecmo Bowl
 - all standard sports games
 
@@ -104,6 +108,7 @@ i can’t recall... but i don’t think these took off compared to traditional o
 
 ## third-person camera fixed view
 this seems to be an unexplored category... There’s surely some PowerStone lovers out there in the fgc world.
+- **Custom Robo**
 - **PowerStone**
 - various mini-games from Mario Party
 - ...?
